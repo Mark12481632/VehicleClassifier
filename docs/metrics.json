@@ -2,60 +2,60 @@
   "history": [
     {
       "epoch": 1,
-      "seen": 2000,
-      "train_correct": 1845,
+      "seen": 4000,
+      "train_correct": 3789,
       "val_correct": 128,
-      "val_loss": 0.2959347367286682
+      "val_loss": 0.26230812072753906
     },
     {
       "epoch": 2,
-      "seen": 4000,
-      "train_correct": 1973,
-      "val_correct": 126,
-      "val_loss": 0.2943515479564667
+      "seen": 8000,
+      "train_correct": 3957,
+      "val_correct": 129,
+      "val_loss": 0.2762419581413269
     },
     {
       "epoch": 3,
-      "seen": 6000,
-      "train_correct": 1995,
-      "val_correct": 127,
-      "val_loss": 0.3266138732433319
+      "seen": 12000,
+      "train_correct": 3981,
+      "val_correct": 129,
+      "val_loss": 0.34952372312545776
     },
     {
       "epoch": 4,
-      "seen": 8000,
-      "train_correct": 1996,
-      "val_correct": 128,
-      "val_loss": 0.34000614285469055
+      "seen": 16000,
+      "train_correct": 3991,
+      "val_correct": 129,
+      "val_loss": 0.3998800218105316
     },
     {
       "epoch": 5,
-      "seen": 10000,
-      "train_correct": 1995,
-      "val_correct": 129,
-      "val_loss": 0.29701778292655945
+      "seen": 20000,
+      "train_correct": 3989,
+      "val_correct": 130,
+      "val_loss": 0.3119520843029022
     },
     {
       "epoch": 6,
-      "seen": 12000,
-      "train_correct": 1998,
-      "val_correct": 127,
-      "val_loss": 0.363955557346344
+      "seen": 24000,
+      "train_correct": 3991,
+      "val_correct": 128,
+      "val_loss": 0.3704492151737213
     }
   ],
-  "chosen_epoch": 2,
-  "temperature": 2.1005284130005584,
+  "chosen_epoch": 1,
+  "temperature": 1.8692015514645572,
   "confusion": [
     [
-      191,
-      9
+      188,
+      12
     ],
     [
-      5,
-      195
+      1,
+      199
     ]
   ],
-  "accuracy": 0.965,
-  "brier": 0.02798093482851982,
-  "test_loss": 0.10749422758817673
+  "accuracy": 0.9675,
+  "brier": 0.02472241222858429,
+  "test_loss": 0.09720912575721741
 }

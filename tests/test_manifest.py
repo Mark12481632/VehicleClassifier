@@ -12,7 +12,7 @@ def test_fixed_image_splits():
     assert all(re.fullmatch("[0-9a-f]{16}", key) for key in ids)
     assert Counter((row["split"], row["label"]) for row in rows) == {
         (split, label): size
-        for split, size in [("train", 1000), ("validation", 70), ("test", 200)]
+        for split, size in [("train", 2000), ("validation", 70), ("test", 200)]
         for label in ["Bus", "Lorry"]
     }
     for row in rows:

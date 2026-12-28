@@ -17,7 +17,7 @@ from torchvision.models import ResNet18_Weights, resnet18
 def read_rows():
     with open("docs/image-ids.csv") as f:
         rows = list(csv.DictReader(f))
-    assert len({r["ImageID"] for r in rows}) == len(rows) == 2540
+    assert len({r["ImageID"] for r in rows}) == len(rows) == 4540
     return rows
 
 

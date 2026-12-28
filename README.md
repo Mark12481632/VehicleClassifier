@@ -1,6 +1,6 @@
 # VehicleClassifier
 
-Upload a photo to classify it as a bus or lorry. The local ResNet-18 classifier achieved 96.5% accuracy on 400 screened test images. Confidence is an estimate for these two classes.
+Upload a photo to classify it as a bus or lorry. The local ResNet-18 classifier trained on 4,000 photos achieved 96.75% accuracy on 400 screened test images. Confidence is an estimate for these two classes.
 
 The app requires a trusted `models/vehicle.pt` checkpoint. It is already present on the training Mac. For a fresh clone, follow the [training instructions](docs/dataset.md) in a separate terminal before starting the server. The repository excludes model weights and photos.
 
