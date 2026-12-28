@@ -50,9 +50,26 @@ The script starts from [ImageNet ResNet-18 weights](https://docs.pytorch.org/vis
 
 The first 2,540 data rows are unchanged. The final 2,000 rows add 1,000 training photos per class from the complete training annotations. We considered 1,020 additional bus candidates and 2,100 additional truck candidates. The same automated truck screening and duplicate checks applied to the additions. Five near matches were skipped. Validation and test membership stayed fixed.
 
+## Reading the results
+
+Each epoch is one pass through the training set. Examples seen is cumulative. Training accuracy counts predictions during that pass as the weights change. Validation uses the same 140 photos after each pass. **Bold** marks the epoch with the lowest validation loss, which determines the saved model.
+
+Both runs used 200 test photos per class. Recall measures the share of each class identified correctly. Cross-entropy penalises confident mistakes. The Brier score measures the mean squared error of the predicted lorry probability. Lower values are better for both measures.
+
 ## First run with 2,000 training photos
 
 On an M1 Max the six training and validation passes took 17 seconds, excluding setup, download and final testing. Epoch two had the lowest validation cross-entropy. Temperature scaling on the same 140 validation images fitted a divisor of 2.1005. Apply it to logits before softmax. Confidence estimates can still be wrong.
+
+| Epoch | Examples seen | Training correct | Training accuracy | Validation correct | Validation accuracy | Validation loss |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 2,000 | 1,845 | 92.25% | 128 | 91.43% | 0.29593 |
+| **2** | 4,000 | 1,973 | 98.65% | 126 | 90.00% | 0.29435 |
+| 3 | 6,000 | 1,995 | 99.75% | 127 | 90.71% | 0.32661 |
+| 4 | 8,000 | 1,996 | 99.80% | 128 | 91.43% | 0.34001 |
+| 5 | 10,000 | 1,995 | 99.75% | 129 | 92.14% | 0.29702 |
+| 6 | 12,000 | 1,998 | 99.90% | 127 | 90.71% | 0.36396 |
+
+On the held-out test set, bus recall was 95.5% and lorry recall was 97.5%. Test cross-entropy was 0.10749 and the Brier score was 0.02798. [Full results](metrics-2000.json)
 
 | Actual class | Predicted bus | Predicted lorry |
 | --- | ---: | ---: |
@@ -65,6 +82,17 @@ The first model classified 386 of 400 held-out photos correctly (96.5%).
 
 We retrained from ImageNet weights. Six passes took 28.8 seconds on the M1 Max, excluding setup and final testing. Epoch one had the lowest validation cross-entropy. The fitted temperature was 1.8692.
 
+| Epoch | Examples seen | Training correct | Training accuracy | Validation correct | Validation accuracy | Validation loss |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **1** | 4,000 | 3,789 | 94.725% | 128 | 91.43% | 0.26231 |
+| 2 | 8,000 | 3,957 | 98.925% | 129 | 92.14% | 0.27624 |
+| 3 | 12,000 | 3,981 | 99.525% | 129 | 92.14% | 0.34952 |
+| 4 | 16,000 | 3,991 | 99.775% | 129 | 92.14% | 0.39988 |
+| 5 | 20,000 | 3,989 | 99.725% | 130 | 92.86% | 0.31195 |
+| 6 | 24,000 | 3,991 | 99.775% | 128 | 91.43% | 0.37045 |
+
+On the held-out test set, bus recall was 94.0% and lorry recall was 99.5%. Test cross-entropy was 0.09721 and the Brier score was 0.02472. [Full results](metrics.json)
+
 | Actual class | Predicted bus | Predicted lorry |
 | --- | ---: | ---: |
 | Bus | 188 | 12 |
@@ -72,4 +100,8 @@ We retrained from ImageNet weights. Six passes took 28.8 seconds on the M1 Max, 
 
 The current model classified 387 of the same 400 photos correctly (96.75%). It correctly identified four more lorries and three fewer buses. The difference of one correct prediction is too small to establish a general improvement.
 
-The [metrics](metrics.json) include validation history and test scores. The local models/vehicle.pt checkpoint contains the state dictionary, class order, epoch and temperature. Repeating training overwrites local checkpoints and metrics. Restart the web server after replacing the checkpoint. The app loads it on the first valid upload.
+The web app reproduced these counts when all 400 test photos were uploaded. All nine automated tests passed. Chrome upload checks passed at 390 × 844, 1024 × 1366 and 1440 × 900 pixels.
+
+## Model files
+
+The local models/vehicle.pt checkpoint contains the state dictionary, class order, epoch and temperature. Repeating training overwrites local checkpoints and metrics. Restart the web server after replacing the checkpoint. The app loads it on the first valid upload.
