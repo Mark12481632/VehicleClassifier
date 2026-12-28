@@ -1,6 +1,6 @@
 # VehicleClassifier
 
-A local web demo for uploading a bus or lorry photo. **Phase 1 uses random guesses and scores.** No training or inference takes place.
+A local web demo for uploading a bus or lorry photo. **Phase 1 uses random guesses and scores.** The web app still runs in demo mode. The separate Phase 2 training pipeline achieved 96.5% accuracy on 400 screened test images.
 
 ## Start on macOS
 
@@ -18,3 +18,5 @@ Open [the demo](http://127.0.0.1:5057). Press Control-C in Terminal to stop it. 
 - [User guide](docs/user-guide.md)
 - [Web design](docs/web-design.md)
 - [Code design and testing](docs/code-design.md)
+
+- [Open Images IDs, selection and training results](docs/dataset.md)

@@ -1,0 +1,2541 @@
+ImageID,split,label,vehicle_labels,box_area
+e7e082861923cb01,test,Lorry,/m/078my /m/07r04,0.975
+5713c90c55692a3a,test,Lorry,/m/078my /m/07r04,0.87168
+69fdcc2d5f5ccbdd,test,Lorry,/m/078my /m/07r04,0.86189
+1d5797f281d145b9,test,Lorry,/m/078my /m/07r04,0.83403
+816a226fc911d86d,test,Lorry,/m/078my /m/07r04,0.81668
+d3a47e1384792e06,test,Lorry,/m/078my /m/07r04,0.74509
+f3501ff922e67d46,test,Lorry,/m/078my /m/07r04,0.71053
+56c286190d982525,test,Lorry,/m/078my /m/07r04,0.66428
+babf5407359d27ab,test,Lorry,/m/078my /m/07r04,0.61271
+b517d7863e43aab4,test,Lorry,/m/078my /m/07r04,0.58628
+0d1b71ce919d875c,test,Lorry,/m/078my /m/07r04,0.58198
+879a0a81ddbd18e8,test,Lorry,/m/078my /m/07r04,0.58125
+2d089a576d197417,test,Lorry,/m/078my /m/07r04,0.57993
+8cb614f192cc9717,test,Lorry,/m/078my /m/07r04,0.55672
+98e7d9b479a3f62f,test,Lorry,/m/078my /m/07r04,0.54792
+4a72651aff218838,test,Lorry,/m/078my /m/07r04,0.49041
+8d4483991ecd1c8d,test,Lorry,/m/078my /m/07r04,0.48091
+1f59155e3805b4f2,test,Lorry,/m/078my /m/07r04,0.44742
+78b7c12410435eee,test,Lorry,/m/078my /m/07r04,0.42246
+f82b272d395bdacf,test,Lorry,/m/078my /m/07r04,0.4036
+32d00dd0eb5954c8,test,Lorry,/m/078my /m/07r04,0.39105
+46b6c68751132e8e,test,Lorry,/m/078my /m/07r04,0.38878
+008168cfd6dcf2aa,test,Lorry,/m/078my /m/07r04,0.37818
+b4d2d88123d2adca,test,Lorry,/m/078my /m/07r04,0.3738
+cd3bddbbe5936956,test,Lorry,/m/078my /m/07r04,0.3703
+a7c50f13b01348b7,test,Lorry,/m/078my /m/07r04,0.33854
+dbbac5f80d864228,test,Lorry,/m/078my /m/07r04,0.32656
+3e7d52ca859f9d7e,test,Lorry,/m/078my /m/07r04,0.32302
+9567b23e5b8da84b,test,Lorry,/m/078my /m/07r04,0.28824
+557cc243aabed6b4,test,Lorry,/m/078my /m/07r04,0.28562
+c4ce34177e9b2210,test,Lorry,/m/078my /m/07r04,0.24307
+ff70c26d99b5c672,test,Lorry,/m/078my /m/07r04,0.22812
+08edfa12ec515c7f,test,Lorry,/m/078my /m/07r04,0.20139
+ab9b7894c27907b0,test,Lorry,/m/07r04,1.0
+6ff662157e65a83f,test,Lorry,/m/07r04,0.99794
+17511c4ccf39e47d,test,Lorry,/m/07r04,0.99792
+9d0365e9929cae91,test,Lorry,/m/07r04,0.98375
+f228b004d59a4452,test,Lorry,/m/07r04,0.95469
+936751fdd93ffbd1,test,Lorry,/m/07r04,0.94375
+b7060ebd9b20c8de,test,Lorry,/m/07r04,0.94214
+eb072322e8d41353,test,Lorry,/m/07r04,0.91775
+01c1459a3238da04,test,Lorry,/m/07r04,0.89781
+e8e73286e3907d8d,test,Lorry,/m/07r04,0.89519
+d8f0b10b64b3dbeb,test,Lorry,/m/07r04,0.89121
+e6e98da24f16310e,test,Lorry,/m/07r04,0.88906
+79763709f17ac6e6,test,Lorry,/m/07r04,0.88635
+92b18b5fcdd4b24f,test,Lorry,/m/07r04,0.88441
+90498794c116ac12,test,Lorry,/m/07r04,0.86539
+09ecc579416988ba,test,Lorry,/m/07r04,0.86018
+ef12e2216831169f,test,Lorry,/m/07r04,0.84493
+bcde1bc9466a176b,test,Lorry,/m/07r04,0.84379
+11f73ded58b9fb69,test,Lorry,/m/07r04,0.83095
+5cbfe6f4b592a4b3,test,Lorry,/m/07r04,0.82596
+32d71f452dc947a2,test,Lorry,/m/07r04,0.8121
+4bc8f960264b2a00,test,Lorry,/m/07r04,0.80629
+ca4a95572a412288,test,Lorry,/m/07r04,0.80435
+c429c6117fb59b1e,test,Lorry,/m/07r04,0.80248
+2246c7f043c68f23,test,Lorry,/m/07r04,0.79942
+523e71bdd98affef,test,Lorry,/m/07r04,0.78542
+7e4ca50f2f309c9b,test,Lorry,/m/07r04,0.7827
+03b74dc692aa7795,test,Lorry,/m/07r04,0.78053
+be1bd6b564cc1c8e,test,Lorry,/m/07r04,0.7775
+31c626d0d5465bb7,test,Lorry,/m/07r04,0.76911
+ffe3c978a2f27cd9,test,Lorry,/m/07r04,0.7658
+052085668b890dee,test,Lorry,/m/07r04,0.76385
+198c153925147602,test,Lorry,/m/07r04,0.75746
+39e4a2ebf3b5cdfb,test,Lorry,/m/07r04,0.75208
+88ca93dc1016468d,test,Lorry,/m/07r04,0.74989
+c11127cb9f8f40d3,test,Lorry,/m/07r04,0.7426
+9110475109d43e80,test,Lorry,/m/07r04,0.74153
+d299981c3d5785f5,test,Lorry,/m/07r04,0.74009
+5054572c20551f87,test,Lorry,/m/07r04,0.73048
+6e49311e863f7b3e,test,Lorry,/m/07r04,0.72157
+b5d3c3f5cb37af1a,test,Lorry,/m/07r04,0.71772
+43877a6dbf0acf25,test,Lorry,/m/07r04,0.71361
+0cce4b162239793f,test,Lorry,/m/07r04,0.7133
+7b228611095dc121,test,Lorry,/m/07r04,0.70944
+be8327bd0f876507,test,Lorry,/m/07r04,0.70887
+164a8e45bc699350,test,Lorry,/m/07r04,0.70821
+d78760b08e22a185,test,Lorry,/m/07r04,0.70678
+da35b355d614206c,test,Lorry,/m/07r04,0.69617
+5a50cabc742c9d29,test,Lorry,/m/07r04,0.69059
+66280465985b3685,test,Lorry,/m/07r04,0.68912
+30d25a070aef7703,test,Lorry,/m/07r04,0.68487
+fc507e51c42514b8,test,Lorry,/m/07r04,0.68102
+71d4f0ceedf79eb3,test,Lorry,/m/07r04,0.67461
+f2ac00925366a5cf,test,Lorry,/m/07r04,0.67213
+4baaccff3027000b,test,Lorry,/m/07r04,0.66647
+bbb0689b6b4f5bea,test,Lorry,/m/07r04,0.6657
+81fba9e6506007f2,test,Lorry,/m/07r04,0.6535
+e702e166acb6c39c,test,Lorry,/m/07r04,0.65265
+5cf7300408dd282a,test,Lorry,/m/07r04,0.64708
+1dd640c244772274,test,Lorry,/m/07r04,0.64364
+ffbc8a8574c5c7fa,test,Lorry,/m/07r04,0.63907
+59b6ad1b7230e062,test,Lorry,/m/07r04,0.63397
+691c49eaf4659b3f,test,Lorry,/m/07r04,0.63029
+15813840b99c3841,test,Lorry,/m/07r04,0.63014
+321faf288815a3fc,test,Lorry,/m/07r04,0.62831
+f6d8e8c591a55653,test,Lorry,/m/07r04,0.62799
+a2d9eb14f009e59e,test,Lorry,/m/07r04,0.62798
+fd4722c458578497,test,Lorry,/m/07r04,0.62708
+db7e58dac39b7b1d,test,Lorry,/m/07r04,0.62378
+ea3270a5d77cad66,test,Lorry,/m/07r04,0.61311
+1e2a4fcc508d3660,test,Lorry,/m/07r04,0.60529
+8c91ee8896634169,test,Lorry,/m/07r04,0.59958
+438323343203d97a,test,Lorry,/m/07r04,0.58975
+bff6969d46b739a7,test,Lorry,/m/07r04,0.58494
+f97a214a3be9a190,test,Lorry,/m/07r04,0.58359
+866cdd589892f25b,test,Lorry,/m/07r04,0.58229
+144ed45fd4c709d8,test,Lorry,/m/07r04,0.57901
+7a62f7e9487a7424,test,Lorry,/m/07r04,0.57768
+b773a46022293a40,test,Lorry,/m/07r04,0.57671
+3ff4b82c5c7bb153,test,Lorry,/m/07r04,0.57602
+5ab865171ce667a4,test,Lorry,/m/07r04,0.57417
+213b1ca973ff2a42,test,Lorry,/m/07r04,0.57083
+7c8540c748002cc0,test,Lorry,/m/07r04,0.56708
+4672f5e459c306d6,test,Lorry,/m/07r04,0.56667
+b0b0a938e0ad4c36,test,Lorry,/m/07r04,0.56545
+b5a13ea39f870755,test,Lorry,/m/07r04,0.55877
+9c2de080c5599135,test,Lorry,/m/07r04,0.5551
+7b374da4c57aa17d,test,Lorry,/m/07r04,0.54869
+d06b043b38c6eb74,test,Lorry,/m/07r04,0.54309
+edd80d0702b7ac29,test,Lorry,/m/07r04,0.5415
+ad6c618f561b2068,test,Lorry,/m/07r04,0.53727
+ac2af77b52ee5c3c,test,Lorry,/m/07r04,0.53319
+10ba8c5015746862,test,Lorry,/m/07r04,0.53256
+15a62749c3f9b332,test,Lorry,/m/07r04,0.5324
+9b6ff79f08388b67,test,Lorry,/m/07r04,0.52693
+645b5ca371bc5d8f,test,Lorry,/m/07r04,0.52583
+d222c4b3836e43c3,test,Lorry,/m/07r04,0.52375
+09c8d12d63eca7c3,test,Lorry,/m/07r04,0.52034
+8ba593677cc780d7,test,Lorry,/m/07r04,0.51398
+81c5519ff9f54b92,test,Lorry,/m/07r04,0.51159
+4635ce05ac0bf965,test,Lorry,/m/07r04,0.51053
+5f840f3aee6844be,test,Lorry,/m/07r04,0.51
+3e9bfbc0c9c257cd,test,Lorry,/m/07r04,0.50591
+607f31994480b357,test,Lorry,/m/07r04,0.5018
+7fcc9f97aca4f58f,test,Lorry,/m/07r04,0.49587
+94625a43a00702f6,test,Lorry,/m/07r04,0.49167
+cea980058d9e1f02,test,Lorry,/m/07r04,0.48714
+a2480f9dff69dd55,test,Lorry,/m/07r04,0.48659
+4657cb72c5292ad4,test,Lorry,/m/07r04,0.48594
+431cd163102ed226,test,Lorry,/m/07r04,0.47993
+26ec60d664e578db,test,Lorry,/m/07r04,0.47823
+07690c1321bd8ecd,test,Lorry,/m/07r04,0.47213
+a54b6a2b530d74eb,test,Lorry,/m/07r04,0.46895
+3fc30c8644f09b0f,test,Lorry,/m/07r04,0.46634
+b450214d1a427aec,test,Lorry,/m/07r04,0.46205
+70414ba0fbd34cdc,test,Lorry,/m/07r04,0.45664
+c29259fcc3ecf7a9,test,Lorry,/m/07r04,0.45024
+ae6ce06268ee9794,test,Lorry,/m/07r04,0.44965
+7cc0e8b1a1ab346b,test,Lorry,/m/07r04,0.4485
+7d60a479904a15b3,test,Lorry,/m/07r04,0.4483
+421e37caf6de5bc2,test,Lorry,/m/07r04,0.44561
+d80da53f856ba86e,test,Lorry,/m/07r04,0.4359
+1e268feef5e076a7,test,Lorry,/m/07r04,0.4354
+aecfdd9bcff02713,test,Lorry,/m/07r04,0.43113
+182f8c415e97b719,test,Lorry,/m/07r04,0.43001
+eeb5480a4151e0b9,test,Lorry,/m/07r04,0.42412
+638e20b6b0e9dee1,test,Lorry,/m/07r04,0.41864
+b86c79e8010b2112,test,Lorry,/m/07r04,0.41711
+a0eab8b9c24937cf,test,Lorry,/m/07r04,0.4165
+86b44390972ace9c,test,Lorry,/m/07r04,0.41552
+3cdf51b4a3904c8b,test,Lorry,/m/07r04,0.40992
+dfdb06a7d081bfe1,test,Lorry,/m/07r04,0.40932
+5405ec2441b5c002,test,Lorry,/m/07r04,0.406
+e09e5523a16c2cc1,test,Lorry,/m/07r04,0.40453
+061bff79d39dd60b,test,Lorry,/m/07r04,0.39391
+0fd53fb182ab7497,test,Lorry,/m/07r04,0.39314
+128d2a21f6107e4f,test,Lorry,/m/07r04,0.39067
+3773132c6445d7dd,test,Lorry,/m/07r04,0.38057
+6af2b249759a88a6,test,Lorry,/m/07r04,0.36883
+64dba7d9f0012b6e,test,Lorry,/m/07r04,0.36627
+fe002b4c332604de,test,Lorry,/m/07r04,0.35934
+616672acf5d316da,test,Lorry,/m/07r04,0.35428
+902792e4e890be58,test,Lorry,/m/07r04,0.35361
+4a299d2f25a2fc67,test,Lorry,/m/07r04,0.34417
+7daf9925854e5bdf,test,Lorry,/m/07r04,0.33598
+eeecb5c8787ae99b,test,Lorry,/m/07r04,0.31541
+ff8ca56c5e08671e,test,Lorry,/m/07r04,0.27193
+ce825ebea4e9d6ea,test,Lorry,/m/07r04,0.27108
+3b22c89e7bd9dd12,test,Lorry,/m/07r04,0.26947
+c905e5c43b272998,test,Lorry,/m/07r04,0.26749
+e04ce91485bf3aab,test,Lorry,/m/07r04,0.26562
+5e60cc363c05a740,test,Lorry,/m/07r04,0.24273
+a65dd71544b4895f,test,Lorry,/m/07r04,0.23843
+c40547c659b1fec9,test,Lorry,/m/07r04,0.2317
+72ab355a890823b1,test,Lorry,/m/07r04,0.22923
+f48e3255fb9cc965,test,Lorry,/m/07r04,0.21684
+91d9fdf75f8a319b,test,Lorry,/m/07r04,0.21593
+d92cd44e6f47c534,test,Lorry,/m/07r04,0.2115
+c747a9ff54e01fd3,test,Lorry,/m/07r04,0.20629
+80364dc170a91a85,test,Lorry,/m/07r04,0.19961
+10c2f3d8fcf553a1,test,Lorry,/m/07r04,0.19475
+7984cf95f45489df,test,Lorry,/m/07r04,0.18778
+d4dce9e38829089b,test,Lorry,/m/07r04,0.17558
+1f4974b4330f9d43,test,Lorry,/m/07r04,0.17232
+c4989d6c24d34300,test,Lorry,/m/07r04,0.17118
+de494351bb713d3d,test,Lorry,/m/07r04,0.15605
+d0af879192b88a6a,test,Lorry,/m/07r04,0.14711
+56813f51a45c2352,test,Bus,/m/01bjv /m/02yvhj,1.0
+c6941ea62dfea2a0,test,Bus,/m/01bjv,1.0
+c63e2e6baf554407,test,Bus,/m/01bjv /m/03n9vx,1.0
+d20c2d6ca01e1ccf,test,Bus,/m/01bjv /m/02yvhj,0.99779
+c93d7370fbeb107c,test,Bus,/m/01bjv,0.99636
+5bbc5ba8501151d7,test,Bus,/m/01bjv,0.99624
+73574f06bfc62f61,test,Bus,/m/01bjv /m/02yvhj,0.99428
+a7d18766265ad07e,test,Bus,/m/01bjv /m/02yvhj,0.99411
+064776f01cff9c88,test,Bus,/m/01bjv /m/02yvhj,0.99375
+a6badd72ba29dab4,test,Bus,/m/01bjv /m/02yvhj,0.97489
+ec2181f812537601,test,Bus,/m/01bjv,0.97344
+85e7430e35dba73c,test,Bus,/m/01bjv /m/03n9vx,0.95815
+b7c02d60b3a05c5e,test,Bus,/m/01bjv,0.92478
+0ff91acd327a7a9d,test,Bus,/m/01bjv /m/03n9vx,0.89662
+163c53e8a92a265d,test,Bus,/m/01bjv,0.88667
+ac833c243e2b82ba,test,Bus,/m/01bjv /m/02yvhj,0.88462
+f80a488d17c09d0f,test,Bus,/m/01bjv /m/03n9vx,0.88396
+3aa71dd0894590b4,test,Bus,/m/01bjv /m/02yvhj,0.87917
+913cfd1f27bc038c,test,Bus,/m/01bjv,0.87191
+20732af84c278db0,test,Bus,/m/01bjv,0.85775
+6b6a9e01ab46404c,test,Bus,/m/01bjv /m/03n9vx,0.84576
+b8651de451f8abb7,test,Bus,/m/01bjv,0.83373
+c471a50e5480d4ee,test,Bus,/m/01bjv,0.82284
+deab89c4a3868215,test,Bus,/m/01bjv,0.82188
+fc0ef74667727e07,test,Bus,/m/01bjv,0.82165
+8821f8b83cf803a0,test,Bus,/m/01bjv,0.81898
+75df70947a543568,test,Bus,/m/01bjv,0.81555
+56d2c102ef93e311,test,Bus,/m/01bjv,0.80973
+922ea9c0d11b109e,test,Bus,/m/01bjv /m/03n9vx,0.80885
+63cdf8c23f197ee5,test,Bus,/m/01bjv /m/03n9vx,0.80869
+aabb92ebc1aa049c,test,Bus,/m/01bjv,0.79985
+33bda38cc13e5cde,test,Bus,/m/01bjv /m/03n9vx,0.78594
+85ae4517290134a1,test,Bus,/m/01bjv,0.78555
+c0d1ae161dc8b694,test,Bus,/m/01bjv,0.7781
+9c173be3fa4d5aff,test,Bus,/m/01bjv,0.77709
+cbdeefac3a77dd73,test,Bus,/m/01bjv /m/02yvhj,0.77365
+d438db55d8b18055,test,Bus,/m/01bjv,0.77064
+59eeec3ba9cd8bcd,test,Bus,/m/01bjv /m/03n9vx,0.77031
+c5bbadc4ba093486,test,Bus,/m/01bjv,0.76776
+4563895bd04fc864,test,Bus,/m/01bjv /m/03n9vx,0.76672
+ceb5bcca8d504f0d,test,Bus,/m/01bjv,0.7662
+66c1d376ac55c1c2,test,Bus,/m/01bjv /m/02yvhj,0.76334
+69ff376c92b69dc0,test,Bus,/m/01bjv /m/03n9vx,0.75714
+78a4ef6aef4ae9de,test,Bus,/m/01bjv,0.75127
+c0b6b053b12e220d,test,Bus,/m/01bjv,0.74859
+7f665b629a6a4a8f,test,Bus,/m/01bjv,0.74764
+361cb196af515d21,test,Bus,/m/01bjv,0.74257
+0fc388dcebd4f56c,test,Bus,/m/01bjv,0.74256
+d19f33c0904d6776,test,Bus,/m/01bjv,0.74218
+a980da083a59dba7,test,Bus,/m/01bjv,0.74043
+58e627a85fc1ae69,test,Bus,/m/01bjv,0.73893
+ee712a02b54a7030,test,Bus,/m/01bjv /m/03n9vx,0.73825
+9bb41123cdc3e2d7,test,Bus,/m/01bjv,0.7375
+1e46de4cd35ba2cb,test,Bus,/m/01bjv,0.73213
+c6a855b89bc2b3d9,test,Bus,/m/01bjv /m/03n9vx,0.72871
+dad645c9dc6a01c3,test,Bus,/m/01bjv /m/02yvhj,0.72781
+8c8f4207a0a94fa4,test,Bus,/m/01bjv,0.72318
+d002407704886d8d,test,Bus,/m/01bjv,0.71801
+0223302c6dda41c2,test,Bus,/m/01bjv,0.71745
+2663488abe4343d4,test,Bus,/m/01bjv /m/03n9vx,0.70315
+46a5dab12fb7ee72,test,Bus,/m/01bjv,0.70185
+19d00d9e17c1f484,test,Bus,/m/01bjv /m/03n9vx,0.7007
+c7b5cad49841fa3a,test,Bus,/m/01bjv /m/03n9vx,0.69958
+93d37b5a2f19c613,test,Bus,/m/01bjv /m/03n9vx,0.69717
+b38501bc7f5bb125,test,Bus,/m/01bjv /m/02yvhj,0.69191
+35cf3f432d54db50,test,Bus,/m/01bjv,0.68481
+5490934303d1084d,test,Bus,/m/01bjv,0.68044
+91492948a9b65cf1,test,Bus,/m/01bjv /m/03n9vx,0.6779
+4c1dd11e3e057428,test,Bus,/m/01bjv,0.6752
+54a09ce6ba15693d,test,Bus,/m/01bjv,0.67274
+fe0511338b5ef2d1,test,Bus,/m/01bjv,0.67246
+733c15322ddb2cde,test,Bus,/m/01bjv,0.67214
+72e19c28aac34ed8,test,Bus,/m/01bjv,0.65736
+b3894f9c99d5c22c,test,Bus,/m/01bjv,0.65104
+927c09ca3382680d,test,Bus,/m/01bjv,0.65044
+21f2a08958413105,test,Bus,/m/01bjv,0.64491
+fad0f2d0cc1f6fd7,test,Bus,/m/01bjv /m/03n9vx,0.64139
+6f95a889709ce186,test,Bus,/m/01bjv,0.6382
+6ec0a37bd37cf79d,test,Bus,/m/01bjv,0.63794
+9a13fe495bcf1836,test,Bus,/m/01bjv /m/03n9vx,0.63595
+1458a29b4d739b1b,test,Bus,/m/01bjv,0.63573
+d54601527bb3c2c4,test,Bus,/m/01bjv,0.63517
+2cadc00cdddc87cc,test,Bus,/m/01bjv /m/03n9vx,0.63281
+133bc343c8c19475,test,Bus,/m/01bjv,0.62904
+216820b69c308538,test,Bus,/m/01bjv /m/03n9vx,0.62336
+7ceaff5ce689ca05,test,Bus,/m/01bjv,0.62212
+5491473d6b7b24aa,test,Bus,/m/01bjv,0.62192
+616730050ed46829,test,Bus,/m/01bjv,0.61912
+31de25424e74c9e9,test,Bus,/m/01bjv,0.61557
+8e884a9e70e9eb89,test,Bus,/m/01bjv /m/02yvhj,0.60901
+16780a956f31c531,test,Bus,/m/01bjv,0.60736
+dc71f1a3aad59edb,test,Bus,/m/01bjv,0.60625
+a78b1ce93b4b6300,test,Bus,/m/01bjv,0.60605
+32ce849073469f8f,test,Bus,/m/01bjv,0.60405
+624860d2c1d529cf,test,Bus,/m/01bjv /m/03n9vx,0.60298
+2c0383b997b4f92c,test,Bus,/m/01bjv,0.60141
+d97e4d8ebee67744,test,Bus,/m/01bjv,0.59757
+f008183c08ca7f58,test,Bus,/m/01bjv,0.59687
+e983b87627aae9b1,test,Bus,/m/01bjv,0.59636
+bdef8c31596624da,test,Bus,/m/01bjv /m/03n9vx,0.59288
+8e2cb86857d7071c,test,Bus,/m/01bjv,0.59074
+92d0c901a03da071,test,Bus,/m/01bjv /m/03n9vx,0.59004
+3a5dee1a35b442fa,test,Bus,/m/01bjv,0.58934
+b7cce1b84d6c1f72,test,Bus,/m/01bjv,0.58251
+88b6713a97d9eefa,test,Bus,/m/01bjv,0.57945
+b0f5c30af68d7b0d,test,Bus,/m/01bjv,0.57924
+a943bb32eea075af,test,Bus,/m/01bjv,0.57764
+1f31b28868a49d1b,test,Bus,/m/01bjv,0.57586
+b0303584fc008523,test,Bus,/m/01bjv,0.57586
+a7d200d36546e577,test,Bus,/m/01bjv,0.57511
+38057e36fce4d356,test,Bus,/m/01bjv /m/03n9vx,0.57087
+5b7a1179c0038a0f,test,Bus,/m/01bjv,0.56803
+c531ebf846ff1c7d,test,Bus,/m/01bjv,0.56693
+08f02c7c8f1c97b6,test,Bus,/m/01bjv,0.5669
+4592e15aeaa849d2,test,Bus,/m/01bjv,0.56625
+c8eebbf02ec1b4b3,test,Bus,/m/01bjv,0.55852
+6503f65140f05cf7,test,Bus,/m/01bjv,0.55756
+2461167f1414ff3c,test,Bus,/m/01bjv,0.55701
+156baa985ce2f38c,test,Bus,/m/01bjv,0.55021
+eb54c9abbe04799e,test,Bus,/m/01bjv,0.5499
+629479f0ae7d9743,test,Bus,/m/01bjv,0.54753
+3145461633eeb6e6,test,Bus,/m/01bjv,0.53996
+7e0e4e005e9d4476,test,Bus,/m/01bjv /m/03n9vx,0.53994
+5e54e8bfa34ed76f,test,Bus,/m/01bjv,0.53445
+5faa6cfec171a48e,test,Bus,/m/01bjv,0.52905
+5182739d64a53f73,test,Bus,/m/01bjv,0.52627
+57af1ee82c32bd15,test,Bus,/m/01bjv,0.52472
+5cd68e4706809e69,test,Bus,/m/01bjv,0.52323
+dbdddaee4162a176,test,Bus,/m/01bjv,0.51953
+20d5e256ac11a7af,test,Bus,/m/01bjv,0.51732
+a22d0d25a97c4e0d,test,Bus,/m/01bjv,0.51072
+2f40ab58547016e5,test,Bus,/m/01bjv,0.5013
+7dc21451976baf74,test,Bus,/m/01bjv,0.49948
+c5294d807d9e3906,test,Bus,/m/01bjv,0.49672
+37a129bda5f33778,test,Bus,/m/01bjv,0.49169
+fae1c00696f15692,test,Bus,/m/01bjv,0.49049
+05d5037b38fd5e73,test,Bus,/m/01bjv,0.49009
+6897144164d423a3,test,Bus,/m/01bjv,0.48907
+6cf960f56b83a78f,test,Bus,/m/01bjv,0.48846
+6b085c6b4c3027b1,test,Bus,/m/01bjv /m/03n9vx,0.48523
+2f21cfb42ace2684,test,Bus,/m/01bjv,0.48488
+af3a1e86cd0542da,test,Bus,/m/01bjv,0.48382
+72d645dcfecbd33c,test,Bus,/m/01bjv,0.48049
+a57b9565a9aa4bd0,test,Bus,/m/01bjv,0.48034
+14dca26404ae4967,test,Bus,/m/01bjv,0.47792
+31b323e3c8e7c68e,test,Bus,/m/01bjv,0.47729
+20a0057f0ffccb45,test,Bus,/m/01bjv,0.47519
+a05a99d8c35eee76,test,Bus,/m/01bjv,0.47378
+5177da9960ab6e14,test,Bus,/m/01bjv,0.47303
+d504c13c6391aca5,test,Bus,/m/01bjv /m/03n9vx,0.47262
+b8db28a788513d60,test,Bus,/m/01bjv,0.46474
+4eaef1422b943239,test,Bus,/m/01bjv,0.46294
+ce67f2b678366dc7,test,Bus,/m/01bjv,0.46159
+a70f6933d8493384,test,Bus,/m/01bjv,0.46106
+0b48a470997c7a9d,test,Bus,/m/01bjv,0.46039
+3cf6a90d4c28eb71,test,Bus,/m/01bjv,0.45845
+6dbd42b4ff71af86,test,Bus,/m/01bjv,0.45744
+054566c63a073074,test,Bus,/m/01bjv,0.45627
+b6c1afdbef2cb375,test,Bus,/m/01bjv,0.45614
+b33cf2f723a91197,test,Bus,/m/01bjv,0.45611
+cd6d25d7d27de6a6,test,Bus,/m/01bjv,0.45386
+5683d2e8916ec42f,test,Bus,/m/01bjv /m/03n9vx,0.45366
+047f1a572e4069e5,test,Bus,/m/01bjv /m/03n9vx,0.45183
+c3340d3cb7bd0215,test,Bus,/m/01bjv,0.45164
+3d76ccef01e04de5,test,Bus,/m/01bjv,0.45072
+7d9a377ad4b909c8,test,Bus,/m/01bjv,0.44971
+185bf4cb765603c9,test,Bus,/m/01bjv,0.449
+53de5e0c3eb4e587,test,Bus,/m/01bjv,0.44543
+ad1b5b92aa448a44,test,Bus,/m/01bjv,0.44531
+030265ffe2e90f50,test,Bus,/m/01bjv /m/03n9vx,0.4431
+ed8235c502862781,test,Bus,/m/01bjv,0.43989
+2c60d639e1d0f77d,test,Bus,/m/01bjv,0.43387
+560b29c62c41e94d,test,Bus,/m/01bjv /m/03n9vx,0.43246
+a822376f2d79b90f,test,Bus,/m/01bjv /m/02yvhj,0.42963
+20150a1ef8b6cc92,test,Bus,/m/01bjv,0.42824
+680d0e5a388acc0e,test,Bus,/m/01bjv,0.42815
+899634b2f4c15bfa,test,Bus,/m/01bjv,0.42176
+37e5d6ed12a7b71e,test,Bus,/m/01bjv,0.42119
+611cf47482fe991f,test,Bus,/m/01bjv,0.42109
+229825914163efcf,test,Bus,/m/01bjv,0.40952
+8daec1a842bdc033,test,Bus,/m/01bjv,0.40931
+c935e912925712f5,test,Bus,/m/01bjv,0.40927
+68cdb525e84b9b85,test,Bus,/m/01bjv,0.40514
+4ca3431d3b50a948,test,Bus,/m/01bjv,0.40307
+5eca4159ef3328cd,test,Bus,/m/01bjv /m/02yvhj,0.3989
+7f83d17b77071ff2,test,Bus,/m/01bjv,0.39431
+bf7844b870735dd2,test,Bus,/m/01bjv /m/03n9vx,0.39185
+18cc62890f70e419,test,Bus,/m/01bjv,0.38622
+cc8512917a728b29,test,Bus,/m/01bjv,0.3856
+c9480f2379645908,test,Bus,/m/01bjv,0.38496
+88b0c9c0ba49fe59,test,Bus,/m/01bjv,0.37966
+b589150410f9f4ed,test,Bus,/m/01bjv /m/02yvhj /m/03n9vx,0.37841
+399729ccad81f9fb,test,Bus,/m/01bjv /m/02yvhj,0.37777
+0f9966ced9ba1c91,test,Bus,/m/01bjv /m/03n9vx,0.37187
+596e5152efae6084,test,Bus,/m/01bjv,0.36747
+f797aa4df3fc044a,test,Bus,/m/01bjv /m/02yvhj,0.36516
+4e2b3b52195d3919,test,Bus,/m/01bjv,0.36483
+baaeec2b7555bf27,test,Bus,/m/01bjv,0.36482
+8c99275bcad62fc8,test,Bus,/m/01bjv,0.36401
+315e324eda8c98cd,test,Bus,/m/01bjv,0.36237
+66889c8307d49bc6,validation,Bus,/m/01bjv /m/03n9vx,1.0
+2accb1bb8d4bf0bf,validation,Bus,/m/01bjv /m/03n9vx,0.9746
+28623b1ffc32d7d3,validation,Bus,/m/01bjv,0.96648
+b620ae0dea863c6c,validation,Bus,/m/01bjv /m/03n9vx,0.94599
+facddd3b77209fcf,validation,Bus,/m/01bjv /m/03n9vx,0.89167
+c94eb694388e68dc,validation,Bus,/m/01bjv,0.87469
+11fc59bf4449b19d,validation,Bus,/m/01bjv,0.85837
+286cd437015a8a55,validation,Bus,/m/01bjv /m/02yvhj,0.85318
+4c8bb70a5e3dc4cb,validation,Bus,/m/01bjv,0.83783
+facae8ea0edfc558,validation,Bus,/m/01bjv /m/03n9vx,0.81718
+7e19197da3818c53,validation,Bus,/m/01bjv /m/03n9vx,0.77444
+9fa34f43b920f689,validation,Bus,/m/01bjv /m/02yvhj,0.75178
+dc6da9f51884226e,validation,Bus,/m/01bjv,0.74707
+4039b8cc5d440313,validation,Bus,/m/01bjv,0.73768
+988323cb8718bd18,validation,Bus,/m/01bjv,0.70246
+ea276251a9a18fc1,validation,Bus,/m/01bjv,0.70197
+5688af831de73279,validation,Bus,/m/01bjv /m/03n9vx,0.68363
+88d471e27a133c19,validation,Bus,/m/01bjv,0.66669
+c36edfa89dc8accd,validation,Bus,/m/01bjv,0.65899
+1cd85f7cc478d905,validation,Bus,/m/01bjv /m/03n9vx,0.6547
+971e35742b9196e4,validation,Bus,/m/01bjv /m/03n9vx,0.64751
+43e1adff2f02db64,validation,Bus,/m/01bjv,0.63371
+295c5ba37ac90882,validation,Bus,/m/01bjv,0.63333
+6ec30f9682140282,validation,Bus,/m/01bjv,0.60756
+e1c19875643b041f,validation,Bus,/m/01bjv,0.59811
+816e5c3bfc822700,validation,Bus,/m/01bjv /m/03n9vx,0.5979
+013b99371484d3d5,validation,Bus,/m/01bjv,0.59017
+6ce699ba3a65e521,validation,Bus,/m/01bjv,0.58167
+d58367f87f3617ea,validation,Bus,/m/01bjv,0.58031
+af0af3702109e372,validation,Bus,/m/01bjv,0.56094
+391d6cd82d708762,validation,Bus,/m/01bjv /m/03n9vx,0.55986
+c4654534c99ba80a,validation,Bus,/m/01bjv,0.5549
+8851d9faa6af2db6,validation,Bus,/m/01bjv,0.55479
+c1c05b097eebe3a4,validation,Bus,/m/01bjv,0.54292
+d957035fd4b234d8,validation,Bus,/m/01bjv,0.52889
+71df72bf0f7b67ca,validation,Bus,/m/01bjv,0.51781
+a91d8622ce33b95b,validation,Bus,/m/01bjv,0.5125
+70a8d8c7b542849c,validation,Bus,/m/01bjv /m/03n9vx,0.50486
+3b83a6022f0874be,validation,Bus,/m/01bjv,0.48405
+78eecf7945e7b223,validation,Bus,/m/01bjv,0.48191
+04c9d21d307621e7,validation,Bus,/m/01bjv,0.47746
+4aa6f8e23bbaf89c,validation,Bus,/m/01bjv /m/03n9vx,0.47115
+d0c51cceae14b069,validation,Bus,/m/01bjv,0.45229
+83a9aa71072e0445,validation,Bus,/m/01bjv,0.44833
+286d3c000d8d3591,validation,Bus,/m/01bjv /m/03n9vx,0.44388
+bfc0b7dbe0c8ffa1,validation,Bus,/m/01bjv,0.42616
+9b5c1eaf3136be52,validation,Bus,/m/01bjv,0.40028
+30e6f3ca1da64271,validation,Bus,/m/01bjv,0.38395
+292c1ae06208c267,validation,Bus,/m/01bjv,0.36325
+4a23eee283f294b6,validation,Bus,/m/01bjv,0.35864
+50a8e0f047581eee,validation,Bus,/m/01bjv /m/02yvhj,0.3576
+9054c31d6bc3eaff,validation,Bus,/m/01bjv,0.34036
+c500dd7e90136de2,validation,Bus,/m/01bjv,0.33153
+6c5c1261ed674951,validation,Bus,/m/01bjv,0.32491
+3f10138eb086f2e9,validation,Bus,/m/01bjv,0.32188
+186d668b88451394,validation,Bus,/m/01bjv,0.32115
+0b2167c3a726f68a,validation,Bus,/m/01bjv,0.32019
+8c3a7ca22c0ac8d9,validation,Bus,/m/01bjv,0.31466
+02717d30304f4849,validation,Bus,/m/01bjv,0.30249
+3f7d5b7ffa990565,validation,Bus,/m/01bjv,0.30232
+485e5f37dd13ffab,validation,Bus,/m/01bjv,0.28404
+de8db4e59aa87ae7,validation,Bus,/m/01bjv,0.28031
+002f8241bd829022,validation,Bus,/m/01bjv,0.24172
+79445a6e49ee53b9,validation,Bus,/m/01bjv,0.15937
+cc94d1513871c552,validation,Bus,/m/01bjv,0.15825
+59efbac64f7f5ca7,validation,Bus,/m/01bjv,0.15373
+fe04d1f99e6f9cd7,validation,Bus,/m/01bjv /m/02yvhj,0.14678
+309d8afcf4ab8792,validation,Bus,/m/01bjv,0.14027
+9e98e64ded3c0518,validation,Bus,/m/01bjv,0.13193
+35ef0e05052d6c63,validation,Bus,/m/01bjv,0.12534
+3086056aa65f6250,validation,Lorry,/m/078my /m/07r04,0.99062
+a33960fac17b4d49,validation,Lorry,/m/078my /m/07r04,0.92194
+d3e8b616b0837387,validation,Lorry,/m/078my /m/07r04,0.91419
+a7dc319673854dbd,validation,Lorry,/m/078my /m/07r04,0.87776
+02da35e6e72d6816,validation,Lorry,/m/078my /m/07r04,0.8307
+52091ae4e804074f,validation,Lorry,/m/078my /m/07r04,0.7491
+b3ca82ba52c64268,validation,Lorry,/m/078my /m/07r04,0.71929
+d32dd202ccf68892,validation,Lorry,/m/078my /m/07r04,0.62843
+b8b4b3067dacc773,validation,Lorry,/m/078my /m/07r04,0.61949
+a81c0f3fce94dd29,validation,Lorry,/m/078my /m/07r04,0.50379
+ee7491f23dd3ab4e,validation,Lorry,/m/078my /m/07r04,0.35428
+d7a672ebe49e4504,validation,Lorry,/m/078my /m/07r04,0.34746
+2431e65f68cedf63,validation,Lorry,/m/07r04,1.0
+d9808517e1e4cea3,validation,Lorry,/m/07r04,0.9808
+3cf98ac0a6f4ebbe,validation,Lorry,/m/07r04,0.93363
+be901c9495811be0,validation,Lorry,/m/07r04,0.91952
+597989455edf71ce,validation,Lorry,/m/07r04,0.86875
+15932ce01f712852,validation,Lorry,/m/07r04,0.8589
+3ca305f0d6d5fabe,validation,Lorry,/m/07r04,0.85147
+2ff8fd5d95b7ea73,validation,Lorry,/m/07r04,0.83613
+25f6c6dcf46bcb29,validation,Lorry,/m/07r04,0.82908
+dd2e2012a561dbe7,validation,Lorry,/m/07r04,0.79844
+b4232d48d19ebdea,validation,Lorry,/m/07r04,0.79688
+873bf7fcae5925ba,validation,Lorry,/m/07r04,0.78125
+34af2d63ec69261a,validation,Lorry,/m/07r04,0.75698
+3f06cd7e109ef9a0,validation,Lorry,/m/07r04,0.72575
+3bdd9ceedcfbd1c9,validation,Lorry,/m/07r04,0.70346
+8af639686c2ff2bb,validation,Lorry,/m/07r04,0.69952
+255bfaef93b509cf,validation,Lorry,/m/07r04,0.65707
+706f5e98438a2a4a,validation,Lorry,/m/07r04,0.61144
+4cd304ae96e4a521,validation,Lorry,/m/07r04,0.60604
+0ec0403ce2dee348,validation,Lorry,/m/07r04,0.60408
+8c430d2eb65bd58c,validation,Lorry,/m/07r04,0.58816
+ce3664b6c582a920,validation,Lorry,/m/07r04,0.57646
+79a6209e9b93590d,validation,Lorry,/m/07r04,0.5728
+c306ce3f3c75c4e5,validation,Lorry,/m/07r04,0.5702
+d46c7361fb1eed0f,validation,Lorry,/m/07r04,0.5616
+c67125ffd5e8cde0,validation,Lorry,/m/07r04,0.54242
+92578c0159fc2c34,validation,Lorry,/m/07r04,0.53058
+ede38b49a6619f7c,validation,Lorry,/m/07r04,0.51039
+14ed61601b5ed386,validation,Lorry,/m/07r04,0.44801
+cd73a53b54b0d2d0,validation,Lorry,/m/07r04,0.43998
+627ae5929f890dd9,validation,Lorry,/m/07r04,0.43715
+a6cb3c91062ba6fb,validation,Lorry,/m/07r04,0.4177
+e76e5a349767d47e,validation,Lorry,/m/07r04,0.40876
+72db546b699bbc62,validation,Lorry,/m/07r04,0.40822
+17a7865feb7f7463,validation,Lorry,/m/07r04,0.40683
+37880d7cec2336ac,validation,Lorry,/m/07r04,0.38398
+3aacc9df5fe80ec4,validation,Lorry,/m/07r04,0.3786
+61d4fcd5661df03e,validation,Lorry,/m/07r04,0.34942
+5a0325873e382cdf,validation,Lorry,/m/07r04,0.30653
+1c878debbe70c58a,validation,Lorry,/m/07r04,0.29181
+b0332967bb3702d4,validation,Lorry,/m/07r04,0.27178
+8e530ad68fd86cfe,validation,Lorry,/m/07r04,0.24837
+4fd04315a75f1f0f,validation,Lorry,/m/07r04,0.2029
+09a2b6b7a21899b1,validation,Lorry,/m/07r04,0.19812
+ea424c29e1023859,validation,Lorry,/m/07r04,0.1652
+66f89c2bfbadf8bf,validation,Lorry,/m/07r04,0.13707
+b2d323f23f9490bd,validation,Lorry,/m/07r04,0.1366
+661a10686c2151f3,validation,Lorry,/m/07r04,0.12912
+3b762b13ed78022d,validation,Lorry,/m/07r04,0.10749
+be535a03639b46d3,validation,Lorry,/m/07r04,0.07937
+80d95bae1387f3b2,validation,Lorry,/m/07r04,0.0642
+ea2b24b5577f3aed,validation,Lorry,/m/07r04,0.06275
+1b4350a4f9b13641,validation,Lorry,/m/07r04,0.04552
+94823f91e97688a8,validation,Lorry,/m/07r04,0.03927
+8bc198ca0b0fa7b2,validation,Lorry,/m/07r04,0.037
+eb92e1d9b9c03d6a,validation,Lorry,/m/07r04,0.03408
+8c38193e31b009fe,validation,Lorry,/m/07r04,0.03359
+3faa503009c70368,validation,Lorry,/m/07r04,0.02844
+3d5476c6202bec82,train,Bus,/m/01bjv,1.0
+0df277c7e5ffa21b,train,Bus,/m/01bjv,1.0
+0072c81809385f00,train,Bus,/m/01bjv,0.9986
+189d1c6592ca5cec,train,Bus,/m/01bjv,0.99854
+4df8f20576f54edd,train,Bus,/m/01bjv,0.99854
+587efc1dabff8424,train,Bus,/m/01bjv,0.99854
+0698792d185e319b,train,Bus,/m/01bjv,0.99854
+00f7148b7f9da4c0,train,Bus,/m/01bjv,0.99854
+38effc09b1a7973f,train,Bus,/m/01bjv,0.99854
+64bf53d7339b0d54,train,Bus,/m/01bjv,0.99854
+01b2f97f413eba7d,train,Bus,/m/01bjv /m/02yvhj,0.99854
+183983ce58c1477a,train,Bus,/m/01bjv,0.99854
+68e556c81fc071cb,train,Bus,/m/01bjv,0.99854
+12c596eb625f6521,train,Bus,/m/01bjv,0.9985
+2e178491e4a7fac6,train,Bus,/m/01bjv,0.99844
+10f6bd0f74549cb7,train,Bus,/m/01bjv,0.99844
+2cede756933ea2e9,train,Bus,/m/01bjv,0.99844
+31ea573847a086d1,train,Bus,/m/01bjv,0.99844
+026430da02beed79,train,Bus,/m/01bjv,0.99843
+008e95a340972b70,train,Bus,/m/01bjv,0.99842
+04b534766c390ed8,train,Bus,/m/01bjv,0.99827
+011b61f12b88d1cc,train,Bus,/m/01bjv,0.99818
+0171c29287c62a25,train,Bus,/m/01bjv,0.99792
+012018302261aef7,train,Bus,/m/01bjv,0.99792
+29e5f6c22e06d854,train,Bus,/m/01bjv,0.99783
+0db8b816e79c631c,train,Bus,/m/01bjv,0.99781
+5f09330bf5fe4ba0,train,Bus,/m/01bjv,0.99772
+2b40a375b3da9601,train,Bus,/m/01bjv,0.99762
+00f0d74e7540068b,train,Bus,/m/01bjv,0.99729
+05e23f0fbdb213ff,train,Bus,/m/01bjv,0.99719
+05cc2cff3a665f15,train,Bus,/m/01bjv /m/03n9vx,0.99716
+469e8295e2774e9f,train,Bus,/m/01bjv,0.99716
+5b3e5544a69c1cfd,train,Bus,/m/01bjv,0.99709
+000780f791b71252,train,Bus,/m/01bjv,0.99709
+0186e016e570495a,train,Bus,/m/01bjv,0.99688
+57bc056b7edb4f94,train,Bus,/m/01bjv,0.99688
+5956a5c3f55354e5,train,Bus,/m/01bjv,0.99688
+004e26b41de45ed0,train,Bus,/m/01bjv,0.99676
+071f5f0060321ec8,train,Bus,/m/01bjv,0.99673
+3a0cdc2bb2879deb,train,Bus,/m/01bjv,0.99672
+2c589dbb50f0aa50,train,Bus,/m/01bjv,0.99656
+22b56666b6629d57,train,Bus,/m/01bjv,0.99643
+17bf77ad8f2ddfbb,train,Bus,/m/01bjv,0.99636
+29c12681f5b5cc26,train,Bus,/m/01bjv,0.99603
+0136f2fee5aa51aa,train,Bus,/m/01bjv,0.99593
+67cbc1fcbd033278,train,Bus,/m/01bjv,0.99545
+380fcd568ca53c2e,train,Bus,/m/01bjv,0.99542
+3e8cae6738337096,train,Bus,/m/01bjv,0.99532
+329dbe0e5a23a5ec,train,Bus,/m/01bjv,0.99512
+579075f827319c73,train,Bus,/m/01bjv,0.99491
+6338c4b4bec13cec,train,Bus,/m/01bjv,0.99469
+5ba2d914f47704a2,train,Bus,/m/01bjv,0.99469
+4b31b47eaefdd2a8,train,Bus,/m/01bjv,0.99459
+41465f12fb70f17f,train,Bus,/m/01bjv,0.99438
+5bc9391100297dc6,train,Bus,/m/01bjv,0.99438
+48993921331f3005,train,Bus,/m/01bjv,0.99425
+01bc4eca7a35eac2,train,Bus,/m/01bjv,0.99395
+0e0ac881287ddb3e,train,Bus,/m/01bjv,0.9937
+1ad081c0e7975ae2,train,Bus,/m/01bjv,0.99334
+1d1e8afc60c92fd2,train,Bus,/m/01bjv,0.99226
+033881408bb03d3c,train,Bus,/m/01bjv,0.99188
+42eaf6c3e7683bc1,train,Bus,/m/01bjv,0.99157
+2e6dcc851982a85d,train,Bus,/m/01bjv,0.99115
+46ae8b9cf92ebfda,train,Bus,/m/01bjv,0.99099
+63f7c8715d4c533e,train,Bus,/m/01bjv,0.99042
+0db7a0b864dc2cff,train,Bus,/m/01bjv /m/03n9vx,0.98894
+00f259fc130cbcc5,train,Bus,/m/01bjv,0.98887
+3137da8c563e7c6e,train,Bus,/m/01bjv,0.98696
+45b9dd5a3abe709b,train,Bus,/m/01bjv,0.98469
+46df7b7d0f291fe2,train,Bus,/m/01bjv,0.98447
+6509b14f82cd8d18,train,Bus,/m/01bjv,0.98438
+5097ca2c7431066f,train,Bus,/m/01bjv,0.98328
+3948468b8b235148,train,Bus,/m/01bjv,0.9818
+1e6e6bc6073893ec,train,Bus,/m/01bjv,0.97747
+43921f14c39cfeef,train,Bus,/m/01bjv /m/02yvhj,0.97701
+5c965b7eec9de038,train,Bus,/m/01bjv,0.97283
+18078768c521ff78,train,Bus,/m/01bjv,0.9717
+25bca5d898a85de4,train,Bus,/m/01bjv,0.9714
+4ce5e9957e1ca70c,train,Bus,/m/01bjv,0.97107
+675ac86f923e11ca,train,Bus,/m/01bjv,0.97107
+63557507928055e0,train,Bus,/m/01bjv,0.97094
+64a1d3921a331e38,train,Bus,/m/01bjv,0.97064
+4e1bc84070319fc2,train,Bus,/m/01bjv,0.96982
+3e920a906c6aa920,train,Bus,/m/01bjv /m/02yvhj,0.96864
+4b48a5de005d5162,train,Bus,/m/01bjv,0.96836
+026dfaac277e2a3e,train,Bus,/m/01bjv /m/02yvhj,0.96792
+17be126899ea3ace,train,Bus,/m/01bjv,0.96773
+01b238510d6b482b,train,Bus,/m/01bjv /m/02yvhj,0.96706
+001bdbbf7a3ac993,train,Bus,/m/01bjv,0.96449
+5db0bc986821a14d,train,Bus,/m/01bjv,0.96237
+03ad336e93d5c743,train,Bus,/m/01bjv /m/02yvhj,0.96074
+00c3fb728099e272,train,Bus,/m/01bjv /m/03n9vx,0.96045
+49630eef4c45b3a5,train,Bus,/m/01bjv,0.95921
+2b5f3bac3384000e,train,Bus,/m/01bjv /m/02yvhj,0.95728
+0e82670d579afccb,train,Bus,/m/01bjv,0.95669
+4e4ed52d41603cec,train,Bus,/m/01bjv,0.95455
+203b4c2aa246fb27,train,Bus,/m/01bjv,0.95435
+222118ac279e0b4e,train,Bus,/m/01bjv,0.95258
+07bb1cba4dbc3782,train,Bus,/m/01bjv /m/02yvhj,0.95228
+3bc62c82bcd1b72d,train,Bus,/m/01bjv,0.95188
+05f70a97e68d5e74,train,Bus,/m/01bjv /m/02yvhj,0.9512
+612259bb4941ef9c,train,Bus,/m/01bjv,0.95079
+4ade152b4a0dd06d,train,Bus,/m/01bjv,0.95077
+0b08083a538269eb,train,Bus,/m/01bjv /m/02yvhj,0.94744
+6248316e5c7aca62,train,Bus,/m/01bjv /m/03n9vx,0.94675
+3efff098fe728df5,train,Bus,/m/01bjv,0.94665
+4308aac5574f540d,train,Bus,/m/01bjv,0.94594
+117e95ef5f12afaf,train,Bus,/m/01bjv /m/02yvhj,0.94493
+46cb642db470a193,train,Bus,/m/01bjv,0.94447
+1fe9a0379cffa709,train,Bus,/m/01bjv /m/02yvhj,0.94398
+0780c0bedb9815af,train,Bus,/m/01bjv /m/02yvhj,0.93991
+3ca2ed009931a036,train,Bus,/m/01bjv /m/02yvhj,0.9396
+02d77437758c1805,train,Bus,/m/01bjv,0.93907
+3de0829bd6402b6e,train,Bus,/m/01bjv,0.9365
+26e69f97c290a132,train,Bus,/m/01bjv /m/02yvhj,0.93297
+01746ae82ec46029,train,Bus,/m/01bjv /m/02yvhj,0.93233
+017e2c213211ba8e,train,Bus,/m/01bjv /m/03n9vx,0.93206
+0cd226d15dfbdcaf,train,Bus,/m/01bjv /m/03n9vx,0.93174
+2ce6b1e57b3b1a12,train,Bus,/m/01bjv,0.93172
+57d4fd7921d755f3,train,Bus,/m/01bjv,0.9313
+57edba07104734a6,train,Bus,/m/01bjv,0.93052
+34468f864b03f093,train,Bus,/m/01bjv /m/02yvhj,0.92989
+580f83f6ef1b08d7,train,Bus,/m/01bjv,0.92923
+0324656ed97f8207,train,Bus,/m/01bjv /m/02yvhj,0.92908
+2dc1d2d6ae946384,train,Bus,/m/01bjv /m/03n9vx,0.92778
+554324fbb16e6c5e,train,Bus,/m/01bjv,0.92771
+240f25fc11f34753,train,Bus,/m/01bjv,0.927
+560d62c06c95aeb2,train,Bus,/m/01bjv,0.92689
+3b13c2c588f28979,train,Bus,/m/01bjv,0.92526
+610aded6990794d1,train,Bus,/m/01bjv,0.92486
+202b281314429379,train,Bus,/m/01bjv /m/02yvhj,0.9243
+3b384ccedae91658,train,Bus,/m/01bjv,0.92362
+60bea6ed8dcfc3d5,train,Bus,/m/01bjv,0.92285
+0343b7c739475b3a,train,Bus,/m/01bjv /m/02yvhj,0.91987
+4343fb875bcd6a8f,train,Bus,/m/01bjv,0.91985
+306b3fcc71f05eb8,train,Bus,/m/01bjv /m/03n9vx,0.91929
+4756383390529927,train,Bus,/m/01bjv,0.91859
+3d766b599eab8353,train,Bus,/m/01bjv,0.91776
+2a3f8ced7aa8b530,train,Bus,/m/01bjv,0.91681
+0167351abe844a1a,train,Bus,/m/01bjv,0.91596
+03310d144a630c64,train,Bus,/m/01bjv /m/02yvhj,0.91578
+33626220bef71581,train,Bus,/m/01bjv /m/02yvhj,0.91511
+61a39da68cebde76,train,Bus,/m/01bjv,0.91419
+66be7ec68348adbe,train,Bus,/m/01bjv,0.91378
+2892698e1ff99808,train,Bus,/m/01bjv,0.91361
+68df475cb16eb3e3,train,Bus,/m/01bjv,0.91305
+5fa82f4a3541a365,train,Bus,/m/01bjv,0.91262
+3f03fe375db31e0c,train,Bus,/m/01bjv,0.91177
+4a11e1503e4317a1,train,Bus,/m/01bjv,0.911
+31ea7c7f100e6e7c,train,Bus,/m/01bjv /m/02yvhj,0.91062
+09295dadf4a20e3e,train,Bus,/m/01bjv,0.9106
+0305ad668c4037d1,train,Bus,/m/01bjv /m/02yvhj,0.90992
+64eb098bfc5e0567,train,Bus,/m/01bjv,0.9094
+088ab7fa1133c1bf,train,Bus,/m/01bjv /m/02yvhj,0.90757
+2cea90e99e525d88,train,Bus,/m/01bjv /m/02yvhj,0.90643
+0235b5c0ed2d5d94,train,Bus,/m/01bjv /m/02yvhj,0.90602
+455bb123a8c7c2d8,train,Bus,/m/01bjv,0.90568
+65a905316faa2d2e,train,Bus,/m/01bjv,0.90487
+11c3365cca20e79a,train,Bus,/m/01bjv,0.90218
+5601099778e5c00d,train,Bus,/m/01bjv,0.90187
+18d6856aa125b358,train,Bus,/m/01bjv /m/02yvhj,0.9007
+2d39336dd4478e5c,train,Bus,/m/01bjv,0.89933
+06f1f5015de701b9,train,Bus,/m/01bjv,0.89864
+671193780575ed35,train,Bus,/m/01bjv,0.89718
+5d550555af0f2496,train,Bus,/m/01bjv,0.89706
+00310d0abf32cc01,train,Bus,/m/01bjv,0.89604
+1148cdc083e75c8d,train,Bus,/m/01bjv /m/03n9vx,0.89477
+00ce7ae0c3c740b5,train,Bus,/m/01bjv /m/02yvhj,0.89448
+14190aa18aa83aa7,train,Bus,/m/01bjv,0.89444
+08641203b584c754,train,Bus,/m/01bjv,0.89425
+00d03a35f54e8386,train,Bus,/m/01bjv /m/02yvhj,0.89386
+198d132d2e854679,train,Bus,/m/01bjv /m/02yvhj,0.89378
+44e4d9dafe8d0f1a,train,Bus,/m/01bjv,0.89299
+153c2a9bb22837d3,train,Bus,/m/01bjv,0.89277
+09d7af946636304e,train,Bus,/m/01bjv /m/02yvhj,0.89202
+67ee7b257ebfc7e6,train,Bus,/m/01bjv,0.89063
+5e7ae6d7ee72576f,train,Bus,/m/01bjv,0.88944
+00fedf6008a8f933,train,Bus,/m/01bjv /m/02yvhj,0.8875
+21fb7e17ff1efa98,train,Bus,/m/01bjv,0.88695
+548bb90492cf1cf0,train,Bus,/m/01bjv,0.88611
+0055bdcd0c2965ca,train,Bus,/m/01bjv /m/02yvhj,0.88591
+3f4091ce6259771e,train,Bus,/m/01bjv,0.88536
+33ce4671a947a98a,train,Bus,/m/01bjv,0.88445
+16c7b5fcac45e167,train,Bus,/m/01bjv /m/02yvhj,0.8842
+6884314b8a437258,train,Bus,/m/01bjv,0.88114
+4404db4b80ef5996,train,Bus,/m/01bjv /m/02yvhj,0.87964
+000e83dc68db5ca8,train,Bus,/m/01bjv /m/02yvhj,0.87945
+1e289d591e9a46ea,train,Bus,/m/01bjv,0.87551
+4d37011a99b82d1e,train,Bus,/m/01bjv,0.87546
+5cadad31f145c80a,train,Bus,/m/01bjv,0.8749
+2544d0639f212a96,train,Bus,/m/01bjv,0.8748
+63ec9501bb35e2b8,train,Bus,/m/01bjv,0.87239
+2572ca113d104083,train,Bus,/m/01bjv,0.8721
+413f229e0886f77b,train,Bus,/m/01bjv,0.87156
+234c0fb6a2737322,train,Bus,/m/01bjv,0.87112
+023b6262adf0cda6,train,Bus,/m/01bjv,0.87037
+5076cbdfa3d55477,train,Bus,/m/01bjv,0.86805
+021764ab0167feae,train,Bus,/m/01bjv /m/02yvhj,0.86721
+56838a320c08cd04,train,Bus,/m/01bjv,0.86677
+50e743b5e82b71b0,train,Bus,/m/01bjv,0.8663
+5a0ee42150f8461c,train,Bus,/m/01bjv,0.86553
+0858955ee39b5bbe,train,Bus,/m/01bjv,0.86414
+1fbabbc7b141dcc5,train,Bus,/m/01bjv /m/03n9vx,0.86385
+056fafeb93189530,train,Bus,/m/01bjv /m/02yvhj,0.86339
+03053393e9753d98,train,Bus,/m/01bjv,0.86313
+2c2c67e049b4f506,train,Bus,/m/01bjv /m/02yvhj,0.8625
+24c498ce015ae930,train,Bus,/m/01bjv /m/02yvhj,0.86229
+5dd32eae1a6bbb76,train,Bus,/m/01bjv /m/02yvhj,0.86195
+0112996eca2a29e7,train,Bus,/m/01bjv,0.85662
+015064cd4f943a40,train,Bus,/m/01bjv,0.85607
+2b840801fcd10fad,train,Bus,/m/01bjv,0.85574
+008ed85b989a36ec,train,Bus,/m/01bjv /m/02yvhj,0.85566
+5b3ebaa7117daf86,train,Bus,/m/01bjv,0.85443
+0a7fcdaf3826595a,train,Bus,/m/01bjv,0.85365
+0269f47d51233350,train,Bus,/m/01bjv,0.85246
+467dc76aa7c04880,train,Bus,/m/01bjv /m/03n9vx,0.85197
+036f03402dbfd5d0,train,Bus,/m/01bjv /m/02yvhj,0.85098
+447c9ff274fab842,train,Bus,/m/01bjv,0.85052
+3c7230cf16ec608a,train,Bus,/m/01bjv,0.84981
+443c8e7023404330,train,Bus,/m/01bjv,0.84874
+00c20f0db8cab880,train,Bus,/m/01bjv,0.84861
+3a89dbbdaf170773,train,Bus,/m/01bjv,0.84833
+2165d1c8269fb997,train,Bus,/m/01bjv,0.84726
+02c7eb7d13631624,train,Bus,/m/01bjv,0.84697
+09a326120cf9bdc7,train,Bus,/m/01bjv,0.84572
+0754c0c158c04188,train,Bus,/m/01bjv,0.84439
+2ab04d5a5d726116,train,Bus,/m/01bjv,0.84404
+3955a3faede9f6bb,train,Bus,/m/01bjv,0.84369
+57364a7a8a3669cd,train,Bus,/m/01bjv,0.84353
+197a63ba525eb24c,train,Bus,/m/01bjv,0.84332
+5ccbad0951beeebf,train,Bus,/m/01bjv,0.84146
+4ca8be7bc9c01e4e,train,Bus,/m/01bjv,0.84127
+65c9d62f6cc74da7,train,Bus,/m/01bjv,0.84088
+037b14a2dc6ac356,train,Bus,/m/01bjv /m/02yvhj,0.84078
+3547fb65f74787de,train,Bus,/m/01bjv,0.83775
+4800539a908de4dc,train,Bus,/m/01bjv /m/02yvhj,0.83662
+00687364c5c2f57e,train,Bus,/m/01bjv /m/02yvhj,0.83508
+66d05bfe025c8338,train,Bus,/m/01bjv,0.83484
+321af2e57e5e9e06,train,Bus,/m/01bjv /m/02yvhj,0.83482
+2b21df26b0556777,train,Bus,/m/01bjv,0.83473
+6698d218ce6c545f,train,Bus,/m/01bjv,0.83461
+0fb428a78b101b9b,train,Bus,/m/01bjv,0.83385
+0bfb2e0c6885ba40,train,Bus,/m/01bjv /m/02yvhj,0.83368
+4506d9cd531ba9e5,train,Bus,/m/01bjv,0.83368
+0302b5ef09325ee9,train,Bus,/m/01bjv,0.83127
+39802e2f17ad77bb,train,Bus,/m/01bjv,0.83063
+14fc7587c3248519,train,Bus,/m/01bjv,0.83025
+4065601914bd6b90,train,Bus,/m/01bjv,0.82797
+3e22216d362088e5,train,Bus,/m/01bjv,0.82772
+38e6724786570fd5,train,Bus,/m/01bjv /m/02yvhj,0.82751
+3861170527f5006a,train,Bus,/m/01bjv,0.82705
+65c6ef9b393aba55,train,Bus,/m/01bjv,0.82593
+4404d33c6f118c9c,train,Bus,/m/01bjv,0.82592
+1e450395f64c87c6,train,Bus,/m/01bjv,0.82495
+26670e15f4e98457,train,Bus,/m/01bjv,0.82473
+176452bc20d58d2d,train,Bus,/m/01bjv,0.82296
+5923ac9bcedf90a3,train,Bus,/m/01bjv,0.82282
+11449d01e73a0353,train,Bus,/m/01bjv /m/02yvhj,0.82256
+5c7a6a9cf6cc3788,train,Bus,/m/01bjv,0.82132
+0c0e0b1bfce2a3dd,train,Bus,/m/01bjv /m/03n9vx,0.821
+337a7e81d267dbfb,train,Bus,/m/01bjv,0.81992
+54b23021927a25d6,train,Bus,/m/01bjv,0.81861
+51089c727d5f8abe,train,Bus,/m/01bjv,0.81812
+00d9a751d73ee232,train,Bus,/m/01bjv /m/02yvhj,0.81609
+4451a288f6b18936,train,Bus,/m/01bjv,0.81472
+0dba1bfad74590da,train,Bus,/m/01bjv,0.8145
+3a75c2198770aea6,train,Bus,/m/01bjv,0.81432
+3b7a129ed5a2628a,train,Bus,/m/01bjv,0.81283
+1c3065b3289679c9,train,Bus,/m/01bjv,0.81271
+0177b74f43cd23c9,train,Bus,/m/01bjv /m/02yvhj,0.81259
+0a19fdfeefc3c362,train,Bus,/m/01bjv /m/02yvhj,0.81165
+00d366b6a4bf4e15,train,Bus,/m/01bjv,0.81062
+4b223d28e75b30c4,train,Bus,/m/01bjv,0.81023
+203fb5cd773356cd,train,Bus,/m/01bjv,0.80961
+0716854d2f76553a,train,Bus,/m/01bjv,0.80736
+63211bb8a925e436,train,Bus,/m/01bjv,0.80695
+0bed82ef5256e5ee,train,Bus,/m/01bjv,0.80463
+4b8e378eddae1f2d,train,Bus,/m/01bjv,0.80327
+4dae703e9d012848,train,Bus,/m/01bjv,0.80293
+5838cf0c43a0398c,train,Bus,/m/01bjv,0.80257
+58d1010d2b8ff0b5,train,Bus,/m/01bjv,0.80234
+6772038324f86104,train,Bus,/m/01bjv /m/02yvhj,0.80216
+0203b609336980a4,train,Bus,/m/01bjv,0.80169
+1257369c242fd02e,train,Bus,/m/01bjv,0.80042
+36132111cf04119f,train,Bus,/m/01bjv,0.80005
+6717fc6b9380cf96,train,Bus,/m/01bjv,0.79994
+419724ba4d93b995,train,Bus,/m/01bjv,0.79969
+07e606032d6ad8ed,train,Bus,/m/01bjv /m/02yvhj,0.79847
+06a0bc5a69bd1681,train,Bus,/m/01bjv /m/02yvhj,0.79835
+10dcf3b331cfe923,train,Bus,/m/01bjv /m/02yvhj,0.79823
+152bb5821e4e9e47,train,Bus,/m/01bjv /m/03n9vx,0.79789
+5a70d8ee61103765,train,Bus,/m/01bjv,0.79711
+30cc45f0a8e68248,train,Bus,/m/01bjv,0.79603
+014d074f58b81e48,train,Bus,/m/01bjv,0.79521
+2b1765a11d190969,train,Bus,/m/01bjv,0.79516
+30f3bbe1ecb9e259,train,Bus,/m/01bjv,0.79472
+33e2137e6ac27662,train,Bus,/m/01bjv,0.79246
+2f2a2784f085dee1,train,Bus,/m/01bjv,0.79217
+4cd3228934101a7c,train,Bus,/m/01bjv,0.79201
+3b064db2f62fabb8,train,Bus,/m/01bjv,0.78941
+5ab5a5a76f907ab7,train,Bus,/m/01bjv,0.78926
+60928291ea8ed68d,train,Bus,/m/01bjv,0.7891
+12fe52a1fffa7c1f,train,Bus,/m/01bjv /m/02yvhj,0.78904
+5d6c654ab6ca42cf,train,Bus,/m/01bjv,0.78846
+24b368990c14441a,train,Bus,/m/01bjv,0.78764
+032f6eb3e56fe89b,train,Bus,/m/01bjv,0.78663
+041132a32e7e8204,train,Bus,/m/01bjv /m/02yvhj,0.7865
+0b3f95bd98a76de4,train,Bus,/m/01bjv /m/02yvhj,0.78618
+009b067a652d7d79,train,Bus,/m/01bjv /m/02yvhj,0.78617
+3d5d5da5c9fefdea,train,Bus,/m/01bjv,0.78345
+65be32b8ca952150,train,Bus,/m/01bjv,0.78308
+529d39afa5f5b2b4,train,Bus,/m/01bjv /m/03n9vx,0.78269
+07efc345278e1aa3,train,Bus,/m/01bjv,0.78191
+0fb2c003c669d33c,train,Bus,/m/01bjv,0.78063
+400bafdb626ee03c,train,Bus,/m/01bjv,0.7794
+29b8e5cd09260d64,train,Bus,/m/01bjv,0.77926
+266945d37ee268d5,train,Bus,/m/01bjv,0.77889
+1df4f97b8c8dd396,train,Bus,/m/01bjv /m/03n9vx,0.77854
+659354185090e307,train,Bus,/m/01bjv,0.7776
+4392e72478e73f74,train,Bus,/m/01bjv,0.77718
+14bd95e6af0790db,train,Bus,/m/01bjv,0.77702
+002c48dd05cc3b85,train,Bus,/m/01bjv /m/03n9vx,0.77681
+1a52ca263be71ffb,train,Bus,/m/01bjv /m/02yvhj,0.77666
+0922ccf82a7983a7,train,Bus,/m/01bjv,0.77651
+473173eac8478de0,train,Bus,/m/01bjv,0.77625
+26d55cc64cd7f58d,train,Bus,/m/01bjv,0.77625
+21c14e3e812f63fa,train,Bus,/m/01bjv,0.77604
+5a60473a132a9aa9,train,Bus,/m/01bjv,0.77543
+4dd45f71cb32ee94,train,Bus,/m/01bjv,0.774
+1aa5bd8b5b964219,train,Bus,/m/01bjv,0.77312
+56e925f564f44456,train,Bus,/m/01bjv,0.77228
+3de5c3861d55a253,train,Bus,/m/01bjv,0.77139
+549a3b1169ae0a56,train,Bus,/m/01bjv,0.77093
+36769ef721eb61d7,train,Bus,/m/01bjv,0.77038
+67b0b9e999d5e516,train,Bus,/m/01bjv,0.77006
+2aaa529f326f1219,train,Bus,/m/01bjv,0.76918
+4a62b94a60780e92,train,Bus,/m/01bjv,0.76765
+0e4b99496fdad186,train,Bus,/m/01bjv,0.76736
+603fe085d5bb76c5,train,Bus,/m/01bjv /m/03n9vx,0.76687
+537f82c18f30458e,train,Bus,/m/01bjv,0.76631
+048c200c02bb257e,train,Bus,/m/01bjv,0.76613
+59a1b5ea12c27800,train,Bus,/m/01bjv,0.76443
+025d0abb8f2ef2d6,train,Bus,/m/01bjv /m/03n9vx,0.76365
+0881bcd9d91c6b98,train,Bus,/m/01bjv,0.76183
+32098b1f3c5c786d,train,Bus,/m/01bjv,0.76175
+1f303178d57d6e2e,train,Bus,/m/01bjv,0.76117
+1bb570757e5bb503,train,Bus,/m/01bjv,0.76071
+6429af4e2f3dc057,train,Bus,/m/01bjv,0.76061
+67bcb02e2cb004fc,train,Bus,/m/01bjv,0.76023
+45cf4ae90f70a9b2,train,Bus,/m/01bjv,0.75999
+4a2f293e961ef4da,train,Bus,/m/01bjv,0.75819
+147b198f426222c1,train,Bus,/m/01bjv,0.75818
+1553d02da8a71f5b,train,Bus,/m/01bjv,0.758
+43393c6af0d06aa0,train,Bus,/m/01bjv,0.75764
+10277cf0860d22d4,train,Bus,/m/01bjv /m/02yvhj,0.75764
+02f354aee16a95d1,train,Bus,/m/01bjv /m/02yvhj,0.75703
+0c2c324f84a3ed07,train,Bus,/m/01bjv /m/02yvhj,0.75619
+1a6882768edd31ab,train,Bus,/m/01bjv,0.75584
+0ef96ab962ec6ba4,train,Bus,/m/01bjv,0.7548
+4420093af70dab85,train,Bus,/m/01bjv,0.75418
+0193991401f83e64,train,Bus,/m/01bjv,0.75372
+02a8af9d57bafa8c,train,Bus,/m/01bjv,0.75285
+674287d7a238263e,train,Bus,/m/01bjv,0.75173
+41ce9bcda03e3817,train,Bus,/m/01bjv,0.75072
+695a2ef35ac1c023,train,Bus,/m/01bjv,0.75024
+1564d5f84a9b9f7c,train,Bus,/m/01bjv,0.74976
+3d8228ad5553056b,train,Bus,/m/01bjv,0.74919
+020c44e9a968c4ce,train,Bus,/m/01bjv,0.74918
+0dde5eef45b90805,train,Bus,/m/01bjv,0.74906
+3faa916f7e56acde,train,Bus,/m/01bjv,0.74875
+6641a2f004915c04,train,Bus,/m/01bjv,0.74826
+126e00f7c323d676,train,Bus,/m/01bjv,0.74768
+21e85eba338c718a,train,Bus,/m/01bjv,0.7473
+0b345093e6e9b725,train,Bus,/m/01bjv /m/02yvhj,0.74699
+3eb6b53d13eb65a4,train,Bus,/m/01bjv,0.74665
+2b116a749434b269,train,Bus,/m/01bjv /m/02yvhj,0.7463
+029cab6dbbc5eab6,train,Bus,/m/01bjv /m/02yvhj,0.74606
+50e258b423d1b754,train,Bus,/m/01bjv,0.74573
+1a1a7b5d0b64b4f2,train,Bus,/m/01bjv,0.74538
+12d13b0f84b6a1e3,train,Bus,/m/01bjv,0.74461
+108fe989d2962a60,train,Bus,/m/01bjv /m/02yvhj,0.74286
+1449c3731bfe5a41,train,Bus,/m/01bjv /m/02yvhj,0.7413
+32e2fd5aba8475a8,train,Bus,/m/01bjv,0.7402
+0f28a992e22c6b10,train,Bus,/m/01bjv /m/03n9vx,0.73982
+5076c50e284d9f8a,train,Bus,/m/01bjv,0.73976
+01f693ee3da9ced7,train,Bus,/m/01bjv,0.73974
+3e7742c7485b014b,train,Bus,/m/01bjv,0.7395
+0927554896f7afcb,train,Bus,/m/01bjv,0.73938
+2b782cb8995d2c7c,train,Bus,/m/01bjv,0.73921
+36a80a83c1eb008e,train,Bus,/m/01bjv,0.73878
+1759271e6348f3b4,train,Bus,/m/01bjv /m/03n9vx,0.73836
+49a5665de37e5600,train,Bus,/m/01bjv,0.73822
+23efffdba7f89f4b,train,Bus,/m/01bjv,0.73725
+4182a72f8495a133,train,Bus,/m/01bjv,0.73559
+245f4f30d3c15337,train,Bus,/m/01bjv,0.73553
+0068633242ebb5da,train,Bus,/m/01bjv,0.73537
+0e157d791487dbb2,train,Bus,/m/01bjv /m/03n9vx,0.73528
+3c55270cd2b68fb5,train,Bus,/m/01bjv,0.73468
+6212bf665add5877,train,Bus,/m/01bjv,0.73357
+14c4ec4cf1aa51c7,train,Bus,/m/01bjv /m/02yvhj,0.73351
+3d116976de30ca23,train,Bus,/m/01bjv,0.73313
+000812dcf304a8e7,train,Bus,/m/01bjv /m/02yvhj,0.73311
+2636d7d813d42624,train,Bus,/m/01bjv,0.73304
+682865f4ee135128,train,Bus,/m/01bjv,0.73301
+0238b78bec43550e,train,Bus,/m/01bjv,0.73187
+67f8a6fcf8efb33c,train,Bus,/m/01bjv,0.73056
+542cad20e2ae5508,train,Bus,/m/01bjv,0.72986
+56d09d89548adb6e,train,Bus,/m/01bjv,0.7287
+22a74841a6af3806,train,Bus,/m/01bjv,0.72869
+645e59865a54a696,train,Bus,/m/01bjv,0.72701
+01ed284e44b9beec,train,Bus,/m/01bjv,0.72638
+3f98a877ef91e5ba,train,Bus,/m/01bjv,0.72636
+1ff6b6523594de84,train,Bus,/m/01bjv,0.7263
+456e28fe24debc13,train,Bus,/m/01bjv,0.72621
+3b83da6a7f4b4846,train,Bus,/m/01bjv,0.72502
+08519d26e1316aa8,train,Bus,/m/01bjv,0.72456
+30294423bab9c578,train,Bus,/m/01bjv /m/03n9vx,0.72425
+0fff210cd6af51bf,train,Bus,/m/01bjv,0.7241
+62361a1038e0b61b,train,Bus,/m/01bjv,0.72328
+5b83a966139cdfc1,train,Bus,/m/01bjv,0.72283
+23b71f5bbd2bafcd,train,Bus,/m/01bjv,0.72236
+39fc34989db661ad,train,Bus,/m/01bjv,0.72213
+308e321954252948,train,Bus,/m/01bjv,0.72205
+54a780e2bec7568c,train,Bus,/m/01bjv,0.72168
+180174fa0bc81a6a,train,Bus,/m/01bjv,0.72122
+636474be9a411a07,train,Bus,/m/01bjv,0.72094
+4b416e2fa5304170,train,Bus,/m/01bjv,0.72037
+08d68cc3511c5b36,train,Bus,/m/01bjv,0.72019
+3b3444fb843a5c3f,train,Bus,/m/01bjv,0.71978
+0266b91d58e2c16f,train,Bus,/m/01bjv,0.71932
+30059f7f0701a8ae,train,Bus,/m/01bjv,0.71923
+2224d5593dc4326e,train,Bus,/m/01bjv,0.71879
+388097dda18cfca2,train,Bus,/m/01bjv,0.71825
+2c4c828c5788c379,train,Bus,/m/01bjv,0.71715
+60baef3fab970d5a,train,Bus,/m/01bjv,0.71596
+3db93df5a35dade3,train,Bus,/m/01bjv,0.71546
+03d1b4e7ad05beae,train,Bus,/m/01bjv,0.71542
+60cbe81a181ca851,train,Bus,/m/01bjv /m/03n9vx,0.71532
+223382eeaef8c3da,train,Bus,/m/01bjv,0.71367
+38bdc9c39878bb6b,train,Bus,/m/01bjv,0.71325
+3960c409593ddbba,train,Bus,/m/01bjv,0.71284
+04665d1fc184e28c,train,Bus,/m/01bjv /m/03n9vx,0.71125
+21c49d27546ce4a2,train,Bus,/m/01bjv,0.70947
+1829b7c798629c23,train,Bus,/m/01bjv,0.70923
+52d191855581c4e9,train,Bus,/m/01bjv,0.70904
+442cce480c35e265,train,Bus,/m/01bjv,0.70828
+35a3685f079242eb,train,Bus,/m/01bjv,0.70802
+64f8db6c69a8e3d9,train,Bus,/m/01bjv,0.70776
+15478f1fa5b648f4,train,Bus,/m/01bjv,0.7076
+594591eee472773c,train,Bus,/m/01bjv,0.70723
+5b05ac1b136dc7d5,train,Bus,/m/01bjv,0.70705
+54d77e0b0381ca2f,train,Bus,/m/01bjv,0.70686
+1e05c93f839372ad,train,Bus,/m/01bjv,0.70621
+40d0de94f9a9bec5,train,Bus,/m/01bjv,0.70605
+1558947cd1d2f336,train,Bus,/m/01bjv,0.70603
+4eba66138bd28e87,train,Bus,/m/01bjv,0.70555
+3b757cee42660f04,train,Bus,/m/01bjv,0.70555
+6ad68b83055fad4a,train,Bus,/m/01bjv,0.70533
+3f0ce1ded7dd197c,train,Bus,/m/01bjv,0.70524
+0263e5211529abf4,train,Bus,/m/01bjv,0.70517
+32016d89ba3f51a1,train,Bus,/m/01bjv,0.705
+60c25e39f5c97f89,train,Bus,/m/01bjv,0.705
+23a770c0197e4a5b,train,Bus,/m/01bjv,0.70492
+24a24ec3d4f9ae36,train,Bus,/m/01bjv,0.70434
+43f424e2bf502688,train,Bus,/m/01bjv,0.70428
+13fc8e432b961068,train,Bus,/m/01bjv,0.70423
+04e10114d0cd3e73,train,Bus,/m/01bjv,0.70386
+126e9a3f8a23b7ed,train,Bus,/m/01bjv,0.70342
+00cfc8eee9f42dcb,train,Bus,/m/01bjv,0.7013
+16ae8a778c64e32d,train,Bus,/m/01bjv,0.70123
+4d332826206c056a,train,Bus,/m/01bjv,0.70077
+10e3073257279612,train,Bus,/m/01bjv /m/02yvhj,0.70064
+287508cc376a5f0d,train,Bus,/m/01bjv,0.70018
+00f964619cc0aad1,train,Bus,/m/01bjv,0.69983
+0045d88407bab692,train,Bus,/m/01bjv,0.69947
+2e1852e2c31e5d6b,train,Bus,/m/01bjv,0.69925
+28a3755ae31da51c,train,Bus,/m/01bjv,0.6991
+479012386aa308fb,train,Bus,/m/01bjv,0.69902
+0a7689b7d3b93254,train,Bus,/m/01bjv,0.69894
+3c64a162414817c3,train,Bus,/m/01bjv,0.6985
+032db740a2d1093f,train,Bus,/m/01bjv,0.69848
+21a0b0731fa94c11,train,Bus,/m/01bjv,0.69837
+398724e7d43cfaf2,train,Bus,/m/01bjv,0.69836
+5c44e181b76e1bab,train,Bus,/m/01bjv,0.69804
+646de1b68da1c951,train,Bus,/m/01bjv,0.69766
+416f2808e6774766,train,Bus,/m/01bjv,0.69754
+353097ab982a9f79,train,Bus,/m/01bjv,0.6972
+58e92d20a4413f15,train,Bus,/m/01bjv,0.69683
+3ca132f99ab6cd1a,train,Bus,/m/01bjv,0.69664
+20225397f642ff82,train,Bus,/m/01bjv,0.69652
+118acb0433e89664,train,Bus,/m/01bjv,0.69647
+42d5ee903f845a30,train,Bus,/m/01bjv /m/03n9vx,0.69578
+00d9db3d2c186504,train,Bus,/m/01bjv,0.69422
+5139d69bf69bd7e4,train,Bus,/m/01bjv,0.69403
+670920575be7e7b0,train,Bus,/m/01bjv,0.69365
+60917981ca9ce63e,train,Bus,/m/01bjv,0.6924
+5c604ce4fd5b814c,train,Bus,/m/01bjv,0.69156
+4608d007573c1183,train,Bus,/m/01bjv,0.69146
+29be512993bc3b1b,train,Bus,/m/01bjv,0.69055
+54d8479466486567,train,Bus,/m/01bjv,0.69037
+19dbd45565a2bd6c,train,Bus,/m/01bjv,0.69
+5b75fc6ba8d0879f,train,Bus,/m/01bjv /m/03n9vx,0.68937
+01c3702f209b5eaa,train,Bus,/m/01bjv /m/03n9vx,0.68797
+13b558fe5be7ea32,train,Bus,/m/01bjv /m/03n9vx,0.68707
+5b8f5fd540f8fc30,train,Bus,/m/01bjv,0.68693
+4629b4c3e211d0e3,train,Bus,/m/01bjv,0.68654
+5cc4d1df24a0003b,train,Bus,/m/01bjv,0.6857
+22fa13158e45a370,train,Bus,/m/01bjv,0.68507
+5d2f911429efce3f,train,Bus,/m/01bjv,0.68505
+005e1faed531ae7e,train,Bus,/m/01bjv /m/03n9vx,0.68421
+0b5890eed288c58e,train,Bus,/m/01bjv,0.68404
+23053468ca4cff9f,train,Bus,/m/01bjv,0.68396
+113240f1c3cd862d,train,Bus,/m/01bjv,0.68354
+5e266eec718c0139,train,Bus,/m/01bjv,0.68297
+4288d6901bd9841a,train,Bus,/m/01bjv /m/03n9vx,0.68277
+311485370cc38385,train,Bus,/m/01bjv,0.68207
+02ef6de789b37127,train,Bus,/m/01bjv,0.68183
+4ea3a0fc9823047d,train,Bus,/m/01bjv,0.68112
+5949b9b4b6ffa975,train,Bus,/m/01bjv,0.68105
+1671c41376888f0d,train,Bus,/m/01bjv,0.68105
+1e2a3c6f6c8390df,train,Bus,/m/01bjv,0.67993
+300892940a0358e7,train,Bus,/m/01bjv,0.67989
+2521beafa8b36a8a,train,Bus,/m/01bjv,0.67957
+26f398940c96a9ec,train,Bus,/m/01bjv,0.67956
+693a8d1c6dc8b63d,train,Bus,/m/01bjv,0.67952
+3f2c0593cd79043b,train,Bus,/m/01bjv,0.67887
+48dd3f5a79b709f7,train,Bus,/m/01bjv,0.67881
+03ab132d14415426,train,Bus,/m/01bjv /m/02yvhj,0.67848
+0259bf33bfc94771,train,Bus,/m/01bjv,0.67837
+19d32d90c5ed3340,train,Bus,/m/01bjv /m/02yvhj,0.67813
+17f209c75671b816,train,Bus,/m/01bjv,0.67793
+2a63625c84713526,train,Bus,/m/01bjv,0.67698
+0e9895c2c8caba7e,train,Bus,/m/01bjv,0.67691
+5db1e7da5c3e353a,train,Bus,/m/01bjv,0.67685
+5b9460d03fdceb2d,train,Bus,/m/01bjv,0.67625
+3cf877855a9d794a,train,Bus,/m/01bjv,0.67551
+54a804ad9e090629,train,Bus,/m/01bjv,0.67547
+02e523f39066742d,train,Bus,/m/01bjv,0.6751
+0248fc7d3b176cdc,train,Bus,/m/01bjv,0.67436
+1300802003e2ec2c,train,Bus,/m/01bjv,0.67427
+36a5f618fedd5356,train,Bus,/m/01bjv,0.67424
+02ede779fbbe2a3c,train,Bus,/m/01bjv,0.67407
+1479292dd2754eba,train,Bus,/m/01bjv,0.67338
+1562290d20915a04,train,Bus,/m/01bjv,0.67245
+035d8be177bb2108,train,Bus,/m/01bjv,0.67191
+2ee7c589dadb2648,train,Bus,/m/01bjv,0.67097
+602e7e1c6d513470,train,Bus,/m/01bjv /m/03n9vx,0.66976
+2eadc5f6959ccce4,train,Bus,/m/01bjv,0.66916
+67ff28bbec29626b,train,Bus,/m/01bjv,0.66898
+1e358f2c1578528b,train,Bus,/m/01bjv,0.66865
+40eac9ab1bfbb41a,train,Bus,/m/01bjv,0.66836
+6562b9dd98534552,train,Bus,/m/01bjv,0.66744
+08087292607240ac,train,Bus,/m/01bjv,0.66725
+117915296cfcc0c7,train,Bus,/m/01bjv,0.66674
+00eed222dd2f6033,train,Bus,/m/01bjv /m/03n9vx,0.66673
+01452e77f9270861,train,Bus,/m/01bjv /m/03n9vx,0.66594
+0d43622f49a4f8ac,train,Bus,/m/01bjv,0.66582
+6a489844eb3e3c0a,train,Bus,/m/01bjv,0.66483
+5bac4c10060daf4c,train,Bus,/m/01bjv,0.66438
+30b805b40c940dce,train,Bus,/m/01bjv,0.66428
+4b394c4917c3b9be,train,Bus,/m/01bjv,0.66426
+1695fbe72088832e,train,Bus,/m/01bjv,0.66251
+08c046c397102346,train,Bus,/m/01bjv,0.6625
+31a353ad0e9041ea,train,Bus,/m/01bjv,0.66235
+36a9a0e1a0a3b38c,train,Bus,/m/01bjv,0.66193
+154063799e619331,train,Bus,/m/01bjv,0.66188
+1875c226e6b81d7c,train,Bus,/m/01bjv,0.66122
+288d6239081c2803,train,Bus,/m/01bjv /m/03n9vx,0.6608
+03dffbaa8d9a8e69,train,Bus,/m/01bjv,0.66043
+5ac4904807ec048c,train,Bus,/m/01bjv,0.66015
+66be229030d5dd1f,train,Bus,/m/01bjv,0.66004
+2949787216d67bba,train,Bus,/m/01bjv,0.65976
+25263bc2a263bfa3,train,Bus,/m/01bjv /m/03n9vx,0.65919
+61782fbc086e91cb,train,Bus,/m/01bjv,0.65816
+0557922489a72004,train,Bus,/m/01bjv,0.65795
+59b1c028bd8b08dc,train,Bus,/m/01bjv,0.65793
+6051c7c192e56012,train,Bus,/m/01bjv,0.65681
+25e1d90991c70ee5,train,Bus,/m/01bjv,0.65642
+59ae28282b769f59,train,Bus,/m/01bjv,0.65637
+65716d56db8f9865,train,Bus,/m/01bjv,0.65603
+0419c0921285f053,train,Bus,/m/01bjv,0.65548
+2cc46287941fa2ff,train,Bus,/m/01bjv,0.65534
+228614f17b09e555,train,Bus,/m/01bjv,0.65502
+3085184efb6b6e31,train,Bus,/m/01bjv,0.65437
+4a3e69f3f9065c06,train,Bus,/m/01bjv,0.6541
+1ec319f12b224321,train,Bus,/m/01bjv,0.65404
+3da656476a29ba2a,train,Bus,/m/01bjv,0.65318
+0069bac022daedf4,train,Bus,/m/01bjv,0.65272
+40870c4e34acbd9c,train,Bus,/m/01bjv,0.65257
+54c539b4e2be5b93,train,Bus,/m/01bjv,0.65195
+5de3c866544498ba,train,Bus,/m/01bjv,0.6519
+1d32c0ebcf72fe5e,train,Bus,/m/01bjv,0.65167
+4c82493a2adcd9e4,train,Bus,/m/01bjv,0.65154
+2d42d1a5d6d7ee30,train,Bus,/m/01bjv,0.65146
+02923b26cbcb8b0b,train,Bus,/m/01bjv /m/02yvhj,0.65123
+5ff7b1ed7ede55c1,train,Bus,/m/01bjv,0.65087
+00b98420922097e3,train,Bus,/m/01bjv,0.65001
+176821f452c5e0b2,train,Bus,/m/01bjv,0.64951
+07d61c5699b6f4da,train,Bus,/m/01bjv,0.64932
+345d130d5af4766c,train,Bus,/m/01bjv,0.64913
+20514cfccbb4a2ab,train,Bus,/m/01bjv /m/03n9vx,0.64846
+02dc44968576c539,train,Bus,/m/01bjv,0.64816
+0f55a570b2085a35,train,Bus,/m/01bjv /m/02yvhj,0.64732
+674a2fe1734e2622,train,Bus,/m/01bjv,0.64685
+2edd89774519c784,train,Bus,/m/01bjv,0.64683
+333de51d452a96b7,train,Bus,/m/01bjv,0.64674
+5b7fe7dcf4cc768e,train,Bus,/m/01bjv,0.64673
+2cd7c9a95beda542,train,Bus,/m/01bjv,0.64594
+3ad13b1e94378532,train,Bus,/m/01bjv,0.64519
+55139e766bf3d684,train,Bus,/m/01bjv,0.64507
+22570723d36d2c5f,train,Bus,/m/01bjv,0.64451
+5b049df1fa59ee0c,train,Bus,/m/01bjv,0.64388
+1e553c5a0b8e3960,train,Bus,/m/01bjv,0.64346
+1df41e9f894238a6,train,Bus,/m/01bjv,0.64336
+44174e0e984b0876,train,Bus,/m/01bjv,0.64319
+1ed9ca58b0c6c297,train,Bus,/m/01bjv,0.64262
+5007d33ec67b1fde,train,Bus,/m/01bjv,0.6421
+008e92ff98f6f209,train,Bus,/m/01bjv /m/03n9vx,0.64206
+479043d19fdb741c,train,Bus,/m/01bjv,0.64185
+18f91bdafa119c91,train,Bus,/m/01bjv,0.64174
+600ce764bb6b6226,train,Bus,/m/01bjv /m/02yvhj,0.64169
+022b4b27726e6d5b,train,Bus,/m/01bjv,0.64055
+04e3097ac2f57647,train,Bus,/m/01bjv /m/03n9vx,0.64049
+541ef159d8ea4b6c,train,Bus,/m/01bjv,0.64034
+012271965a163e18,train,Bus,/m/01bjv,0.64002
+35440f3c9e6e3d8c,train,Bus,/m/01bjv,0.63964
+320f0c2c0ad53737,train,Bus,/m/01bjv,0.63947
+06e9d5a5e85ae3e2,train,Bus,/m/01bjv,0.63914
+50885bb237571d90,train,Bus,/m/01bjv,0.63852
+2f42c33b57029e2e,train,Bus,/m/01bjv,0.63831
+4f76f6a5a7a1a955,train,Bus,/m/01bjv /m/03n9vx,0.63812
+5d1b5ba65721d3c3,train,Bus,/m/01bjv,0.63781
+00f2172c2772b8fc,train,Bus,/m/01bjv,0.6377
+37be20e8bfb800a3,train,Bus,/m/01bjv,0.63767
+1704c006b921919f,train,Bus,/m/01bjv /m/03n9vx,0.6375
+0986b711021d9405,train,Bus,/m/01bjv /m/03n9vx,0.63681
+5674648bbc4768ef,train,Bus,/m/01bjv,0.63627
+5dfb6d4788153ecc,train,Bus,/m/01bjv,0.63606
+36819650836a32f6,train,Bus,/m/01bjv,0.6358
+03f4656b1e3499b9,train,Bus,/m/01bjv,0.63574
+0838885b9a670987,train,Bus,/m/01bjv,0.63517
+4e71521a80f0b119,train,Bus,/m/01bjv,0.63488
+570390eb9169b73f,train,Bus,/m/01bjv,0.63447
+170c46bfd350a533,train,Bus,/m/01bjv,0.6342
+00a56327032571c8,train,Bus,/m/01bjv,0.6342
+2364e615592f1fe0,train,Bus,/m/01bjv,0.63403
+09707b37906e21d8,train,Bus,/m/01bjv /m/03n9vx,0.63367
+411de8a746eb88bf,train,Bus,/m/01bjv,0.63361
+0de41ac1e800611b,train,Bus,/m/01bjv,0.63317
+146dc978d9af60ea,train,Bus,/m/01bjv,0.63273
+458de3d669c8553f,train,Bus,/m/01bjv,0.63252
+1189e94311b7e16a,train,Bus,/m/01bjv,0.63248
+580f0e700a56d2b5,train,Bus,/m/01bjv,0.63219
+51992111c1c9dae0,train,Bus,/m/01bjv,0.63218
+639b864ffa4cb6a6,train,Bus,/m/01bjv,0.63218
+0fe45607c37a0da2,train,Bus,/m/01bjv /m/03n9vx,0.63177
+5cc142ff71e2d115,train,Bus,/m/01bjv,0.63128
+42ab6d1ecdf765d0,train,Bus,/m/01bjv,0.6312
+03598cbfd8a5ed4f,train,Bus,/m/01bjv /m/03n9vx,0.63084
+081a7bd7733388d8,train,Bus,/m/01bjv,0.63077
+2f9d78c077cd3a55,train,Bus,/m/01bjv,0.62997
+0d247641b3d720a0,train,Bus,/m/01bjv /m/03n9vx,0.62954
+02e4ba3c19e0b891,train,Bus,/m/01bjv,0.62909
+03597d4929715be6,train,Bus,/m/01bjv /m/02yvhj,0.62902
+2fe05f8b84a21bc5,train,Bus,/m/01bjv,0.629
+0262fc6898c51fcb,train,Bus,/m/01bjv /m/03n9vx,0.62889
+291e6149e2b906cc,train,Bus,/m/01bjv,0.62863
+45808c512ac6757e,train,Bus,/m/01bjv,0.62765
+01a1def8bf6b9e53,train,Bus,/m/01bjv,0.62544
+34f94d00623098fc,train,Bus,/m/01bjv,0.62461
+6650bf75456a3740,train,Bus,/m/01bjv,0.62442
+501089448b11021a,train,Bus,/m/01bjv,0.6242
+3b7571c90b48892c,train,Bus,/m/01bjv,0.62401
+2760e084478358a8,train,Bus,/m/01bjv,0.62389
+5a7206512531d738,train,Bus,/m/01bjv,0.62317
+55238a700684be12,train,Bus,/m/01bjv,0.62281
+018273ccfbe71fb1,train,Bus,/m/01bjv,0.6228
+1b9b69049c5aa164,train,Bus,/m/01bjv,0.62244
+27a3bf82e84dfcf2,train,Bus,/m/01bjv,0.62237
+314791f8886b0cb4,train,Bus,/m/01bjv,0.62205
+4c4940f21675fbcf,train,Bus,/m/01bjv,0.62143
+2246393459bddf5d,train,Bus,/m/01bjv,0.62141
+0aaf52421503c5b6,train,Bus,/m/01bjv,0.62121
+612db8f608b8b067,train,Bus,/m/01bjv,0.62114
+30a56b9cac34c79e,train,Bus,/m/01bjv,0.62107
+41dcb1f067c08af5,train,Bus,/m/01bjv,0.62095
+12fbe0c72cfd9421,train,Bus,/m/01bjv,0.6204
+0c9cd7afb59c3b80,train,Bus,/m/01bjv /m/03n9vx,0.61946
+291499a93e0af878,train,Bus,/m/01bjv,0.61944
+66781b84cae37bc3,train,Bus,/m/01bjv,0.61937
+3267c46f7a6663c1,train,Bus,/m/01bjv,0.61928
+3f658e5035332eba,train,Bus,/m/01bjv,0.61922
+61703f925b3de165,train,Bus,/m/01bjv /m/03n9vx,0.61911
+57e4f07393bf391b,train,Bus,/m/01bjv,0.61905
+3842d4c369057978,train,Bus,/m/01bjv,0.61813
+64a340856be463d7,train,Bus,/m/01bjv,0.61683
+34f6a140cae07ad1,train,Bus,/m/01bjv,0.61667
+05be9e4047f4de52,train,Bus,/m/01bjv /m/03n9vx,0.61636
+1ee98c6bf28d3d7e,train,Bus,/m/01bjv,0.61616
+2d06f6df7b46f3ca,train,Bus,/m/01bjv,0.61613
+31a508dc2d36f378,train,Bus,/m/01bjv,0.61597
+0b80c49f717b5563,train,Bus,/m/01bjv /m/02yvhj,0.61589
+037fed6575be0892,train,Bus,/m/01bjv,0.61574
+644e1fd61a1c6e6b,train,Bus,/m/01bjv,0.61488
+01950632bd1b3c4a,train,Bus,/m/01bjv /m/03n9vx,0.61444
+64188bebfa7dbd6b,train,Bus,/m/01bjv,0.61342
+01d6f41621d983a0,train,Bus,/m/01bjv /m/02yvhj,0.61323
+0378b2b367494fae,train,Bus,/m/01bjv,0.61309
+00fce9f060ba3884,train,Bus,/m/01bjv /m/03n9vx,0.61293
+4c6da30bfe5613c6,train,Bus,/m/01bjv,0.61233
+554ba810428825b5,train,Bus,/m/01bjv,0.61225
+016393f1907f835b,train,Bus,/m/01bjv,0.61192
+5e1b19672432a83f,train,Bus,/m/01bjv /m/03n9vx,0.61181
+5c4aca165c06fc91,train,Bus,/m/01bjv,0.61148
+1c4915190a748798,train,Bus,/m/01bjv,0.61124
+3c3517ce812169f9,train,Bus,/m/01bjv,0.61053
+00e4cd60e84c0463,train,Bus,/m/01bjv,0.60973
+01fb8b5325e992d9,train,Bus,/m/01bjv /m/03n9vx,0.60945
+12419dc35795d29e,train,Bus,/m/01bjv,0.60936
+025e4746a6448637,train,Bus,/m/01bjv,0.60919
+025d205e2daeb2d8,train,Bus,/m/01bjv,0.60909
+155ecabecefd9487,train,Bus,/m/01bjv /m/03n9vx,0.60898
+1168647385c43306,train,Bus,/m/01bjv /m/02yvhj,0.60813
+015e4368fc9b19a1,train,Bus,/m/01bjv /m/02yvhj,0.60797
+44206f6bddfe55c8,train,Bus,/m/01bjv,0.60772
+0fd196985b17ebde,train,Bus,/m/01bjv,0.6075
+4c20358975804b83,train,Bus,/m/01bjv,0.60728
+16717d16aadc7f69,train,Bus,/m/01bjv,0.60654
+0d8d563a6de63f80,train,Bus,/m/01bjv /m/03n9vx,0.60652
+5a5a11676c3b7e60,train,Bus,/m/01bjv,0.60632
+188300b729603849,train,Bus,/m/01bjv,0.60595
+4c932794e9dc1e23,train,Bus,/m/01bjv,0.6056
+554988be542839ca,train,Bus,/m/01bjv,0.60557
+1f2a24a85acbd2a3,train,Bus,/m/01bjv,0.60546
+0a853339d037ca7e,train,Bus,/m/01bjv /m/03n9vx,0.60518
+098e9a7306bbf3c9,train,Bus,/m/01bjv,0.60502
+313eabf2d30328ae,train,Bus,/m/01bjv,0.60502
+4b893390f27102c8,train,Bus,/m/01bjv,0.60463
+3ba9e86ce00f87d3,train,Bus,/m/01bjv,0.60433
+1718ffb3d2edfe3e,train,Bus,/m/01bjv /m/02yvhj,0.60425
+29e0fe3e50ca5cde,train,Bus,/m/01bjv,0.60398
+1bac701471f3429f,train,Bus,/m/01bjv,0.60384
+0e6d6258448c8fef,train,Bus,/m/01bjv,0.60382
+506f9493ea109bda,train,Bus,/m/01bjv,0.60362
+04d5f2305aae50b8,train,Bus,/m/01bjv,0.60331
+5b9d766d16c87a44,train,Bus,/m/01bjv,0.60325
+23764f6d0ddf59b6,train,Bus,/m/01bjv,0.60243
+1ce4f78534c54bc2,train,Bus,/m/01bjv,0.6024
+406103d44ab21564,train,Bus,/m/01bjv,0.60239
+2949c3928bdbc2ae,train,Bus,/m/01bjv,0.60233
+02b43d2d16beca01,train,Bus,/m/01bjv /m/02yvhj,0.60202
+45d52a7f3ae4d191,train,Bus,/m/01bjv,0.6019
+358c5f6b98b5bc15,train,Bus,/m/01bjv,0.6002
+13a6f9d4863dc345,train,Bus,/m/01bjv,0.59943
+012705f00d27f8fa,train,Bus,/m/01bjv /m/02yvhj,0.59932
+2f87b0aed9d88fb4,train,Bus,/m/01bjv,0.59916
+4bbfdbedcb7d8431,train,Bus,/m/01bjv,0.59915
+62e316096b8b48e4,train,Bus,/m/01bjv,0.59898
+6884995a70ed3815,train,Bus,/m/01bjv,0.59886
+25b0544b754a155d,train,Bus,/m/01bjv,0.5987
+194b920d35fe2116,train,Bus,/m/01bjv,0.59858
+2e7da599b6d52898,train,Bus,/m/01bjv,0.59852
+0d829bbd335fe81c,train,Bus,/m/01bjv,0.5985
+52e517f03f3109a7,train,Bus,/m/01bjv,0.59729
+1aac470e34d273f3,train,Bus,/m/01bjv,0.59653
+0087ec3760c76b6e,train,Bus,/m/01bjv /m/03n9vx,0.59601
+2eafddbc758ee2a6,train,Bus,/m/01bjv,0.59597
+5dd346a3791a1054,train,Bus,/m/01bjv,0.59553
+372008c40de6f577,train,Bus,/m/01bjv,0.59539
+4bdcaf1e507f65d0,train,Bus,/m/01bjv,0.59514
+45dc77695b432d4a,train,Bus,/m/01bjv,0.5951
+22918b65fb3f055b,train,Bus,/m/01bjv,0.59494
+051db3e1dd9448b3,train,Bus,/m/01bjv /m/02yvhj,0.59352
+3d733ea99d133ef3,train,Bus,/m/01bjv,0.59345
+555f4505be6cfa01,train,Bus,/m/01bjv,0.5932
+536351dd402bcc53,train,Bus,/m/01bjv,0.59315
+027802fd1528a467,train,Bus,/m/01bjv /m/02yvhj /m/03n9vx,0.59302
+0702613bd99c5c3e,train,Bus,/m/01bjv,0.59206
+387bf8469efbcd04,train,Bus,/m/01bjv,0.592
+00ca4b949dd426f8,train,Bus,/m/01bjv /m/02yvhj,0.59187
+3c6c849a7bac642b,train,Bus,/m/01bjv,0.59184
+4b2e5ce3087146f5,train,Bus,/m/01bjv,0.59176
+5fad3ed548b89b1c,train,Bus,/m/01bjv,0.59165
+23b8d840af7f92d5,train,Bus,/m/01bjv,0.59162
+0270a45dfa731b43,train,Bus,/m/01bjv,0.59085
+4104b800e06b1468,train,Bus,/m/01bjv,0.59062
+6449e9d92c02a17b,train,Bus,/m/01bjv,0.59052
+40b4b49db4472185,train,Bus,/m/01bjv,0.59006
+31c241cf37b8c2fb,train,Bus,/m/01bjv,0.58942
+06b092de17123034,train,Bus,/m/01bjv,0.58923
+6b3cc71aa43fda37,train,Bus,/m/01bjv,0.58906
+03aa7ec9d60e3116,train,Bus,/m/01bjv /m/02yvhj,0.58818
+21ee3abf4cdded99,train,Bus,/m/01bjv,0.58765
+44b33314cd35391f,train,Bus,/m/01bjv,0.58736
+3ac013fdec5f04e2,train,Bus,/m/01bjv /m/03n9vx,0.58735
+3e82f78dd152c4e5,train,Bus,/m/01bjv,0.5873
+091674d0a68e6b3d,train,Bus,/m/01bjv,0.58721
+5cc60ab6d03b804b,train,Bus,/m/01bjv,0.58684
+1f785bec66df796c,train,Bus,/m/01bjv,0.58671
+50deb64eb32c84d4,train,Bus,/m/01bjv,0.58617
+1e79ef3cb72e2230,train,Bus,/m/01bjv,0.58594
+49a6060a3041f6f5,train,Bus,/m/01bjv,0.58578
+0915f61ba5b797b6,train,Bus,/m/01bjv,0.58575
+1986294bdc7ed256,train,Bus,/m/01bjv,0.585
+0fcfbf0a39acdc22,train,Bus,/m/01bjv /m/03n9vx,0.58465
+3d0b844f41c6030d,train,Bus,/m/01bjv /m/02yvhj,0.58463
+4d040ccfe7694d34,train,Bus,/m/01bjv,0.5845
+4786c65fd6afaae6,train,Bus,/m/01bjv,0.58392
+10949bc00db96f67,train,Bus,/m/01bjv /m/03n9vx,0.58373
+331f0fbb3ed6d0ff,train,Bus,/m/01bjv,0.58357
+058fad5067de8f0b,train,Bus,/m/01bjv,0.58355
+46091f964e9978de,train,Bus,/m/01bjv,0.5833
+5ada5d7473d97a70,train,Bus,/m/01bjv,0.58285
+3d5bb6c64d1b895e,train,Bus,/m/01bjv,0.58269
+008e36a5a0623445,train,Bus,/m/01bjv /m/03n9vx,0.58258
+4c7318ff655e26d4,train,Bus,/m/01bjv,0.58239
+40d56d24ee6f1726,train,Bus,/m/01bjv,0.58139
+03098ea356ef4950,train,Bus,/m/01bjv,0.58115
+11cf90d34123e28e,train,Bus,/m/01bjv,0.58112
+51e0c09290d3325a,train,Bus,/m/01bjv /m/02yvhj,0.58086
+5769148e00951a3f,train,Bus,/m/01bjv,0.58038
+4a7b96cfb99811e4,train,Bus,/m/01bjv,0.5802
+38093577fd75ad5e,train,Bus,/m/01bjv,0.57989
+00a966a52072eaf0,train,Bus,/m/01bjv,0.57963
+4a8b51d47633f9d6,train,Bus,/m/01bjv,0.5795
+0640ef31f7139392,train,Bus,/m/01bjv /m/03n9vx,0.57899
+606155eaf0130210,train,Bus,/m/01bjv,0.57894
+54799979e51bf6b8,train,Bus,/m/01bjv,0.5783
+45ec9240f24db241,train,Bus,/m/01bjv,0.57826
+4eb33eb6991892a9,train,Bus,/m/01bjv,0.57805
+1860d1cc1e82323e,train,Bus,/m/01bjv,0.57712
+5452f9096980b7ec,train,Bus,/m/01bjv,0.57708
+4fdf7fcae3027515,train,Bus,/m/01bjv,0.57683
+069ba7554a61bf61,train,Bus,/m/01bjv,0.57653
+4f2a9fa249a1b9aa,train,Bus,/m/01bjv,0.57651
+11d89ac22578c048,train,Bus,/m/01bjv,0.57624
+0a974403dfbda6d4,train,Bus,/m/01bjv /m/03n9vx,0.57623
+59c9a9fa502b4218,train,Bus,/m/01bjv,0.5762
+6208ea5f7adf9bea,train,Bus,/m/01bjv,0.57608
+1217257695405075,train,Bus,/m/01bjv,0.57581
+0eec3b919dbb83b8,train,Bus,/m/01bjv /m/03n9vx,0.57529
+5678d5d84925dd44,train,Bus,/m/01bjv,0.57508
+1459c103e3c9f9d1,train,Bus,/m/01bjv,0.57492
+6a09aa6cde0a6326,train,Bus,/m/01bjv,0.5749
+00c0e508d6ad8af3,train,Bus,/m/01bjv /m/03n9vx,0.574
+4ea521915bf3f6e7,train,Bus,/m/01bjv,0.57332
+004f297994c65d21,train,Bus,/m/01bjv,0.57279
+043e1ad2d5d3f140,train,Bus,/m/01bjv /m/03n9vx,0.57237
+4716e3182f29c427,train,Bus,/m/01bjv,0.57175
+118ff67ef584f8da,train,Bus,/m/01bjv /m/02yvhj,0.57159
+05573204ce24e985,train,Bus,/m/01bjv,0.57099
+42ee3df565ca43ca,train,Bus,/m/01bjv,0.57066
+4f9b63790b6079d3,train,Bus,/m/01bjv,0.57057
+347d1e10657eca35,train,Bus,/m/01bjv,0.57047
+5f04d77fd1a6832b,train,Bus,/m/01bjv,0.57
+02a733bbafcebac6,train,Bus,/m/01bjv,0.56976
+036c33a219d5a51e,train,Bus,/m/01bjv /m/03n9vx,0.56864
+2e8aead9715d529a,train,Bus,/m/01bjv,0.56838
+18e26aac950fd440,train,Bus,/m/01bjv,0.56812
+3e753f0e37f38136,train,Bus,/m/01bjv,0.5676
+3d71b2c6df3e7999,train,Bus,/m/01bjv,0.56743
+270dff402233f426,train,Bus,/m/01bjv,0.56709
+585ff93631db4ae3,train,Bus,/m/01bjv,0.56683
+32f3f6bdd462aa9e,train,Bus,/m/01bjv,0.56679
+23490cc4aecaf0ad,train,Bus,/m/01bjv,0.56672
+33b9fe343ce08c9c,train,Bus,/m/01bjv,0.56594
+606fb5fb8d4e8bd5,train,Bus,/m/01bjv,0.5654
+02e77c5d58d53c63,train,Bus,/m/01bjv /m/02yvhj,0.56531
+47c2595fd5385bf0,train,Bus,/m/01bjv,0.56505
+267ff93eba215b0b,train,Bus,/m/01bjv,0.56457
+3cdb71e5e2528b0a,train,Bus,/m/01bjv,0.56457
+4397de676a35c806,train,Bus,/m/01bjv,0.5643
+63865eabe369d845,train,Bus,/m/01bjv,0.56429
+264af833c446447c,train,Bus,/m/01bjv,0.56263
+6748a4bebd31bb7d,train,Bus,/m/01bjv,0.56227
+20ccc44cae1723b4,train,Bus,/m/01bjv,0.56142
+2a11f342ea1e8107,train,Bus,/m/01bjv,0.5613
+040969ac638c3384,train,Bus,/m/01bjv /m/03n9vx,0.56091
+06ea6d03897dc376,train,Bus,/m/01bjv,0.56081
+33bae762f4dfd151,train,Bus,/m/01bjv,0.56067
+69c43e6b22f2860c,train,Bus,/m/01bjv,0.56047
+2f326d478633f78a,train,Bus,/m/01bjv,0.56019
+3955be1c03c9ca53,train,Bus,/m/01bjv,0.56002
+092858ba332f15fa,train,Bus,/m/01bjv /m/02yvhj,0.55948
+4411f93515a01b61,train,Bus,/m/01bjv,0.55936
+217da81b9ee69503,train,Bus,/m/01bjv,0.5593
+035688ba3f2ccd56,train,Bus,/m/01bjv,0.55903
+1188b152bbfaa3c0,train,Bus,/m/01bjv,0.55884
+16aad613f0e484d9,train,Bus,/m/01bjv,0.55875
+0fa65461a4f034cf,train,Bus,/m/01bjv /m/03n9vx,0.55865
+1ad6f884bb919958,train,Bus,/m/01bjv /m/03n9vx,0.55728
+63377fc67eb38af0,train,Bus,/m/01bjv /m/03n9vx,0.55726
+0b7d5a51201ae86f,train,Bus,/m/01bjv /m/03n9vx,0.55711
+529e9940134c0933,train,Bus,/m/01bjv /m/03n9vx,0.55702
+01ea8fa366a4d91a,train,Bus,/m/01bjv /m/02yvhj,0.55702
+0502c1b25e44ef2b,train,Bus,/m/01bjv /m/03n9vx,0.55642
+027a4a5a00d84da4,train,Bus,/m/01bjv,0.55639
+4c4e53b8c75c2c44,train,Bus,/m/01bjv,0.55638
+4aaa753a7ba32ec9,train,Bus,/m/01bjv,0.55626
+0fe6e5c615189a10,train,Bus,/m/01bjv /m/03n9vx,0.55612
+19ee58cffa811773,train,Bus,/m/01bjv,0.55583
+0de64e0e6e2c916a,train,Bus,/m/01bjv,0.55574
+6090033412d21fd4,train,Bus,/m/01bjv,0.55568
+65dfea7c6891eeb8,train,Bus,/m/01bjv,0.55567
+1f0340839eca46ab,train,Bus,/m/01bjv,0.55539
+0fc8deaac29e8740,train,Bus,/m/01bjv,0.55537
+677b975722ebf395,train,Bus,/m/01bjv,0.5552
+477a2db60aa27a91,train,Bus,/m/01bjv,0.55509
+1cfc68a3ccd12363,train,Bus,/m/01bjv,0.5548
+07ec480c7f7813d8,train,Bus,/m/01bjv,0.55438
+537d56428ad03912,train,Bus,/m/01bjv,0.55411
+573f01154339b1b0,train,Bus,/m/01bjv,0.55369
+443fc56d5713db64,train,Bus,/m/01bjv,0.55367
+01e846c846a1509e,train,Bus,/m/01bjv,0.55354
+209f6a492d140c57,train,Bus,/m/01bjv /m/03n9vx,0.55301
+033d24fb20116330,train,Bus,/m/01bjv,0.55268
+4be38eb5a39059e0,train,Bus,/m/01bjv,0.55257
+1e484e947b29756c,train,Bus,/m/01bjv,0.55249
+0b739efdc334ab1e,train,Bus,/m/01bjv /m/02yvhj,0.55197
+1b2c36828438e8f9,train,Bus,/m/01bjv,0.55197
+3ef86eff144b52cf,train,Bus,/m/01bjv,0.55182
+610a36df2ad2e572,train,Bus,/m/01bjv,0.55055
+02e3adf2289cefdb,train,Bus,/m/01bjv /m/02yvhj,0.5504
+5595bf55c905a37a,train,Bus,/m/01bjv,0.55011
+03db14f35726fdfc,train,Bus,/m/01bjv /m/02yvhj,0.5499
+00c96e0e060aeb2f,train,Bus,/m/01bjv,0.54961
+00688fac1cc21869,train,Bus,/m/01bjv /m/03n9vx,0.54927
+5567cdb786afa95b,train,Bus,/m/01bjv /m/03n9vx,0.54896
+0bda8f6a89f44708,train,Bus,/m/01bjv /m/03n9vx,0.54891
+3e1e10fdd921eb6c,train,Bus,/m/01bjv,0.54863
+4fce9ec32eeeb357,train,Bus,/m/01bjv,0.54835
+3e18cde609153d40,train,Bus,/m/01bjv,0.54831
+04a723f057abeb9d,train,Bus,/m/01bjv /m/03n9vx,0.54829
+09e632b9c1a4138e,train,Bus,/m/01bjv /m/02yvhj,0.54812
+01b1982b96fe1551,train,Bus,/m/01bjv,0.54757
+23e5e009bc821593,train,Bus,/m/01bjv,0.54681
+06d96787fa5a8fa9,train,Bus,/m/01bjv,0.54657
+24cca143d54f4275,train,Bus,/m/01bjv,0.54609
+67d412a5c9c8359e,train,Bus,/m/01bjv,0.54545
+3ba40d83b9434a93,train,Bus,/m/01bjv,0.54531
+5cbac94a7ca899d7,train,Bus,/m/01bjv,0.54515
+03f72debdbd23e2c,train,Bus,/m/01bjv /m/03n9vx,0.54506
+690c9e73dedb2ddb,train,Bus,/m/01bjv,0.54495
+5fc8fe105f205dfa,train,Bus,/m/01bjv /m/03n9vx,0.54484
+1c395c760476a1a5,train,Bus,/m/01bjv,0.5448
+6adc0efe824369b9,train,Bus,/m/01bjv,0.54329
+23ec4dd672f29710,train,Bus,/m/01bjv,0.54328
+1bfeffaf252979a6,train,Bus,/m/01bjv /m/03n9vx,0.54264
+236ddbcdfcd2a897,train,Bus,/m/01bjv,0.5421
+6ad43b4fb0424e45,train,Bus,/m/01bjv,0.54195
+0b90182951fe815e,train,Bus,/m/01bjv,0.54173
+057efc7005c14387,train,Bus,/m/01bjv /m/03n9vx,0.54147
+688c0ba30067acdf,train,Bus,/m/01bjv,0.54138
+07c7535f5361479a,train,Bus,/m/01bjv,0.54127
+5c75e21021300026,train,Bus,/m/01bjv,0.54074
+27280195839b30ab,train,Bus,/m/01bjv,0.54067
+348e721d821674c7,train,Bus,/m/01bjv,0.54062
+51a55d801f454412,train,Bus,/m/01bjv,0.54016
+034a6964d0d17867,train,Bus,/m/01bjv,0.5401
+04e8c9ebf076a6e4,train,Bus,/m/01bjv /m/03n9vx,0.53991
+2dfdc7ff603eeec9,train,Bus,/m/01bjv,0.53985
+4f6177d65ed1c426,train,Bus,/m/01bjv,0.53917
+0baf0bf0223cb62b,train,Bus,/m/01bjv,0.53894
+38a26751c52ed333,train,Bus,/m/01bjv,0.53869
+13ad9f47cee1ac3f,train,Bus,/m/01bjv,0.53843
+29faaa73463762f5,train,Bus,/m/01bjv /m/03n9vx,0.53842
+3e74b2e5afb80016,train,Bus,/m/01bjv,0.53838
+3935a2e4dce66c70,train,Bus,/m/01bjv,0.53788
+38e6cdab2125f28e,train,Bus,/m/01bjv,0.53669
+1d3f52f0717cf9f7,train,Bus,/m/01bjv,0.53666
+23487e4b3aa2574a,train,Bus,/m/01bjv,0.53662
+1364fc9ce7034c9c,train,Bus,/m/01bjv,0.53562
+67c647ba92a841cf,train,Bus,/m/01bjv,0.5356
+55b6a3aa7e4060a7,train,Bus,/m/01bjv,0.53555
+3b3dd587fdca7153,train,Bus,/m/01bjv,0.53544
+29cb3ec68c90621a,train,Bus,/m/01bjv,0.53519
+0201c32dc52d85e2,train,Bus,/m/01bjv,0.53511
+0362943fab30ef21,train,Bus,/m/01bjv,0.53506
+380f7fe28ec0af94,train,Bus,/m/01bjv /m/03n9vx,0.53483
+23d92380fcddd317,train,Bus,/m/01bjv,0.53474
+11437d1b252ac44d,train,Bus,/m/01bjv,0.53437
+615d46a37f4298c3,train,Bus,/m/01bjv,0.53434
+08c046da49de5914,train,Bus,/m/01bjv,0.53397
+5563f0c5c5447776,train,Bus,/m/01bjv /m/02yvhj,0.53396
+53572295bf1f5826,train,Bus,/m/01bjv,0.53368
+0fc233335c34dc4f,train,Bus,/m/01bjv,0.53342
+09106f35f5ac8148,train,Bus,/m/01bjv,0.53325
+1634a59f99ae0d06,train,Bus,/m/01bjv,0.53305
+43e87076ec775352,train,Bus,/m/01bjv,0.53272
+114ffcdef333cf08,train,Bus,/m/01bjv,0.53256
+61565b4d56430b54,train,Bus,/m/01bjv,0.53234
+0171805739279698,train,Bus,/m/01bjv /m/03n9vx,0.53222
+1b204be35502c5a0,train,Bus,/m/01bjv,0.53221
+3d7dcda5e90fb8ab,train,Bus,/m/01bjv,0.53217
+0c6abb19186738e5,train,Bus,/m/01bjv,0.53211
+4ae310a43fe019eb,train,Bus,/m/01bjv,0.53195
+57d5940092bba516,train,Bus,/m/01bjv,0.53146
+40103a8e838b5b4f,train,Bus,/m/01bjv,0.5314
+6403af643372fda3,train,Bus,/m/01bjv,0.53062
+12b1201ccb2e6292,train,Bus,/m/01bjv,0.53041
+06b8b38628619342,train,Lorry,/m/078my /m/07r04,0.9426
+0052607b78f01646,train,Lorry,/m/078my /m/07r04,0.93001
+0164c80e2ecab79a,train,Lorry,/m/04cnwn /m/078my /m/07r04,0.92094
+00c927e5f40fe40d,train,Lorry,/m/078my /m/07r04,0.91835
+21713adb6f50f5cd,train,Lorry,/m/04cnwn /m/07r04,0.91245
+01cc0f8a81d39848,train,Lorry,/m/078my /m/07r04,0.90444
+00789ce7f6995676,train,Lorry,/m/078my /m/07r04,0.88972
+04e2290d472bf83a,train,Lorry,/m/078my /m/07r04,0.88676
+021dabeda09e13ef,train,Lorry,/m/078my /m/07r04,0.88594
+0a5b2310fe6e429f,train,Lorry,/m/02cv4w /m/07r04,0.87236
+43432b64d7d1dc1b,train,Lorry,/m/078my /m/07r04,0.86987
+42fb35583e220e23,train,Lorry,/m/02cv4w /m/07r04,0.8645
+03444dba755d2fd7,train,Lorry,/m/04cnwn /m/078my /m/07r04,0.84657
+02c124bf9d2e7b35,train,Lorry,/m/078my /m/07r04,0.82624
+0ea20fa6f3468ee1,train,Lorry,/m/078my /m/07r04,0.82345
+010448367146e339,train,Lorry,/m/078my /m/07r04,0.81741
+00dc5500c7609c96,train,Lorry,/m/04cnwn /m/078my /m/07r04,0.81497
+00aaf0a0a9ee7e71,train,Lorry,/m/078my /m/07r04,0.81166
+010972d21199f992,train,Lorry,/m/02cv4w /m/078my /m/07r04,0.81033
+01035d3c50084381,train,Lorry,/m/078my /m/07r04,0.80414
+02589b9fcdf9753a,train,Lorry,/m/02cv4w /m/078my /m/07r04,0.80113
+0082c50527ec2640,train,Lorry,/m/078my /m/07r04,0.80022
+047499fe0359d1f6,train,Lorry,/m/078my /m/07r04,0.78867
+03637ca29db8d249,train,Lorry,/m/078my /m/07r04,0.78534
+0bd6b47dba567222,train,Lorry,/m/078my /m/07r04,0.78386
+0457f7e8c4de8832,train,Lorry,/m/04cnwn /m/07r04,0.77987
+28ff2170ce599937,train,Lorry,/m/02cv4w /m/07r04,0.77535
+015a89bd1ea7e088,train,Lorry,/m/078my /m/07r04,0.76972
+0a34cafb0b9754a8,train,Lorry,/m/078my /m/07r04,0.76688
+0294b39d64daad1c,train,Lorry,/m/078my /m/07r04,0.76203
+0101daf8c15e39f7,train,Lorry,/m/078my /m/07r04,0.7579
+585958fb7d02cdb7,train,Lorry,/m/078my /m/07r04,0.7533
+0339b0dc42ac644a,train,Lorry,/m/078my /m/07r04,0.74995
+0e09026730258b3f,train,Lorry,/m/078my /m/07r04,0.74749
+2ed74c2bb135232b,train,Lorry,/m/04cnwn /m/07r04,0.74259
+5708c87ff5e6fa06,train,Lorry,/m/02cv4w /m/07r04,0.74017
+00e49c320e0304bf,train,Lorry,/m/078my /m/07r04,0.72955
+019003d45bca1225,train,Lorry,/m/04cnwn /m/07r04,0.7291
+03ddab64e875b579,train,Lorry,/m/078my /m/07r04,0.72147
+01ab5262a5605e2b,train,Lorry,/m/078my /m/07r04,0.71852
+115eef4c10c46567,train,Lorry,/m/02cv4w /m/07r04,0.71283
+12557b981d497f85,train,Lorry,/m/078my /m/07r04,0.70918
+0045bda5f47536ae,train,Lorry,/m/078my /m/07r04,0.7086
+0af76be0b9a1bfeb,train,Lorry,/m/078my /m/07r04,0.70576
+07bcd6f7e1c3ea6a,train,Lorry,/m/078my /m/07r04,0.70412
+01e68dc6af2542ec,train,Lorry,/m/078my /m/07r04,0.70172
+0243d23ccfb09d16,train,Lorry,/m/078my /m/07r04,0.69798
+12d6b9effc16d109,train,Lorry,/m/078my /m/07r04,0.6927
+013f412be0060e2d,train,Lorry,/m/078my /m/07r04,0.69078
+04aec7434e8930f5,train,Lorry,/m/078my /m/07r04,0.68275
+26563327c1689698,train,Lorry,/m/02cv4w /m/07r04,0.67566
+0501f147bcb10f8e,train,Lorry,/m/078my /m/07r04,0.67446
+0214df678e26fb9f,train,Lorry,/m/078my /m/07r04,0.66894
+00e2de0a281f485e,train,Lorry,/m/02cv4w /m/078my /m/07r04,0.66785
+02e797f7e2831235,train,Lorry,/m/078my /m/07r04,0.66578
+4a11f53e6903b00b,train,Lorry,/m/02cv4w /m/07r04,0.66455
+006a2f13b5b16c64,train,Lorry,/m/078my /m/07r04,0.65656
+01af0f507ef4cb5b,train,Lorry,/m/078my /m/07r04,0.65429
+0537d1b7ce355fa2,train,Lorry,/m/078my /m/07r04,0.64603
+06d94028b4d32bbc,train,Lorry,/m/078my /m/07r04,0.64558
+051275435f25fd27,train,Lorry,/m/04cnwn /m/07r04,0.64501
+41426925a54f7802,train,Lorry,/m/02cv4w /m/07r04,0.6429
+090b94b748b98364,train,Lorry,/m/078my /m/07r04,0.64001
+02ad2b306ae6193e,train,Lorry,/m/078my /m/07r04,0.6387
+02899f86057700df,train,Lorry,/m/078my /m/07r04,0.63839
+08b42ef76c4fa7fd,train,Lorry,/m/078my /m/07r04,0.63222
+0181c8fe6cc0b2c8,train,Lorry,/m/078my /m/07r04,0.63159
+01660b7711e112e1,train,Lorry,/m/078my /m/07r04,0.62993
+072de2700f0a12ed,train,Lorry,/m/078my /m/07r04,0.62288
+04559e1998f99434,train,Lorry,/m/078my /m/07r04,0.62135
+0036c88ed5a96b00,train,Lorry,/m/078my /m/07r04,0.62097
+09da388ea4604d1b,train,Lorry,/m/078my /m/07r04,0.62034
+0359c0ca6c6d3744,train,Lorry,/m/078my /m/07r04,0.61826
+0c29c6a19b592099,train,Lorry,/m/078my /m/07r04,0.61754
+06445e364d798d44,train,Lorry,/m/04cnwn /m/07r04,0.61649
+00c66984fef4edfa,train,Lorry,/m/078my /m/07r04,0.60732
+4428d8a8cf42cd23,train,Lorry,/m/04cnwn /m/07r04,0.60285
+0077d127ba76adfb,train,Lorry,/m/078my /m/07r04,0.59994
+04acc8336102aa3d,train,Lorry,/m/078my /m/07r04,0.59984
+14452de0a8ca5627,train,Lorry,/m/078my /m/07r04,0.59934
+051a4cbcc9ed83b9,train,Lorry,/m/078my /m/07r04,0.59926
+00e577cb0dd95bf4,train,Lorry,/m/078my /m/07r04,0.59576
+1a0d848f23f42129,train,Lorry,/m/078my /m/07r04,0.59276
+098c422127bc0bcb,train,Lorry,/m/078my /m/07r04,0.58708
+2d107d18b8852700,train,Lorry,/m/02cv4w /m/07r04,0.58402
+0054ec3a97640f3f,train,Lorry,/m/078my /m/07r04,0.58203
+03a001b70f0317ee,train,Lorry,/m/04cnwn /m/07r04,0.58135
+0278b477bb88e0b0,train,Lorry,/m/078my /m/07r04,0.57686
+00c1c73b6b31866c,train,Lorry,/m/078my /m/07r04,0.57658
+07d561bd87b54a88,train,Lorry,/m/078my /m/07r04,0.57472
+04495d4250af1cb8,train,Lorry,/m/04cnwn /m/07r04,0.56635
+18ad0768278a1d5a,train,Lorry,/m/078my /m/07r04,0.56627
+045f3ee737102be5,train,Lorry,/m/078my /m/07r04,0.56455
+55981275466b0473,train,Lorry,/m/04cnwn /m/07r04,0.56348
+01b6186065de2517,train,Lorry,/m/078my /m/07r04,0.56132
+1df549b120a6c46a,train,Lorry,/m/078my /m/07r04,0.56038
+00cbff6d0b70e678,train,Lorry,/m/078my /m/07r04,0.55911
+62295e95a112eb98,train,Lorry,/m/078my /m/07r04,0.55717
+57163deb2d5b52cc,train,Lorry,/m/04cnwn /m/07r04,0.55573
+0bed11ef073a4ec2,train,Lorry,/m/078my /m/07r04,0.55177
+003ed92b6eb43e1b,train,Lorry,/m/078my /m/07r04,0.54716
+043962f49e0d6fb2,train,Lorry,/m/078my /m/07r04,0.54662
+20b4d520ffb15ee6,train,Lorry,/m/02cv4w /m/07r04,0.54426
+006508816f276859,train,Lorry,/m/078my /m/07r04,0.54341
+01cda7eda52704b8,train,Lorry,/m/078my /m/07r04,0.54195
+099992eda86b0c90,train,Lorry,/m/078my /m/07r04,0.5347
+09acb63accd06236,train,Lorry,/m/078my /m/07r04,0.53405
+00f5190ebfcac860,train,Lorry,/m/078my /m/07r04,0.53333
+08c58c70a521a3ad,train,Lorry,/m/078my /m/07r04,0.53169
+0d687e6315ddf008,train,Lorry,/m/078my /m/07r04,0.53166
+06f779622666dae7,train,Lorry,/m/078my /m/07r04,0.52596
+02e540b90fa16fa1,train,Lorry,/m/078my /m/07r04,0.52541
+0f3f72196d9db435,train,Lorry,/m/078my /m/07r04,0.51432
+02dfa063fedd67ad,train,Lorry,/m/02cv4w /m/07r04,0.51307
+03c25bfecc58fa8d,train,Lorry,/m/078my /m/07r04,0.51266
+02ec40af85dd0931,train,Lorry,/m/02cv4w /m/078my /m/07r04,0.51086
+07f5f0605b94dd93,train,Lorry,/m/078my /m/07r04,0.50881
+00072b81abc72d21,train,Lorry,/m/078my /m/07r04,0.50857
+010627943973b5aa,train,Lorry,/m/078my /m/07r04,0.50849
+006c6d78172ea758,train,Lorry,/m/078my /m/07r04,0.50657
+038d2fd9e7e9556c,train,Lorry,/m/078my /m/07r04,0.50268
+034ca2a4a2943cb2,train,Lorry,/m/078my /m/07r04,0.49999
+273ef49ce86823a2,train,Lorry,/m/02cv4w /m/07r04,0.49955
+045216b04cf4dc96,train,Lorry,/m/078my /m/07r04,0.4967
+452534e67e8a7ea2,train,Lorry,/m/078my /m/07r04,0.49268
+00930fb79638e452,train,Lorry,/m/078my /m/07r04,0.49245
+4651071c477bd2ea,train,Lorry,/m/02cv4w /m/07r04,0.49242
+02069147eceffe4e,train,Lorry,/m/02cv4w /m/078my /m/07r04,0.49134
+129278bcb16b412a,train,Lorry,/m/078my /m/07r04,0.4898
+0156edf0f33e59d3,train,Lorry,/m/02cv4w /m/078my /m/07r04,0.48932
+093a803a3836f372,train,Lorry,/m/078my /m/07r04,0.4865
+002dab7b4f062545,train,Lorry,/m/078my /m/07r04,0.48628
+05bb1d2cb8c274b1,train,Lorry,/m/078my /m/07r04,0.48624
+047b8dcbf1411136,train,Lorry,/m/02cv4w /m/07r04,0.48432
+0bf484b8fcc79f5c,train,Lorry,/m/078my /m/07r04,0.48338
+09d9369b39ce27d7,train,Lorry,/m/04cnwn /m/07r04,0.48058
+075767c6e3959ee9,train,Lorry,/m/078my /m/07r04,0.47637
+2e615728c7c6355a,train,Lorry,/m/02cv4w /m/07r04,0.47355
+05387b326eb6414d,train,Lorry,/m/02cv4w /m/07r04,0.47344
+054446769c32613d,train,Lorry,/m/078my /m/07r04,0.47284
+031acf63d7bfa811,train,Lorry,/m/078my /m/07r04,0.47226
+29e142e36de46f45,train,Lorry,/m/02cv4w /m/07r04,0.4707
+0ec1c17608b154d3,train,Lorry,/m/078my /m/07r04,0.46962
+0528bae9f4457971,train,Lorry,/m/078my /m/07r04,0.46793
+0194c725c0b9d072,train,Lorry,/m/078my /m/07r04,0.46617
+01667cead0fda65a,train,Lorry,/m/078my /m/07r04,0.46489
+0494ec6271e4c9f8,train,Lorry,/m/078my /m/07r04,0.46151
+08d817d970f118f6,train,Lorry,/m/02cv4w /m/07r04,0.46148
+00c2443cb2ac0808,train,Lorry,/m/078my /m/07r04,0.46095
+00573ca2c47642ec,train,Lorry,/m/078my /m/07r04,0.456
+1aaec67c6d4f084a,train,Lorry,/m/04cnwn /m/07r04,0.45282
+177143a6768ab45e,train,Lorry,/m/02cv4w /m/07r04,0.45159
+0515c95dd6f7b2c6,train,Lorry,/m/078my /m/07r04,0.449
+08ff4af7565e6b81,train,Lorry,/m/02cv4w /m/07r04,0.44619
+00aec8374b069983,train,Lorry,/m/078my /m/07r04,0.44411
+09854d41361acf1f,train,Lorry,/m/078my /m/07r04,0.44345
+534946a55462d09c,train,Lorry,/m/04cnwn /m/07r04,0.44208
+008f72052931e576,train,Lorry,/m/078my /m/07r04,0.43811
+30547fcf4cc1cd31,train,Lorry,/m/02cv4w /m/07r04,0.43544
+02ff72021e353e20,train,Lorry,/m/078my /m/07r04,0.43448
+084bc86ce151c92f,train,Lorry,/m/078my /m/07r04,0.43041
+11649e0c3721183c,train,Lorry,/m/078my /m/07r04,0.42652
+2ef2223c0997e2a4,train,Lorry,/m/02cv4w /m/07r04,0.42448
+016ac025b012aac8,train,Lorry,/m/078my /m/07r04,0.42367
+09d4c5a2f55dca0e,train,Lorry,/m/078my /m/07r04,0.42038
+023ede713378d77c,train,Lorry,/m/078my /m/07r04,0.41633
+03bac956061bb87e,train,Lorry,/m/078my /m/07r04,0.41596
+02a596b551ef7c7c,train,Lorry,/m/078my /m/07r04,0.41028
+3c637a0748ac69ab,train,Lorry,/m/02cv4w /m/07r04,0.40815
+088fd2f3d7743543,train,Lorry,/m/078my /m/07r04,0.40796
+013c4adfe5054e90,train,Lorry,/m/078my /m/07r04,0.40704
+02319919f10f4da1,train,Lorry,/m/078my /m/07r04,0.40109
+5b6998f0ef271d08,train,Lorry,/m/078my /m/07r04,0.39862
+6b09ea62a7589cf5,train,Lorry,/m/04cnwn /m/07r04,0.39713
+01583d2f6c37c23e,train,Lorry,/m/078my /m/07r04,0.39417
+5dc06abba45063b5,train,Lorry,/m/02cv4w /m/07r04,0.39329
+01644c049ceff0cf,train,Lorry,/m/078my /m/07r04,0.38828
+16465f24a66f17ae,train,Lorry,/m/04cnwn /m/07r04,0.38443
+00c07076be39e87e,train,Lorry,/m/078my /m/07r04,0.38263
+0518e62aabb88ce2,train,Lorry,/m/078my /m/07r04,0.381
+01b35f730ae4540a,train,Lorry,/m/078my /m/07r04,0.38038
+0441846cff62590f,train,Lorry,/m/078my /m/07r04,0.38013
+0da2633fcc1828ab,train,Lorry,/m/078my /m/07r04,0.37849
+019fae1aa67d8fa2,train,Lorry,/m/078my /m/07r04,0.37441
+04f106918e695e72,train,Lorry,/m/078my /m/07r04,0.36949
+095c57417ce6ace9,train,Lorry,/m/078my /m/07r04,0.36012
+02a623b47de4a2d8,train,Lorry,/m/078my /m/07r04,0.35648
+02337a5d1c04d7b2,train,Lorry,/m/078my /m/07r04,0.35502
+040cfa2fd3aaf5bc,train,Lorry,/m/04cnwn /m/078my /m/07r04,0.35487
+004846b7de6995f2,train,Lorry,/m/078my /m/07r04,0.35022
+01cebb271eed8d2c,train,Lorry,/m/078my /m/07r04,0.34981
+0255d37c49e4ac98,train,Lorry,/m/078my /m/07r04,0.34688
+04c27aadb6595305,train,Lorry,/m/078my /m/07r04,0.34596
+0099497d83e519e9,train,Lorry,/m/078my /m/07r04,0.34384
+01d0848a40ab405c,train,Lorry,/m/078my /m/07r04,0.33988
+30c518c679fada79,train,Lorry,/m/02cv4w /m/07r04,0.33645
+014f6057c39fa5fe,train,Lorry,/m/078my /m/07r04,0.33451
+0b717a7c5520165c,train,Lorry,/m/078my /m/07r04,0.33381
+06fca6dc456cfdbc,train,Lorry,/m/02cv4w /m/07r04,0.33336
+0385621e85659d5c,train,Lorry,/m/078my /m/07r04,0.32697
+428953366252f804,train,Lorry,/m/078my /m/07r04,0.32531
+04195e59bc7697cb,train,Lorry,/m/078my /m/07r04,0.32421
+0154effc85667a71,train,Lorry,/m/078my /m/07r04,0.32347
+2e367c998e42c0eb,train,Lorry,/m/04cnwn /m/07r04,0.31793
+0270cfc8a9268ebc,train,Lorry,/m/02cv4w /m/07r04,0.31789
+0499f049808b18f9,train,Lorry,/m/078my /m/07r04,0.30489
+03407744d0d4d58b,train,Lorry,/m/078my /m/07r04,0.30334
+1299eeaf8eb440f9,train,Lorry,/m/04cnwn /m/07r04,0.29608
+00b21814b93ce5df,train,Lorry,/m/078my /m/07r04,0.29515
+02ba3dcfbe0e99f1,train,Lorry,/m/078my /m/07r04,0.29449
+0d93e97738eb96bf,train,Lorry,/m/02cv4w /m/07r04,0.28733
+1a03aa9628913bc6,train,Lorry,/m/02cv4w /m/07r04,0.28598
+0d5e88587dcc90e6,train,Lorry,/m/078my /m/07r04,0.28468
+03c8df8c9b0fb06e,train,Lorry,/m/078my /m/07r04,0.28444
+001ae662d690368e,train,Lorry,/m/078my /m/07r04,0.28308
+051fa0ca8de50b8d,train,Lorry,/m/078my /m/07r04,0.28038
+0060021ac952f49f,train,Lorry,/m/078my /m/07r04,0.27881
+53d7c227f3092e30,train,Lorry,/m/078my /m/07r04,0.27533
+00f189e80d7f01b8,train,Lorry,/m/078my /m/07r04,0.27435
+008e2d1fb3c2e61b,train,Lorry,/m/078my /m/07r04,0.26994
+0a40099390764fed,train,Lorry,/m/02cv4w /m/07r04,0.26724
+13e3f4171cee7503,train,Lorry,/m/078my /m/07r04,0.26646
+0151e52daa29d2b4,train,Lorry,/m/078my /m/07r04,0.26261
+03160c347b001fa0,train,Lorry,/m/078my /m/07r04,0.25246
+170afc0eb9c96d35,train,Lorry,/m/078my /m/07r04,0.25078
+00e182674b0586ea,train,Lorry,/m/078my /m/07r04,0.24725
+2a210218137c918c,train,Lorry,/m/04cnwn /m/07r04,0.24185
+24b2059b792ee2cd,train,Lorry,/m/02cv4w /m/07r04,0.24056
+028b7ec3ba8c3471,train,Lorry,/m/078my /m/07r04,0.23919
+0043da1ff6622b4f,train,Lorry,/m/078my /m/07r04,0.2386
+627c3df9e595e7e4,train,Lorry,/m/078my /m/07r04,0.21325
+0b1e66e03f805a8e,train,Lorry,/m/078my /m/07r04,0.19748
+05bb0d0b0f834e5d,train,Lorry,/m/078my /m/07r04,0.19571
+003701c6de4ab948,train,Lorry,/m/078my /m/07r04,0.19458
+029e303268206c15,train,Lorry,/m/078my /m/07r04,0.19005
+00a2c3be48bcef93,train,Lorry,/m/078my /m/07r04,0.18563
+02ce1d7b5a58ffa4,train,Lorry,/m/078my /m/07r04,0.17577
+01390b86c3dfd155,train,Lorry,/m/078my /m/07r04,0.17282
+61810baf5125d1a8,train,Lorry,/m/078my /m/07r04,0.16931
+038aacbd51cf9c54,train,Lorry,/m/02cv4w /m/07r04,0.16532
+04a2d6fd428bfd81,train,Lorry,/m/078my /m/07r04,0.15824
+00da0d2c9d359ebe,train,Lorry,/m/078my /m/07r04,0.15481
+03b7a411b5df928d,train,Lorry,/m/078my /m/07r04,0.15284
+01debedb9bfbad33,train,Lorry,/m/02cv4w /m/07r04,0.13884
+022d72de1aae2be8,train,Lorry,/m/078my /m/07r04,0.13475
+018943ae31c6c97b,train,Lorry,/m/078my /m/07r04,0.13346
+0154bcb161d5a1dc,train,Lorry,/m/078my /m/07r04,0.12684
+0123eb86db310612,train,Lorry,/m/078my /m/07r04,0.12413
+00a18c9485d32d8d,train,Lorry,/m/078my /m/07r04,0.12289
+01cf45f91eadc913,train,Lorry,/m/078my /m/07r04,0.11685
+3f3bbb8c0973761e,train,Lorry,/m/078my /m/07r04,0.11296
+06ec3554cc97602c,train,Lorry,/m/078my /m/07r04,0.07692
+125930da9e0b5abc,train,Lorry,/m/078my /m/07r04,0.07624
+00322d6b899f0fed,train,Lorry,/m/078my /m/07r04,0.0512
+3db27017eb728193,train,Lorry,/m/07r04,1.0
+0d6a92072a0f97ce,train,Lorry,/m/07r04,0.99854
+1c75d7ed77990e16,train,Lorry,/m/07r04,0.99854
+5e339b9df8eb740f,train,Lorry,/m/07r04,0.99844
+4e0ab4dc69f16800,train,Lorry,/m/07r04,0.99844
+4a324ed71ec1cded,train,Lorry,/m/07r04,0.99792
+1223ea7b075d0db4,train,Lorry,/m/07r04,0.99783
+4c784cd1310fa914,train,Lorry,/m/07r04,0.99688
+5449236f7cceed2f,train,Lorry,/m/07r04,0.99656
+0cee03a6892ed850,train,Lorry,/m/07r04,0.99469
+0350b466f650c879,train,Lorry,/m/07r04,0.99428
+0097683580838f04,train,Lorry,/m/07r04,0.9923
+3caf7a52caa1e8cf,train,Lorry,/m/07r04,0.99188
+5d50f7fe1296232e,train,Lorry,/m/07r04,0.99032
+603655fff0cadf9c,train,Lorry,/m/07r04,0.98438
+22eb47c445bf8bfe,train,Lorry,/m/07r04,0.98232
+028fe5b8e0859f1c,train,Lorry,/m/07r04,0.97956
+6381fe56558cd038,train,Lorry,/m/07r04,0.97083
+3110cecaa5df2817,train,Lorry,/m/07r04,0.96838
+277c79c17a5b1dc7,train,Lorry,/m/07r04,0.96313
+2f2cee70a95f65f4,train,Lorry,/m/07r04,0.96027
+5d3eb491190c97dd,train,Lorry,/m/07r04,0.95972
+01d1c3119e289540,train,Lorry,/m/07r04,0.959
+2dcf689e8fb1f99b,train,Lorry,/m/07r04,0.95348
+2cd6733d9b37065c,train,Lorry,/m/07r04,0.95059
+698fb4f4ba79d858,train,Lorry,/m/07r04,0.9438
+21f1e6a805ce3d91,train,Lorry,/m/07r04,0.94271
+297dab1089d06fb1,train,Lorry,/m/07r04,0.94144
+4b3d3ce87121aa8a,train,Lorry,/m/07r04,0.93912
+48744f7256aed0f3,train,Lorry,/m/07r04,0.93866
+612813a1a0b4198c,train,Lorry,/m/07r04,0.93809
+135406553fcad64b,train,Lorry,/m/07r04,0.93601
+3b9bc2ab69062b70,train,Lorry,/m/07r04,0.92605
+4454bd2e3b223ec5,train,Lorry,/m/07r04,0.92587
+1e9db4c0b9a842c6,train,Lorry,/m/07r04,0.92535
+66a3b8c9cbb593b0,train,Lorry,/m/07r04,0.92376
+115a685883b89876,train,Lorry,/m/07r04,0.92144
+2cb07ebcb0884c25,train,Lorry,/m/07r04,0.92
+0ab963bd38d855a7,train,Lorry,/m/07r04,0.91664
+1cdc6f8d26f1b428,train,Lorry,/m/07r04,0.91576
+315f4596e8d92143,train,Lorry,/m/07r04,0.91061
+556b331183c7fa76,train,Lorry,/m/07r04,0.91013
+3b830b51e4d072ef,train,Lorry,/m/07r04,0.90322
+20cba7f1b9a0d59c,train,Lorry,/m/07r04,0.90173
+5acffd6eae39cf12,train,Lorry,/m/07r04,0.89717
+60c11f1b83699cfe,train,Lorry,/m/07r04,0.89706
+34a8a25a84395a82,train,Lorry,/m/07r04,0.89504
+66988e6f83bdfd59,train,Lorry,/m/07r04,0.89416
+2ab012ee69311a53,train,Lorry,/m/07r04,0.89303
+01e522263895fc36,train,Lorry,/m/07r04,0.89255
+1610f82b0f198217,train,Lorry,/m/07r04,0.89188
+197cec4f6496e0d5,train,Lorry,/m/07r04,0.89016
+608029ab380fecda,train,Lorry,/m/07r04,0.88951
+29b49a621d12d8f0,train,Lorry,/m/07r04,0.88875
+4b565dad16fe46d8,train,Lorry,/m/07r04,0.88875
+21fe96e8d50c954b,train,Lorry,/m/07r04,0.88367
+0f8d68244f62ef48,train,Lorry,/m/07r04,0.88253
+2190317574f72c81,train,Lorry,/m/07r04,0.88107
+44bfc64c94088933,train,Lorry,/m/07r04,0.88085
+6172f2745fd00f5a,train,Lorry,/m/07r04,0.87844
+28118caef402bb4a,train,Lorry,/m/07r04,0.87347
+2a56ae8aebd11c59,train,Lorry,/m/07r04,0.87338
+3a18d96c29323089,train,Lorry,/m/07r04,0.86504
+14e18ccba5e6865f,train,Lorry,/m/07r04,0.86311
+32cc48b60184ec89,train,Lorry,/m/07r04,0.86194
+3628be131473b95c,train,Lorry,/m/07r04,0.86187
+02dd39e09c4004f0,train,Lorry,/m/07r04,0.86178
+2dc00e974647b2f1,train,Lorry,/m/07r04,0.85938
+0054a7ba5f5b9ee7,train,Lorry,/m/07r04,0.85335
+57472d3231b8ef88,train,Lorry,/m/07r04,0.85187
+56bf160f0b365e80,train,Lorry,/m/07r04,0.85129
+1387525a86abed7c,train,Lorry,/m/07r04,0.85088
+357135885c6125a0,train,Lorry,/m/07r04,0.85045
+3a791c12715c874c,train,Lorry,/m/07r04,0.8493
+121b456711bac162,train,Lorry,/m/07r04,0.84816
+2e68a26d76e67aa6,train,Lorry,/m/07r04,0.84373
+2f0d7ae07a968b20,train,Lorry,/m/07r04,0.84107
+4aa7c65dc425dd52,train,Lorry,/m/07r04,0.83977
+3b08a50e538782dc,train,Lorry,/m/07r04,0.83926
+1020db4a30af884b,train,Lorry,/m/07r04,0.83544
+040fb0618de5c8d7,train,Lorry,/m/07r04,0.83425
+12602057b08c3b32,train,Lorry,/m/07r04,0.83186
+07053c60d6b71efc,train,Lorry,/m/07r04,0.83173
+19adc43d42e5e062,train,Lorry,/m/07r04,0.8316
+394e447097048b51,train,Lorry,/m/07r04,0.83158
+6a492a2458f6ba0f,train,Lorry,/m/07r04,0.83134
+32b7e73aec0f3e00,train,Lorry,/m/07r04,0.82831
+4c45872e922fb455,train,Lorry,/m/07r04,0.82266
+2c447ad2c2110bcf,train,Lorry,/m/07r04,0.82249
+063a9bbbcf74de32,train,Lorry,/m/07r04,0.82066
+30edb8d9b89bcc9e,train,Lorry,/m/07r04,0.81879
+04a4efeb98c9ebfe,train,Lorry,/m/07r04,0.81708
+35fbdb83fba5f2ea,train,Lorry,/m/07r04,0.8163
+0eb8277c7e986728,train,Lorry,/m/07r04,0.81362
+6a25ab7b0721a3a2,train,Lorry,/m/07r04,0.81336
+4e3a7b741fe0f718,train,Lorry,/m/07r04,0.81197
+4e3ef118a3ec78f3,train,Lorry,/m/07r04,0.81129
+5640819d170b9807,train,Lorry,/m/07r04,0.81063
+01079977ceead82a,train,Lorry,/m/07r04,0.80846
+0cc3e0d590604d4a,train,Lorry,/m/07r04,0.80651
+17559ad5b6e240b8,train,Lorry,/m/07r04,0.80613
+6117476c676130d0,train,Lorry,/m/07r04,0.80242
+1e3adcfa7c16c458,train,Lorry,/m/07r04,0.80237
+5f3467bfead0b018,train,Lorry,/m/07r04,0.80096
+34799ec0b97d28ae,train,Lorry,/m/07r04,0.80083
+2b57d29e03ed81fb,train,Lorry,/m/07r04,0.79952
+6389609048bfcbfa,train,Lorry,/m/07r04,0.79922
+22fa58d54ad2d9b5,train,Lorry,/m/07r04,0.79789
+2d64bebff659bef8,train,Lorry,/m/07r04,0.79784
+5bef28662cd189fd,train,Lorry,/m/07r04,0.79736
+1da5f7c6a848aa12,train,Lorry,/m/07r04,0.79675
+402d1470aa6c1962,train,Lorry,/m/07r04,0.7965
+06acf886532dd286,train,Lorry,/m/07r04,0.79621
+506d5669eff3ac7d,train,Lorry,/m/07r04,0.79525
+66531b40c751513e,train,Lorry,/m/07r04,0.79404
+570e7ac1cdd41a26,train,Lorry,/m/07r04,0.79348
+044a574d4db103eb,train,Lorry,/m/07r04,0.79324
+657d44f93fb646b3,train,Lorry,/m/07r04,0.79297
+49304cbc80ffb423,train,Lorry,/m/07r04,0.79265
+248b3469e24bc31a,train,Lorry,/m/07r04,0.79123
+5b3351aa413cd890,train,Lorry,/m/07r04,0.78923
+351f124774df1720,train,Lorry,/m/07r04,0.78889
+491d9d59b465731f,train,Lorry,/m/07r04,0.78711
+597767e13add7529,train,Lorry,/m/07r04,0.78625
+0e9b9cece3c35c47,train,Lorry,/m/07r04,0.78596
+368648ad122c6d30,train,Lorry,/m/07r04,0.7857
+03e6e2150669654f,train,Lorry,/m/07r04,0.78281
+60c76b0b22d6cb94,train,Lorry,/m/07r04,0.7823
+0c2d16469e77c426,train,Lorry,/m/07r04,0.78196
+05fa525e1cda9c65,train,Lorry,/m/07r04,0.78135
+3a7733327f78d6f1,train,Lorry,/m/07r04,0.77975
+29a47b6e69918844,train,Lorry,/m/07r04,0.77945
+34523caef00e6e32,train,Lorry,/m/07r04,0.77939
+62536dae90a8193b,train,Lorry,/m/07r04,0.77841
+224c8bc860a81271,train,Lorry,/m/07r04,0.77748
+4ea2824f540b5477,train,Lorry,/m/07r04,0.77568
+0a0b34cd17d2a797,train,Lorry,/m/07r04,0.77448
+69d086766c1ddf3c,train,Lorry,/m/07r04,0.77271
+567cb2a73dbab7b6,train,Lorry,/m/07r04,0.77246
+0fd1f51d401b1d38,train,Lorry,/m/07r04,0.77239
+11af0e355d2e6055,train,Lorry,/m/07r04,0.77235
+65ebb67d8e136908,train,Lorry,/m/07r04,0.77219
+28860323cf7d0f50,train,Lorry,/m/07r04,0.76727
+5dbe1c0760351c4f,train,Lorry,/m/07r04,0.76725
+69482633e93fc2e6,train,Lorry,/m/07r04,0.76709
+2c96b876b4bb957e,train,Lorry,/m/07r04,0.76703
+11a018ebd71b1c61,train,Lorry,/m/07r04,0.76547
+0fca52e410dbd28f,train,Lorry,/m/07r04,0.76504
+537eb6a6acda8c4a,train,Lorry,/m/07r04,0.76479
+5d2dc0df1d317e3f,train,Lorry,/m/07r04,0.76452
+5162b02f2a683ddc,train,Lorry,/m/07r04,0.7642
+3a60ebdf27bd540d,train,Lorry,/m/07r04,0.76347
+07e81a4b79101c18,train,Lorry,/m/07r04,0.76316
+10f273ca403e33b4,train,Lorry,/m/07r04,0.76208
+53fa231aa2fecdfd,train,Lorry,/m/07r04,0.76151
+0aee18a6f53f3c26,train,Lorry,/m/07r04,0.76145
+66959c6006680764,train,Lorry,/m/07r04,0.76132
+0b71cca3d76bbedb,train,Lorry,/m/07r04,0.76113
+365f8033b4617c86,train,Lorry,/m/07r04,0.76046
+674bf3e2bab062ae,train,Lorry,/m/07r04,0.76044
+3edabc1b30cfcd54,train,Lorry,/m/07r04,0.75867
+00d84ba913808fcc,train,Lorry,/m/07r04,0.75854
+46f0f5b9543841c7,train,Lorry,/m/07r04,0.75844
+60ff0abed0168d6c,train,Lorry,/m/07r04,0.75809
+016f565fda8a4a61,train,Lorry,/m/07r04,0.75801
+5c22f9c40e77d44b,train,Lorry,/m/07r04,0.75796
+11affa7a976bc8f4,train,Lorry,/m/07r04,0.75776
+2d059303ba36b50b,train,Lorry,/m/07r04,0.75775
+173c9892c21ab8f2,train,Lorry,/m/07r04,0.75729
+27ab3a7377402c31,train,Lorry,/m/07r04,0.75713
+0f316632245e4e07,train,Lorry,/m/07r04,0.7562
+073ff61ebe68b47d,train,Lorry,/m/07r04,0.75417
+0b0986e6f29b8058,train,Lorry,/m/07r04,0.754
+02692412b0ddb113,train,Lorry,/m/07r04,0.75333
+5c128784968c636e,train,Lorry,/m/07r04,0.75333
+644ab20dcf1a6d8d,train,Lorry,/m/07r04,0.75269
+02a08a0545bf34f2,train,Lorry,/m/07r04,0.75253
+191feea7732bbbba,train,Lorry,/m/07r04,0.7524
+3de40df027757e64,train,Lorry,/m/07r04,0.75213
+33c36336b2eae189,train,Lorry,/m/07r04,0.75145
+4937255833fbade5,train,Lorry,/m/07r04,0.74942
+1df3e8f760c79415,train,Lorry,/m/07r04,0.74892
+30b2828d8115ebe8,train,Lorry,/m/07r04,0.74889
+5f6ae821cb0a5129,train,Lorry,/m/07r04,0.74701
+20079d953b5a500a,train,Lorry,/m/07r04,0.74646
+28e2e660e6aa7185,train,Lorry,/m/07r04,0.74574
+4a1fc3aed9b531c5,train,Lorry,/m/07r04,0.74294
+4419f8ae4786aa96,train,Lorry,/m/07r04,0.74136
+03fcf9cc7420c2c3,train,Lorry,/m/07r04,0.74086
+662b0ad40086c80f,train,Lorry,/m/07r04,0.74052
+5a71a0436afab7b3,train,Lorry,/m/07r04,0.73989
+60ccf1c378e85e66,train,Lorry,/m/07r04,0.73981
+36bacc73734daf0d,train,Lorry,/m/07r04,0.7398
+542aa71d781332a5,train,Lorry,/m/07r04,0.73829
+453e80e00490db66,train,Lorry,/m/07r04,0.73813
+541436e4c3e5f57e,train,Lorry,/m/07r04,0.73655
+4de689516df7f4b0,train,Lorry,/m/07r04,0.73496
+230964b7f199b4b0,train,Lorry,/m/07r04,0.7339
+06f6b5121ea6df56,train,Lorry,/m/07r04,0.73056
+4356a4ecc267f372,train,Lorry,/m/07r04,0.73007
+2f4b7e9cec5487aa,train,Lorry,/m/07r04,0.73001
+2dd493f3d580c2a5,train,Lorry,/m/07r04,0.72837
+18b56935f47aabb9,train,Lorry,/m/07r04,0.72737
+4be22f48c3302fa0,train,Lorry,/m/07r04,0.72558
+57b3c379712eb93c,train,Lorry,/m/07r04,0.72547
+4c58908afeb8ed01,train,Lorry,/m/07r04,0.72372
+2bae27daa30234ed,train,Lorry,/m/07r04,0.72129
+3657dcd0ab080907,train,Lorry,/m/07r04,0.72071
+18b18dc4e55ba59a,train,Lorry,/m/07r04,0.72051
+302182040343b3f2,train,Lorry,/m/07r04,0.7203
+0cbb232273f260e3,train,Lorry,/m/07r04,0.72027
+57d0447bf6ef13fd,train,Lorry,/m/07r04,0.71937
+1f8ba193f0760383,train,Lorry,/m/07r04,0.718
+216dc9ba4a1ff305,train,Lorry,/m/07r04,0.71775
+3e89da70d70188ec,train,Lorry,/m/07r04,0.7169
+6ad74f447931d4ff,train,Lorry,/m/07r04,0.7161
+093994e1778c2361,train,Lorry,/m/07r04,0.71583
+57d99aa74444f4c5,train,Lorry,/m/07r04,0.71368
+1dbe38443c4c87f4,train,Lorry,/m/07r04,0.71336
+67fae4d1f9d640c9,train,Lorry,/m/07r04,0.71277
+29ecd6a6d96df44a,train,Lorry,/m/07r04,0.71215
+031461a8f17de267,train,Lorry,/m/07r04,0.71193
+0cae4142db1a05cd,train,Lorry,/m/07r04,0.71175
+0de933931fc86f2a,train,Lorry,/m/07r04,0.7109
+052f8955d1cce2af,train,Lorry,/m/07r04,0.71058
+2c7bd13a680e08a8,train,Lorry,/m/07r04,0.70976
+0860b89761cd84b8,train,Lorry,/m/07r04,0.70961
+3a4b7f9546614d55,train,Lorry,/m/07r04,0.70732
+6a20ed52fa65367b,train,Lorry,/m/07r04,0.70646
+56de9f928a2c2c51,train,Lorry,/m/07r04,0.70587
+1fa6b7050f22d91b,train,Lorry,/m/07r04,0.70525
+06bbf87f2c770fc1,train,Lorry,/m/07r04,0.70517
+3acc51afbff99e5b,train,Lorry,/m/07r04,0.70459
+00d209e52665b55b,train,Lorry,/m/07r04,0.70344
+0158e9badb606ccf,train,Lorry,/m/07r04,0.70215
+52b4129ec68bbdde,train,Lorry,/m/07r04,0.70209
+58749540ce90aec9,train,Lorry,/m/07r04,0.701
+3301eb16905e00c0,train,Lorry,/m/07r04,0.70088
+129a3eb78014557a,train,Lorry,/m/07r04,0.70083
+26a3744d2465edb1,train,Lorry,/m/07r04,0.69966
+6b0b93873acfebc7,train,Lorry,/m/07r04,0.69897
+4e0d7552efc8f92c,train,Lorry,/m/07r04,0.69829
+2e73708fa80db7a5,train,Lorry,/m/07r04,0.69593
+289c77a0a2574075,train,Lorry,/m/07r04,0.69545
+410465a59e497bf4,train,Lorry,/m/07r04,0.6945
+655b35bd701f26b5,train,Lorry,/m/07r04,0.69411
+55af0cef553effc1,train,Lorry,/m/07r04,0.69401
+3c8c0a1729f2ee88,train,Lorry,/m/07r04,0.69254
+6a69bfca002e6818,train,Lorry,/m/07r04,0.69251
+17dc1f0866e05973,train,Lorry,/m/07r04,0.69228
+11826df64ba7d060,train,Lorry,/m/07r04,0.69221
+21c95a90271f1dc2,train,Lorry,/m/07r04,0.69167
+2d4a8f292e9c2c38,train,Lorry,/m/07r04,0.69094
+38eb3a0841b1513b,train,Lorry,/m/07r04,0.69065
+02cc36484921e4ca,train,Lorry,/m/07r04,0.69049
+5d1211fd4bdd876c,train,Lorry,/m/07r04,0.68995
+164acab123d4ecba,train,Lorry,/m/07r04,0.68855
+2d0327b72b029a95,train,Lorry,/m/07r04,0.68789
+4a43356bc5947801,train,Lorry,/m/07r04,0.68769
+5464fabdf7ea1234,train,Lorry,/m/07r04,0.68744
+2856c0d87624b4cc,train,Lorry,/m/07r04,0.68627
+0e9e1da2291d477a,train,Lorry,/m/07r04,0.68511
+4bebced0298a11f8,train,Lorry,/m/07r04,0.68483
+1aba3e6ed2686873,train,Lorry,/m/07r04,0.68475
+1756967bc41debdf,train,Lorry,/m/07r04,0.68442
+00120856d5e5a192,train,Lorry,/m/07r04,0.68384
+27e5412631899f81,train,Lorry,/m/07r04,0.68241
+493743330869f113,train,Lorry,/m/07r04,0.682
+0fdb9fe93513a96f,train,Lorry,/m/07r04,0.68104
+5dc93d30d328d467,train,Lorry,/m/07r04,0.68061
+3f0e303e13cc8b53,train,Lorry,/m/07r04,0.68027
+2e5f2c8df09c8c86,train,Lorry,/m/07r04,0.67999
+283272e5af0266be,train,Lorry,/m/07r04,0.67979
+470dc4113f999275,train,Lorry,/m/07r04,0.67942
+5e03f82ca7b2f14c,train,Lorry,/m/07r04,0.67703
+01c630aede19908b,train,Lorry,/m/07r04,0.6768
+1d0537507c85b692,train,Lorry,/m/07r04,0.67444
+1ed8b3e3d60b6683,train,Lorry,/m/07r04,0.67403
+56930a57277e12fd,train,Lorry,/m/07r04,0.67395
+0121a4ae057b374a,train,Lorry,/m/07r04,0.67394
+24c1e2e2dbd25394,train,Lorry,/m/07r04,0.67203
+02025b7fac11c704,train,Lorry,/m/07r04,0.6712
+2bafdb3015e79963,train,Lorry,/m/07r04,0.67106
+594ccaa9e76533d3,train,Lorry,/m/07r04,0.66991
+03a4a6595240e36b,train,Lorry,/m/07r04,0.66958
+6b0d497ab533697c,train,Lorry,/m/07r04,0.66754
+028fb2f53bab86c9,train,Lorry,/m/07r04,0.66692
+4f2364d4f16296d1,train,Lorry,/m/07r04,0.66682
+35abbffebc32f47c,train,Lorry,/m/07r04,0.66658
+431e04c19d0455f6,train,Lorry,/m/07r04,0.66644
+6af2975c81b0f4a6,train,Lorry,/m/07r04,0.66553
+358183be12f2a7de,train,Lorry,/m/07r04,0.66496
+02ec60e5a874e2b5,train,Lorry,/m/07r04,0.66478
+65a6c4fe2daf86a6,train,Lorry,/m/07r04,0.66454
+67cff28f89ed93f2,train,Lorry,/m/07r04,0.66411
+367ada6bf77b9420,train,Lorry,/m/07r04,0.66315
+24d939468dbae4e8,train,Lorry,/m/07r04,0.66164
+1d8b72c241fd0650,train,Lorry,/m/07r04,0.66038
+210112c7c8085350,train,Lorry,/m/07r04,0.66037
+2f66faa89c64bfbd,train,Lorry,/m/07r04,0.65922
+62b4656d28a9bc2c,train,Lorry,/m/07r04,0.65917
+6610346a30859640,train,Lorry,/m/07r04,0.65775
+36bbbacfdc9a2c70,train,Lorry,/m/07r04,0.65771
+0107840f3eb1eba0,train,Lorry,/m/07r04,0.65759
+4027096a6c955557,train,Lorry,/m/07r04,0.65722
+27cc578f68a72185,train,Lorry,/m/07r04,0.65518
+5673054bd3a3b1be,train,Lorry,/m/07r04,0.65462
+26775ec6cdcdbc9d,train,Lorry,/m/07r04,0.65431
+28b65a78b34b6e21,train,Lorry,/m/07r04,0.65422
+4093cb9262a19d79,train,Lorry,/m/07r04,0.65393
+665095976ab3b6c6,train,Lorry,/m/07r04,0.65362
+3e55735ea7abf58f,train,Lorry,/m/07r04,0.6533
+021ca4c5dd621cd5,train,Lorry,/m/07r04,0.65287
+2fa6e9ba8ad32c9f,train,Lorry,/m/07r04,0.65278
+29906d06b6adffa6,train,Lorry,/m/07r04,0.6524
+4baa7622af449b0a,train,Lorry,/m/07r04,0.65183
+5c4f64b6ddd56d1d,train,Lorry,/m/07r04,0.65103
+1be4177847b4f0aa,train,Lorry,/m/07r04,0.64966
+4c0219102ac2fc51,train,Lorry,/m/07r04,0.64937
+67e97cd919580c54,train,Lorry,/m/07r04,0.64807
+20343e61b095bbe3,train,Lorry,/m/07r04,0.64769
+04effe1d440fb0a3,train,Lorry,/m/07r04,0.64763
+0aea30184a3aecb9,train,Lorry,/m/07r04,0.64729
+268c4b9897af73b4,train,Lorry,/m/07r04,0.64727
+4e19d6143af1381e,train,Lorry,/m/07r04,0.64669
+26b7d550906cfcab,train,Lorry,/m/07r04,0.64666
+0c6dce51bbc8c3f6,train,Lorry,/m/07r04,0.64436
+21131aad238ea1f5,train,Lorry,/m/07r04,0.64343
+2e81b26e09340974,train,Lorry,/m/07r04,0.64309
+3d2ea36745411e96,train,Lorry,/m/07r04,0.64258
+0cd02a4bd95abed7,train,Lorry,/m/07r04,0.64249
+33fc0393ac17f104,train,Lorry,/m/07r04,0.64194
+1f3d68f9e11ba54f,train,Lorry,/m/07r04,0.64187
+045f8f2e4c2e3077,train,Lorry,/m/07r04,0.64185
+31adc2c3807ad1f2,train,Lorry,/m/07r04,0.64182
+49ece34154d2907d,train,Lorry,/m/07r04,0.64098
+692d02d8c2aaa3bf,train,Lorry,/m/07r04,0.64037
+36264acb087ce394,train,Lorry,/m/07r04,0.64034
+02e7decfcac02d87,train,Lorry,/m/07r04,0.63878
+55aae63c278ac47c,train,Lorry,/m/07r04,0.63875
+4a4bc94f37ebd494,train,Lorry,/m/07r04,0.63808
+5d54c632f2afcbf0,train,Lorry,/m/07r04,0.63735
+22297b22dad315e7,train,Lorry,/m/07r04,0.63691
+23357f131db71fef,train,Lorry,/m/07r04,0.63583
+175b8f319017172e,train,Lorry,/m/07r04,0.63398
+22f514af548280a7,train,Lorry,/m/07r04,0.63296
+4a771c6a19257853,train,Lorry,/m/07r04,0.63176
+3f780ac9d2eabce6,train,Lorry,/m/07r04,0.63164
+09447b8bc0a00ed9,train,Lorry,/m/07r04,0.63077
+63548acfec42bb71,train,Lorry,/m/07r04,0.6306
+0255259597ae1bf6,train,Lorry,/m/07r04,0.63018
+5c6296b7be5b883e,train,Lorry,/m/07r04,0.62948
+66a749125fc3a4ce,train,Lorry,/m/07r04,0.62897
+15c70d31296cb5af,train,Lorry,/m/07r04,0.6289
+68923ac0800c2313,train,Lorry,/m/07r04,0.62871
+4df3b1efceb47f01,train,Lorry,/m/07r04,0.62869
+151f05148ceb1ba2,train,Lorry,/m/07r04,0.62812
+18e9888614878dc5,train,Lorry,/m/07r04,0.62788
+68f5be771c2e1902,train,Lorry,/m/07r04,0.62781
+54ff5e23329fea50,train,Lorry,/m/07r04,0.62747
+32e6a667ac5fac7b,train,Lorry,/m/07r04,0.62688
+4969f71fb12834ef,train,Lorry,/m/07r04,0.62645
+4ec88f02b7848038,train,Lorry,/m/07r04,0.62611
+2d6e2f322b53cc6d,train,Lorry,/m/07r04,0.62522
+5922be18d15c0a7a,train,Lorry,/m/07r04,0.62434
+52696222834c1bbd,train,Lorry,/m/07r04,0.62394
+6187b17521c1bcc3,train,Lorry,/m/07r04,0.62388
+0d3e464f7fb86dae,train,Lorry,/m/07r04,0.62341
+16d97c12aa11a0ac,train,Lorry,/m/07r04,0.62282
+4d208719eaee9687,train,Lorry,/m/07r04,0.62047
+676baddebe536001,train,Lorry,/m/07r04,0.62039
+1831c4ddbd02b6ff,train,Lorry,/m/07r04,0.61893
+34ddea5b552cc2e7,train,Lorry,/m/07r04,0.61888
+246d686eb9f12da1,train,Lorry,/m/07r04,0.61881
+373c55d5d98cc7a8,train,Lorry,/m/07r04,0.61861
+395eaf760f6b54ac,train,Lorry,/m/07r04,0.61857
+5724f87efab8ea92,train,Lorry,/m/07r04,0.61827
+3c80fbf0d28d15c0,train,Lorry,/m/07r04,0.61814
+2b51d6605d85828e,train,Lorry,/m/07r04,0.61748
+3ae2115ec53ccbb4,train,Lorry,/m/07r04,0.61739
+5b9c9270a41f4065,train,Lorry,/m/07r04,0.61643
+060b2b6ac82fc6aa,train,Lorry,/m/07r04,0.61607
+5aabe27c226bae51,train,Lorry,/m/07r04,0.61583
+5559a0781c415f2c,train,Lorry,/m/07r04,0.61537
+2963fa391aeee9db,train,Lorry,/m/07r04,0.61529
+5f81968c68f73f74,train,Lorry,/m/07r04,0.61479
+397f099a835cc44a,train,Lorry,/m/07r04,0.61468
+4ce3c8d016a6ad38,train,Lorry,/m/07r04,0.61398
+28202a7ad8fc41a5,train,Lorry,/m/07r04,0.61382
+573927ee38ad64f5,train,Lorry,/m/07r04,0.6135
+1d418adbee06a91d,train,Lorry,/m/07r04,0.61317
+28c3cb0cfcbde6d5,train,Lorry,/m/07r04,0.61306
+2caa4b22eb7e26f6,train,Lorry,/m/07r04,0.61289
+67c4043914257509,train,Lorry,/m/07r04,0.6124
+13ba27eaf5ced78b,train,Lorry,/m/07r04,0.6121
+55d23e0b83d70cce,train,Lorry,/m/07r04,0.61201
+4d16abc9a331805e,train,Lorry,/m/07r04,0.61158
+03e8b0f7b9b90d69,train,Lorry,/m/07r04,0.61113
+2b8c09ceefc9b7a7,train,Lorry,/m/07r04,0.61106
+4e5adf7cabcf871b,train,Lorry,/m/07r04,0.61023
+2013914450ac17ff,train,Lorry,/m/07r04,0.60874
+3c14b41677a592ff,train,Lorry,/m/07r04,0.60838
+0588a1a0bd36fcd8,train,Lorry,/m/07r04,0.60754
+3d9f14d07f2ee78c,train,Lorry,/m/07r04,0.60672
+178ab96fcca8b3f0,train,Lorry,/m/07r04,0.60654
+55e8510c904e159a,train,Lorry,/m/07r04,0.60642
+48647fb524934cd0,train,Lorry,/m/07r04,0.60586
+0c06734b3ff9ddd3,train,Lorry,/m/07r04,0.60562
+6958f16b382f0b31,train,Lorry,/m/07r04,0.60455
+5b3d4cef4890dc2d,train,Lorry,/m/07r04,0.60428
+6aefda08ccf42fec,train,Lorry,/m/07r04,0.60424
+317b7ccf98edd42c,train,Lorry,/m/07r04,0.60406
+216d8cf39f8c79a9,train,Lorry,/m/07r04,0.60352
+22c055801f499305,train,Lorry,/m/07r04,0.60339
+221dfa1a3b23385f,train,Lorry,/m/07r04,0.6033
+27e96661098de18f,train,Lorry,/m/07r04,0.60309
+6ac33c812b0fb30e,train,Lorry,/m/07r04,0.60257
+32b83008b83e5d68,train,Lorry,/m/07r04,0.60248
+4f63721866b54266,train,Lorry,/m/07r04,0.60205
+2fee55154df10394,train,Lorry,/m/07r04,0.60191
+3849ea38702e8189,train,Lorry,/m/07r04,0.60059
+38d7e5bcaf352260,train,Lorry,/m/07r04,0.60007
+62ea336263184016,train,Lorry,/m/07r04,0.59957
+69d7254c9d51bc52,train,Lorry,/m/07r04,0.59859
+562cdf705efc25c7,train,Lorry,/m/07r04,0.59825
+02dfd94190c61e6c,train,Lorry,/m/07r04,0.59805
+4ecafc9a0bae8003,train,Lorry,/m/07r04,0.59741
+5ca3eada4f90f3fe,train,Lorry,/m/07r04,0.59717
+681540a146ea97c5,train,Lorry,/m/07r04,0.5971
+2910189a8ead9a1f,train,Lorry,/m/07r04,0.59684
+4d1715bd43dee5bb,train,Lorry,/m/07r04,0.59639
+3ba18e9d07a57c56,train,Lorry,/m/07r04,0.59624
+5c0ba47caff92056,train,Lorry,/m/07r04,0.59595
+10e8d954446c44e9,train,Lorry,/m/07r04,0.5959
+0494d358c0516612,train,Lorry,/m/07r04,0.59585
+5f80f08e1798f410,train,Lorry,/m/07r04,0.59527
+27973d010d48793c,train,Lorry,/m/07r04,0.59524
+39a14658b0b0efac,train,Lorry,/m/07r04,0.59463
+1511d66b78d47041,train,Lorry,/m/07r04,0.594
+00f5d37331608928,train,Lorry,/m/07r04,0.59349
+1d1b10c9bc937a5a,train,Lorry,/m/07r04,0.59302
+578e78c69be76ff9,train,Lorry,/m/07r04,0.59283
+5936d72db4b740d0,train,Lorry,/m/07r04,0.5928
+09a489897024cdcf,train,Lorry,/m/07r04,0.59241
+28b8eccaf9991749,train,Lorry,/m/07r04,0.59175
+0eb9a8cbf63c2f1c,train,Lorry,/m/07r04,0.5917
+55076b66b551bf35,train,Lorry,/m/07r04,0.59157
+0fbaafa717d75761,train,Lorry,/m/07r04,0.59118
+4ee8c5b4914766f9,train,Lorry,/m/07r04,0.59098
+40cb056176c8f8b3,train,Lorry,/m/07r04,0.58963
+514a45cb3d48c610,train,Lorry,/m/07r04,0.58931
+2096404ee4b03d30,train,Lorry,/m/07r04,0.58895
+3d56d0957a43339e,train,Lorry,/m/07r04,0.58816
+22a8655f1de9175d,train,Lorry,/m/07r04,0.58816
+08c03b6d844c2c4c,train,Lorry,/m/07r04,0.58802
+2947a97e3c336f80,train,Lorry,/m/07r04,0.58786
+3bad7eab8efcbcee,train,Lorry,/m/07r04,0.58748
+5750d684067f12bd,train,Lorry,/m/07r04,0.58641
+535bfa9b16100efe,train,Lorry,/m/07r04,0.58637
+6637b24c6772c497,train,Lorry,/m/07r04,0.58629
+550ddbe199546792,train,Lorry,/m/07r04,0.58572
+0bbe494e363954dc,train,Lorry,/m/07r04,0.58558
+26a39ea127b7a7ff,train,Lorry,/m/07r04,0.58516
+559596e1a362ee5e,train,Lorry,/m/07r04,0.58441
+12e89c8d5cdcd267,train,Lorry,/m/07r04,0.58421
+064dcf621a91d9ac,train,Lorry,/m/07r04,0.58418
+4a76543af785f850,train,Lorry,/m/07r04,0.58381
+1f7620b0eb12f980,train,Lorry,/m/07r04,0.58371
+24e658c5ff593598,train,Lorry,/m/07r04,0.58366
+1f3ad3bb87d7a621,train,Lorry,/m/07r04,0.58284
+4d583f4930e8e416,train,Lorry,/m/07r04,0.58236
+1c67010634a72485,train,Lorry,/m/07r04,0.58188
+5b14fb045002e1e8,train,Lorry,/m/07r04,0.58123
+20a7399275234ce6,train,Lorry,/m/07r04,0.57922
+58069dd2a34b937c,train,Lorry,/m/07r04,0.57911
+2ed1a6d96e9215ca,train,Lorry,/m/07r04,0.57901
+4a2611b000af0dd7,train,Lorry,/m/07r04,0.57861
+59a390bf64c9944d,train,Lorry,/m/07r04,0.57808
+39335c7b37f0d8e5,train,Lorry,/m/07r04,0.57702
+2f8e5edeb369ab5d,train,Lorry,/m/07r04,0.57576
+2d82ec4f3e125bcc,train,Lorry,/m/07r04,0.57492
+638548fcceabc48f,train,Lorry,/m/07r04,0.57388
+68932f1b4e4c5561,train,Lorry,/m/07r04,0.57379
+4ae7eca9c2f7920a,train,Lorry,/m/07r04,0.57296
+234e4a3381d5aef6,train,Lorry,/m/07r04,0.57294
+1f498513a50b6b09,train,Lorry,/m/07r04,0.5723
+141cfd3f5b265808,train,Lorry,/m/07r04,0.57217
+2c48015686e49962,train,Lorry,/m/07r04,0.57201
+32976f8eb3d066b8,train,Lorry,/m/07r04,0.57185
+511e10c15beead8a,train,Lorry,/m/07r04,0.57125
+294b4ac3610f8f6f,train,Lorry,/m/07r04,0.57118
+3eba4fb15e2a69ce,train,Lorry,/m/07r04,0.57115
+5559d85c5384af88,train,Lorry,/m/07r04,0.57108
+5cd5fe88420da7fb,train,Lorry,/m/07r04,0.57097
+5ab856b1ba8c8b91,train,Lorry,/m/07r04,0.57082
+12c2bc4126aa447e,train,Lorry,/m/07r04,0.57078
+45ca709891ca24e1,train,Lorry,/m/07r04,0.5703
+022382ad7263c5d7,train,Lorry,/m/07r04,0.57028
+6b47031611a4e680,train,Lorry,/m/07r04,0.5701
+37641f73280291c2,train,Lorry,/m/07r04,0.56963
+605b9bdf1d3a3e0d,train,Lorry,/m/07r04,0.56929
+271fc25212e632f6,train,Lorry,/m/07r04,0.56897
+23c4f5cf72b2a521,train,Lorry,/m/07r04,0.56867
+662a8834b38148f4,train,Lorry,/m/07r04,0.56822
+147d39f7248cf3b7,train,Lorry,/m/07r04,0.56769
+645a166b785fafb2,train,Lorry,/m/07r04,0.56729
+42dcc3852df11f41,train,Lorry,/m/07r04,0.56711
+65c1b7f19d64bc7c,train,Lorry,/m/07r04,0.56686
+20e6cb6218eb7032,train,Lorry,/m/07r04,0.56661
+0d963266119b4dd2,train,Lorry,/m/07r04,0.56611
+3713effc6104d8d2,train,Lorry,/m/07r04,0.56548
+5af1a911bf0ebf66,train,Lorry,/m/07r04,0.56479
+5d26d12bfe814dd0,train,Lorry,/m/07r04,0.56463
+524230032606844a,train,Lorry,/m/07r04,0.5646
+3c4ec29a0907fc0a,train,Lorry,/m/07r04,0.56452
+261385afd67311b0,train,Lorry,/m/07r04,0.56435
+461120b12aa2032b,train,Lorry,/m/07r04,0.5639
+40864f39252ad512,train,Lorry,/m/07r04,0.56348
+5a43f0ffa9fb2d93,train,Lorry,/m/07r04,0.56337
+050c1ec8cc0b4bec,train,Lorry,/m/07r04,0.56279
+4bb89c13549d5100,train,Lorry,/m/07r04,0.56202
+004f6e39c8d889bc,train,Lorry,/m/07r04,0.56117
+5cd53de3767fdd89,train,Lorry,/m/07r04,0.56086
+56fd5e7ce441e604,train,Lorry,/m/07r04,0.56066
+01f8868589745bc7,train,Lorry,/m/07r04,0.55878
+0e7594bb825a24c7,train,Lorry,/m/07r04,0.55876
+05ee5196ba98b8f5,train,Lorry,/m/07r04,0.55864
+272d06ba697c737a,train,Lorry,/m/07r04,0.55854
+64335fa15025fcaf,train,Lorry,/m/07r04,0.55826
+39eecacec5c0dced,train,Lorry,/m/07r04,0.55774
+1f4488720490fd8c,train,Lorry,/m/07r04,0.55727
+2062196e47a84055,train,Lorry,/m/07r04,0.55727
+47a7bdf9d82de31a,train,Lorry,/m/07r04,0.55686
+2cb52716f5e25ad6,train,Lorry,/m/07r04,0.55594
+07c8c49b16b6ff9c,train,Lorry,/m/07r04,0.5551
+206598f18799f6bb,train,Lorry,/m/07r04,0.55445
+02851983586586be,train,Lorry,/m/07r04,0.55416
+1cc66de6be9cdc54,train,Lorry,/m/07r04,0.55162
+3b870923bf6f9daa,train,Lorry,/m/07r04,0.55107
+192622decdeb87f8,train,Lorry,/m/07r04,0.55082
+44ce61bfd3a3cd0c,train,Lorry,/m/07r04,0.55076
+66012712d4737dfa,train,Lorry,/m/07r04,0.55041
+5ebaa5b0601b879a,train,Lorry,/m/07r04,0.54977
+27ff240eb7e78a5a,train,Lorry,/m/07r04,0.54974
+5a689e09d2a70421,train,Lorry,/m/07r04,0.54972
+078688d0b255fd9a,train,Lorry,/m/07r04,0.54881
+1b566383599467c7,train,Lorry,/m/07r04,0.54878
+648bb6b5116bce67,train,Lorry,/m/07r04,0.54871
+112dcbe1a88dff8a,train,Lorry,/m/07r04,0.54852
+47b97bb0b1255563,train,Lorry,/m/07r04,0.54844
+24b4857ee3b13b9f,train,Lorry,/m/07r04,0.54835
+29f09a489699e686,train,Lorry,/m/07r04,0.54712
+0f2df36f774850f6,train,Lorry,/m/07r04,0.5468
+03a41e4a93dbb812,train,Lorry,/m/07r04,0.54659
+1f15be894373d45b,train,Lorry,/m/07r04,0.54592
+0f73a9c6d6634850,train,Lorry,/m/07r04,0.54519
+2827ab17ff3be0eb,train,Lorry,/m/07r04,0.5448
+386e774466f5af51,train,Lorry,/m/07r04,0.5444
+2dc26b63c39bfd84,train,Lorry,/m/07r04,0.54432
+58d740a55d70783c,train,Lorry,/m/07r04,0.544
+25f7f4a19a438a59,train,Lorry,/m/07r04,0.54375
+29853b178da938fd,train,Lorry,/m/07r04,0.54369
+504cabf7e51b3b44,train,Lorry,/m/07r04,0.54343
+632d84ab679aae26,train,Lorry,/m/07r04,0.5427
+39b0dff6ce8048d5,train,Lorry,/m/07r04,0.54251
+38259345cdddb45a,train,Lorry,/m/07r04,0.54155
+3b53976a94e33073,train,Lorry,/m/07r04,0.54147
+4945a20532792f90,train,Lorry,/m/07r04,0.54043
+0beb0745ed8a82b8,train,Lorry,/m/07r04,0.54022
+35abc405e85fe68e,train,Lorry,/m/07r04,0.53927
+35e52b7636f45ba4,train,Lorry,/m/07r04,0.53904
+1c1860c2474b0261,train,Lorry,/m/07r04,0.53877
+46a36d6e5355337e,train,Lorry,/m/07r04,0.53845
+38d631e1043477be,train,Lorry,/m/07r04,0.53795
+4711551e5e864dc6,train,Lorry,/m/07r04,0.5373
+34f2cfb106c6904c,train,Lorry,/m/07r04,0.53699
+684a4e474f18f7f5,train,Lorry,/m/07r04,0.53584
+195a9682d14fb32d,train,Lorry,/m/07r04,0.53578
+01b7396dfab84172,train,Lorry,/m/07r04,0.53466
+2f3a87a5b1e49dac,train,Lorry,/m/07r04,0.53464
+5b086923db015e50,train,Lorry,/m/07r04,0.53455
+23b617c9f6e4cbc8,train,Lorry,/m/07r04,0.53354
+595e6d594fadbdb7,train,Lorry,/m/07r04,0.53327
+2e08f3d9fb8ec1bc,train,Lorry,/m/07r04,0.53311
+5c2b79d8007c4cda,train,Lorry,/m/07r04,0.53258
+685d4c916016d72f,train,Lorry,/m/07r04,0.53257
+2cd79d210362d666,train,Lorry,/m/07r04,0.53181
+3fb38e7358d87ae9,train,Lorry,/m/07r04,0.53166
+44fa3f124333a01f,train,Lorry,/m/07r04,0.53119
+0bc57f5df0146434,train,Lorry,/m/07r04,0.53073
+29491090004f8fa3,train,Lorry,/m/07r04,0.5304
+284a81abb7cc891f,train,Lorry,/m/07r04,0.53036
+26760309e3ebbfb2,train,Lorry,/m/07r04,0.53033
+00cc2f6942fb39d2,train,Lorry,/m/07r04,0.52949
+032236af90b50cb0,train,Lorry,/m/07r04,0.52942
+0735b0b75206b84f,train,Lorry,/m/07r04,0.52912
+281cbf60a0793db1,train,Lorry,/m/07r04,0.529
+6a7dfef99ca8e924,train,Lorry,/m/07r04,0.5281
+5b5a677eb7a7eecc,train,Lorry,/m/07r04,0.52769
+4b9cc2ebb12bb101,train,Lorry,/m/07r04,0.52766
+5cc911332428b946,train,Lorry,/m/07r04,0.52751
+01617808b595af3e,train,Lorry,/m/07r04,0.5269
+6749768751b9c7c2,train,Lorry,/m/07r04,0.52632
+0a00eb17a14585f7,train,Lorry,/m/07r04,0.52467
+61b18480f4508d80,train,Lorry,/m/07r04,0.5235
+2fb6f41ec36ba0ee,train,Lorry,/m/07r04,0.52294
+53fd908fbe846ad2,train,Lorry,/m/07r04,0.52272
+106385a6bcdf5666,train,Lorry,/m/07r04,0.52249
+1d3137d175b78f40,train,Lorry,/m/07r04,0.5223
+01e9c3d5f40b74fc,train,Lorry,/m/07r04,0.52184
+0c050d3c130a55da,train,Lorry,/m/07r04,0.52148
+64e0a760cb1e9c25,train,Lorry,/m/07r04,0.52139
+5a6d5ac8faf0ecf3,train,Lorry,/m/07r04,0.52098
+13f9b1593e4114ec,train,Lorry,/m/07r04,0.52037
+5f659ee94566a22c,train,Lorry,/m/07r04,0.52025
+0166f14db9aa1a7c,train,Lorry,/m/07r04,0.5193
+3eb3441071c23d7a,train,Lorry,/m/07r04,0.51898
+38de892128f98e3f,train,Lorry,/m/07r04,0.51855
+4f54e5ba148439a7,train,Lorry,/m/07r04,0.51808
+08dba8dc17d97e98,train,Lorry,/m/07r04,0.51808
+2bc7bd50787a052d,train,Lorry,/m/07r04,0.51782
+549a45db293eac77,train,Lorry,/m/07r04,0.5177
+566e9777ce180e0d,train,Lorry,/m/07r04,0.51673
+2a8ba125e9a71eb8,train,Lorry,/m/07r04,0.51617
+55c77ac543ec4883,train,Lorry,/m/07r04,0.51586
+333c5e09264f00db,train,Lorry,/m/07r04,0.51535
+3d3b48775a32370a,train,Lorry,/m/07r04,0.51533
+11d25615849ae6fb,train,Lorry,/m/07r04,0.5152
+52f433242de9d6bf,train,Lorry,/m/07r04,0.51514
+664a97ebd1fcc842,train,Lorry,/m/07r04,0.51511
+413eea16ff7c3bda,train,Lorry,/m/07r04,0.51499
+261079448346692d,train,Lorry,/m/07r04,0.51475
+5431c79147faac03,train,Lorry,/m/07r04,0.51467
+205a1a907456cc50,train,Lorry,/m/07r04,0.51346
+251bd0364513b2d6,train,Lorry,/m/07r04,0.51316
+42fc60b4c7f298da,train,Lorry,/m/07r04,0.51268
+59e3f44cf55a930e,train,Lorry,/m/07r04,0.51221
+2828a5c05eaf5526,train,Lorry,/m/07r04,0.51128
+25d550cb70b99743,train,Lorry,/m/07r04,0.50994
+538170f8bf2b65ec,train,Lorry,/m/07r04,0.50928
+0e2b7947ad9521af,train,Lorry,/m/07r04,0.50927
+2af0488d20aaff50,train,Lorry,/m/07r04,0.50926
+1a4f8e407d3f98ef,train,Lorry,/m/07r04,0.50833
+1e3071e8b20a6471,train,Lorry,/m/07r04,0.50818
+14d58aa194c9172f,train,Lorry,/m/07r04,0.50747
+045049a8923b94b6,train,Lorry,/m/07r04,0.50714
+586f60ca2ed45eae,train,Lorry,/m/07r04,0.50652
+40dabc3125a0d4e0,train,Lorry,/m/07r04,0.50616
+3bef3da734659c0a,train,Lorry,/m/07r04,0.50602
+5b088e1b4745b9be,train,Lorry,/m/07r04,0.506
+0a8d664055bb8c2d,train,Lorry,/m/07r04,0.50588
+5c5472fdfb82a296,train,Lorry,/m/07r04,0.50586
+5329f30201a3a9f0,train,Lorry,/m/07r04,0.5051
+4dfb391498a4d19d,train,Lorry,/m/07r04,0.50409
+3374973f7aed080e,train,Lorry,/m/07r04,0.50377
+2db70102be1f90c8,train,Lorry,/m/07r04,0.50331
+1e695570cb636da5,train,Lorry,/m/07r04,0.50279
+54975735d21da42d,train,Lorry,/m/07r04,0.50216
+33bd0cca55eaeb50,train,Lorry,/m/07r04,0.50188
+55427cccad94be3a,train,Lorry,/m/07r04,0.50134
+0b41aadcfc42c627,train,Lorry,/m/07r04,0.50111
+1f6a6118d8f46f67,train,Lorry,/m/07r04,0.50027
+22908bd0a323fa77,train,Lorry,/m/07r04,0.49989
+2afc3da647bbc4e9,train,Lorry,/m/07r04,0.49952
+0b8eb1f9958c3183,train,Lorry,/m/07r04,0.49915
+22e0e63f85a5f236,train,Lorry,/m/07r04,0.49912
+04b9fca733320480,train,Lorry,/m/07r04,0.49831
+23f19fd386000891,train,Lorry,/m/07r04,0.49827
+6437955f056bbac0,train,Lorry,/m/07r04,0.49805
+22dabe18997cadfd,train,Lorry,/m/07r04,0.49793
+523c38adb63e7a8a,train,Lorry,/m/07r04,0.49782
+2b7668af0c0a6530,train,Lorry,/m/07r04,0.49649
+0c74eb91ce1c7b31,train,Lorry,/m/07r04,0.49611
+31357fb010f4a4a4,train,Lorry,/m/07r04,0.49544
+68778b3e66bd53d2,train,Lorry,/m/07r04,0.49514
+2b65a6bae46c462e,train,Lorry,/m/07r04,0.4948
+53b81049999ce8d8,train,Lorry,/m/07r04,0.49457
+030b15a7e6cfcd74,train,Lorry,/m/07r04,0.49445
+103a0541a04bcec5,train,Lorry,/m/07r04,0.49411
+5fcdffd3f6cd918f,train,Lorry,/m/07r04,0.49332
+389eea0357a02e8b,train,Lorry,/m/07r04,0.49328
+6afc2a39c30b8bfc,train,Lorry,/m/07r04,0.49293
+5bcd46cc9a4158a0,train,Lorry,/m/07r04,0.49285
+60fee5f596d50214,train,Lorry,/m/07r04,0.49244
+4fb4fdeebb3e59db,train,Lorry,/m/07r04,0.49232
+352e4a8a775eae57,train,Lorry,/m/07r04,0.49215
+00c4e0f500badaa0,train,Lorry,/m/07r04,0.49173
+63dcea41d385ecbe,train,Lorry,/m/07r04,0.49171
+628f6b5c07741695,train,Lorry,/m/07r04,0.49056
+4e38efe434eed8e1,train,Lorry,/m/07r04,0.4905
+006bb91310a817c5,train,Lorry,/m/07r04,0.49019
+05e4bc363a4d407c,train,Lorry,/m/07r04,0.48831
+03be36bcb327f5d6,train,Lorry,/m/07r04,0.48815
+418f005f85e2e436,train,Lorry,/m/07r04,0.48798
+1f707f271bc32760,train,Lorry,/m/07r04,0.48759
+216139b7ce7fbc08,train,Lorry,/m/07r04,0.48755
+2128cfa3dd0f03c8,train,Lorry,/m/07r04,0.4869
+2ba560945ec5ecb3,train,Lorry,/m/07r04,0.48649
+120fab1b67114b4b,train,Lorry,/m/07r04,0.48594
+3bf0daf1e4118ae1,train,Lorry,/m/07r04,0.4859
+5c3825c1add6c46e,train,Lorry,/m/07r04,0.48574
+037e239424d96712,train,Lorry,/m/07r04,0.48538
+1a0af8155d0bd493,train,Lorry,/m/07r04,0.48457
+3749256ce060c0de,train,Lorry,/m/07r04,0.48253
+3710e60ad14c7662,train,Lorry,/m/07r04,0.48239
+2d9f5d53cd1eb9cd,train,Lorry,/m/07r04,0.48225
+005ad428291130ff,train,Lorry,/m/07r04,0.48189
+2457d854e2a8cfb4,train,Lorry,/m/07r04,0.48163
+5165d58bf6346fae,train,Lorry,/m/07r04,0.48062
+0179f78f887f175a,train,Lorry,/m/07r04,0.48062
+15d882026fea738a,train,Lorry,/m/07r04,0.48039
+5ff85f3f191d09fd,train,Lorry,/m/07r04,0.47969
+295c164bb9135116,train,Lorry,/m/07r04,0.47947
+0f93ba9b05583737,train,Lorry,/m/07r04,0.47942
+169e3d466f3e5ce7,train,Lorry,/m/07r04,0.47881
+619d02e5d434a797,train,Lorry,/m/07r04,0.47878
+535a2a7e667ffa67,train,Lorry,/m/07r04,0.47846
+3d33941c9822fff6,train,Lorry,/m/07r04,0.47836
+43ff3a9103ecd916,train,Lorry,/m/07r04,0.47824
+4c4f65d00b1ba2f3,train,Lorry,/m/07r04,0.47788
+252bff9ef856d979,train,Lorry,/m/07r04,0.47767
+5b6aae97018bfd74,train,Lorry,/m/07r04,0.47741
+3f848aca65dc2cde,train,Lorry,/m/07r04,0.47735
+4c264efa5c10f7cf,train,Lorry,/m/07r04,0.47734
+627266358ad5130a,train,Lorry,/m/07r04,0.47707
+296628447659ff18,train,Lorry,/m/07r04,0.47641
+4acb3292f100567c,train,Lorry,/m/07r04,0.4761
+455d4c86d6378b74,train,Lorry,/m/07r04,0.47547
+24c6002d892671f5,train,Lorry,/m/07r04,0.47491
+618e9c9b5e14c596,train,Lorry,/m/07r04,0.47472
+5534573cb8125e52,train,Lorry,/m/07r04,0.47442
+0ff01e8eb4353772,train,Lorry,/m/07r04,0.47316
+0210989a37df1199,train,Lorry,/m/07r04,0.47278
+2bccd082d5e00642,train,Lorry,/m/07r04,0.47251
+38cb39a79883be52,train,Lorry,/m/07r04,0.47223
+39d3feb42d7d5207,train,Lorry,/m/07r04,0.4722
+2c92b9170799abc1,train,Lorry,/m/07r04,0.47123
+07e94d25a2553d90,train,Lorry,/m/07r04,0.4711
+157bdabfdb9a4313,train,Lorry,/m/07r04,0.47064
+1e16941746e9dc38,train,Lorry,/m/07r04,0.46939
+046c751beec3d33a,train,Lorry,/m/07r04,0.469
+5f4f3fa51a59b325,train,Lorry,/m/07r04,0.46847
+0d77be6f0c642148,train,Lorry,/m/07r04,0.46816
+24dcf94129cbd73b,train,Lorry,/m/07r04,0.46799
+53305d46a66ad9ca,train,Lorry,/m/07r04,0.46753
+3b0381eb28338e3a,train,Lorry,/m/07r04,0.46715

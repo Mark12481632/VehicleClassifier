@@ -1,0 +1,61 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "seen": 2000,
+      "train_correct": 1845,
+      "val_correct": 128,
+      "val_loss": 0.2959347367286682
+    },
+    {
+      "epoch": 2,
+      "seen": 4000,
+      "train_correct": 1973,
+      "val_correct": 126,
+      "val_loss": 0.2943515479564667
+    },
+    {
+      "epoch": 3,
+      "seen": 6000,
+      "train_correct": 1995,
+      "val_correct": 127,
+      "val_loss": 0.3266138732433319
+    },
+    {
+      "epoch": 4,
+      "seen": 8000,
+      "train_correct": 1996,
+      "val_correct": 128,
+      "val_loss": 0.34000614285469055
+    },
+    {
+      "epoch": 5,
+      "seen": 10000,
+      "train_correct": 1995,
+      "val_correct": 129,
+      "val_loss": 0.29701778292655945
+    },
+    {
+      "epoch": 6,
+      "seen": 12000,
+      "train_correct": 1998,
+      "val_correct": 127,
+      "val_loss": 0.363955557346344
+    }
+  ],
+  "chosen_epoch": 2,
+  "temperature": 2.1005284130005584,
+  "confusion": [
+    [
+      191,
+      9
+    ],
+    [
+      5,
+      195
+    ]
+  ],
+  "accuracy": 0.965,
+  "brier": 0.02798093482851982,
+  "test_loss": 0.10749422758817673
+}
