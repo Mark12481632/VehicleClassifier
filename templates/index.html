@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bus or lorry? | VehicleClassifier</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <strong
+          ><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#15334a" />
+            <path d="M7 28L14 8H22L29 28" fill="#ffac47" />
+            <path
+              stroke="#15334a"
+              stroke-width="2"
+              stroke-dasharray="5 4"
+              d="M18 28V8"
+            /></svg
+          >VehicleClassifier</strong
+        >
+        <span class="badge">Demo mode</span>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <div>
+          <h1>Bus or lorry?</h1>
+          <p>Upload a vehicle photo to try a simulated classification.</p>
+        </div>
+        <img src="/static/road.svg" alt="" width="460" height="155" />
+      </section>
+      <section class="panel">
+        <div id="drop">
+          <svg width="58" height="58" viewBox="0 0 60 60" aria-hidden="true">
+            <circle cx="30" cy="30" r="30" fill="#dcefeb" />
+            <g
+              fill="none"
+              stroke="#10665e"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M30 36V17M22 25l8-8 8 8M17 34v6q0 3 3 3h20q3 0 3-3v-6" />
+            </g>
+          </svg>
+          <h2>Drop a photo here</h2>
+          <button id="choose">Choose photo</button>
+          <small>JPEG, PNG, WebP or HEIC · Up to 10 MB</small>
+        </div>
+        <input
+          hidden
+          type="file"
+          id="photo"
+          accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif"
+        />
+        <div id="result" aria-live="polite" hidden>
+          <img id="preview" alt="Your uploaded vehicle photo" />
+          <div>
+            <small>Simulated guess</small>
+            <h2 id="label"></h2>
+            <p>Demo confidence <b id="score"></b></p>
+            <meter min="0" max="100" aria-label="Simulated confidence"></meter>
+            <button id="again">Try another photo</button>
+          </div>
+        </div>
+        <p role="status" id="status"></p>
+        <noscript>Enable JavaScript to upload a photo.</noscript>
+      </section>
+      <aside>
+        Guesses and confidence scores are random. No trained model is running.
+      </aside>
+      <footer>
+        Photos are processed locally on the server and discarded after each
+        request.
+      </footer>
+    </main>
+  </body>
+</html>
