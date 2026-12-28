@@ -34,7 +34,7 @@ async function submitPhoto(file) {
     return;
   }
   choose.disabled = true;
-  choose.textContent = "Loading…";
+  choose.textContent = "Classifying…";
   statusLine.textContent = "";
   try {
     const body = new FormData();
@@ -45,16 +45,15 @@ async function submitPhoto(file) {
       statusLine.textContent = data.error;
       return;
     }
-    if (!data.simulated) throw Error();
+    if (!["Bus", "Lorry"].includes(data.label) || !Number.isFinite(data.confidence)) throw Error();
     get("preview").src = "data:image/jpeg;base64," + data.preview;
     get("label").textContent = data.label;
-    get("score").textContent = data.confidence + "%";
+    get("score").textContent = data.confidence >= 100 ? ">99.9%" : data.confidence + "%";
     document.querySelector("meter").value = data.confidence;
     drop.hidden = true;
     result.hidden = false;
     get("again").focus();
     statusLine.textContent = "";
-    get("result").setAttribute("aria-label", "Simulated guess");
   } catch {
     statusLine.textContent = "Upload failed. Check the server and try again.";
   } finally {

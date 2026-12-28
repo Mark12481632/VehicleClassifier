@@ -55,4 +55,4 @@ On an M1 Max the six training and validation passes took 17 seconds, excluding s
 | Bus | 191 | 9 |
 | Lorry | 5 | 195 |
 
-The model classified 386 of 400 held-out photos correctly (96.5%). The [metrics](metrics.json) include validation history and test scores. The local models/vehicle.pt checkpoint contains the state dictionary, class order, epoch and temperature. Repeating training overwrites local checkpoints and metrics. The web app remains in demo mode.
+The model classified 386 of 400 held-out photos correctly (96.5%). The [metrics](metrics.json) include validation history and test scores. The local models/vehicle.pt checkpoint contains the state dictionary, class order, epoch and temperature. Repeating training overwrites local checkpoints and metrics. Restart the web server after replacing the checkpoint. The app loads it on the first valid upload.

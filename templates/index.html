@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Bus or lorry? | VehicleClassifier</title>
     <link rel="stylesheet" href="/static/style.css" />
-    <script defer src="/static/app.js"></script>
+    <script defer src="/static/app.js?v=3"></script>
   </head>
   <body>
     <header>
@@ -22,14 +22,14 @@
             /></svg
           >VehicleClassifier</strong
         >
-        <span class="badge">Demo mode</span>
+        <span class="badge">ResNet-18</span>
       </div>
     </header>
     <main class="wrap">
       <section class="intro">
         <div>
           <h1>Bus or lorry?</h1>
-          <p>Upload a vehicle photo to try a simulated classification.</p>
+          <p>Upload a photo of one bus or lorry to see the model’s prediction.</p>
         </div>
         <img src="/static/road.svg" alt="" width="460" height="155" />
       </section>
@@ -60,10 +60,10 @@
         <div id="result" aria-live="polite" hidden>
           <img id="preview" alt="Your uploaded vehicle photo" />
           <div>
-            <small>Simulated guess</small>
+            <small>Prediction</small>
             <h2 id="label"></h2>
-            <p>Demo confidence <b id="score"></b></p>
-            <meter min="0" max="100" aria-label="Simulated confidence"></meter>
+            <p>Confidence <b id="score"></b></p>
+            <meter min="0" max="100" aria-label="Model confidence"></meter>
             <button id="again">Try another photo</button>
           </div>
         </div>
@@ -71,7 +71,7 @@
         <noscript>Enable JavaScript to upload a photo.</noscript>
       </section>
       <aside>
-        Guesses and confidence scores are random. No trained model is running.
+        The model always chooses between bus and lorry, even if neither is present.
       </aside>
       <footer>
         Photos are processed locally on the server and discarded after each

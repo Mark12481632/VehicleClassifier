@@ -2,10 +2,12 @@ import base64
 from io import BytesIO
 
 import pytest
+import torch
 from PIL import Image
 
+import classifier
 from app import LIMIT, app
-from classifier import classify
+from classifier import classify, load_model
 
 
 def upload(data: bytes):
@@ -14,23 +16,49 @@ def upload(data: bytes):
     )
 
 
-def test_demo():
+@pytest.fixture
+def known_model(monkeypatch):
+    def predict(batch):
+        assert batch.shape == (1, 3, 224, 224)
+        return torch.tensor([[0.0, 2.0]])
+
+    monkeypatch.setattr(classifier, "load_model", lambda: (predict, 2.0))
+
+
+def test_prediction(known_model):
     page = app.test_client().get("/")
-    assert b"Demo mode" in page.data and b"random" in page.data
-    for _ in range(100):
-        guess = classify(Image.new("RGB", (1, 1)))
-        assert guess.simulated and guess.label in ("Bus", "Lorry")
-        assert 51 <= guess.confidence <= 99
+    assert b"ResNet-18" in page.data and b"Demo mode" not in page.data
+    image = Image.new("RGB", (20, 20))
+    result = classify(image)
+    assert result.label == "Lorry" and result.confidence == 73.1
+    assert result == classify(image)
+
+
+def test_model_unavailable(tmp_path, monkeypatch):
+    path = tmp_path / "missing.pt"
+    load_model.cache_clear()
+    monkeypatch.setattr(classifier, "MODEL_PATH", path)
+    buf = BytesIO()
+    Image.new("RGB", (10, 10)).save(buf, "JPEG")
+    for checkpoint in [
+        None,
+        {"classes": ["Lorry", "Bus"], "temperature": 1.0},
+        {"classes": ["Bus", "Lorry"], "temperature": 0},
+    ]:
+        if checkpoint is not None:
+            torch.save(checkpoint, path)
+        response = upload(buf.getvalue())
+        assert response.status_code == 503 and "label" not in response.get_json()
 
 
 @pytest.mark.parametrize("fmt", ["JPEG", "PNG", "WEBP", "HEIF"])
-def test_formats(fmt):
+def test_formats(fmt, known_model):
     buf = BytesIO()
     Image.new("RGB", (1600, 800), "orange").save(buf, fmt)
     response = upload(buf.getvalue())
     assert response.status_code == 200 and response.cache_control.no_store
     body = response.get_json()
-    assert body["simulated"] is True
+    assert body["label"] == "Lorry" and body["confidence"] == 73.1
     with Image.open(BytesIO(base64.b64decode(body["preview"]))) as preview:
         assert preview.size == (1280, 640) and preview.format == "JPEG"
 
@@ -44,7 +72,7 @@ def test_invalid():
     assert upload(buf.getvalue()).status_code == 413
 
 
-def test_orientation():
+def test_orientation(known_model):
     buf = BytesIO()
     exif = Image.Exif()
     exif[274] = 6

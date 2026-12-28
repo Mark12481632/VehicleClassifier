@@ -6,7 +6,7 @@ from flask import Flask, Response, jsonify, render_template, request
 from PIL import Image, ImageOps
 from pillow_heif import register_heif_opener
 
-from classifier import classify
+from classifier import ModelUnavailable, classify
 
 register_heif_opener()
 app = Flask(__name__)
@@ -52,11 +52,18 @@ def predict() -> Response | tuple[Response, int]:
         return jsonify(
             error="Cannot open this photo. Try a JPEG, PNG, WebP or HEIC file."
         ), 422
+    try:
+        prediction = classify(photo)
+    except ModelUnavailable:
+        app.logger.exception("Unable to load the vehicle classifier")
+        return jsonify(
+            error="Model unavailable. Check models/vehicle.pt on the server."
+        ), 503
     preview = BytesIO()
     photo.info.clear()
     photo.save(preview, "JPEG", quality=88)
     response = jsonify(
-        **asdict(classify(photo)), preview=base64.b64encode(preview.getvalue()).decode()
+        **asdict(prediction), preview=base64.b64encode(preview.getvalue()).decode()
     )
     response.cache_control.no_store = True
     return response
